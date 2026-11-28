@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T20:14:12.2432886Z",
+  "last_poll_utc": "2026-11-28T20:29:06.1824762Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T20:14:12.2432886Z",
+    "last_poll_utc": "2026-11-28T20:29:06.1824762Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Both workers are live (Nagi 37252, PS5 21908). Nagi rejects IN-NAGI-INF-IDENTITY-REVIEW-01 at bounded text source validation; three review IDs recorded. RC5 b6022c919 passes git show --check.",
+    "validation": "RC5 b6022c919 matches the published integration ref and passes git show --check. Both registered worker PIDs are present.",
     "blockers": [
-      "Live refill and publication remain unverified. Nagi reviews, RC5 Mesa rebuild, matching component admission and graphics package remain open.",
-      "No local scheduler launch evidence established."
+      "Nagi bounded-source admission rejection remains unresolved. Live refill, review dispositions, RC5 Mesa rebuild, matching component admission and package are pending.",
+      "Local scheduler launch evidence is unavailable."
     ]
   }
 }
