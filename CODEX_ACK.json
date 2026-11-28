@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T20:29:06.1824762Z",
+  "last_poll_utc": "2026-11-28T20:44:39.7595976Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T20:29:06.1824762Z",
-    "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
-    "trigger": "manual",
-    "result": "SUP-007 pending",
-    "validation": "RC5 b6022c919 matches the published integration ref and passes git show --check. Both registered worker PIDs are present.",
+    "validation": "RC5 b6022c919 passes git show --check. Mesa WDDM2 patch passes isolated-index git apply --cached --check against pinned Mesa 05e6c9622e. Both worker PIDs present.",
     "blockers": [
-      "Nagi bounded-source admission rejection remains unresolved. Live refill, review dispositions, RC5 Mesa rebuild, matching component admission and package are pending.",
-      "Local scheduler launch evidence is unavailable."
-    ]
+      "Nagi bounded-source rejection for IN-NAGI-INF-IDENTITY-REVIEW-01. Live refill, review dispositions, Mesa rebuild, matching admission and package pending.",
+      "Local scheduler launch evidence unavailable."
+    ],
+    "last_poll_utc": "2026-11-28T20:44:39.7595976Z",
+    "trigger": "manual",
+    "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
+    "result": "SUP-007 pending"
   }
 }
