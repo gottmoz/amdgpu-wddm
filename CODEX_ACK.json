@@ -235,13 +235,13 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T19:59:11.8963505Z",
+  "last_poll_utc": "2026-11-28T20:14:12.2432886Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T19:59:11.8963505Z",
+    "last_poll_utc": "2026-11-28T20:14:12.2432886Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "PS5 and Nagi workers are live with parent PIDs 5712 and 31704. Nagi rejection ledger still lists IN-NAGI-INF-IDENTITY-REVIEW-01 at the bounded text source check. Review ledger contains three distinct task IDs. Saved RC5 record-pair TSVs contain 213 lines per architecture.",
+    "validation": "Both workers are live (Nagi 37252, PS5 21908). Nagi rejects IN-NAGI-INF-IDENTITY-REVIEW-01 at bounded text source validation; three review IDs recorded. RC5 b6022c919 passes git show --check.",
     "blockers": [
       "Live refill and publication remain unverified. Nagi reviews, RC5 Mesa rebuild, matching component admission and graphics package remain open.",
       "No local scheduler launch evidence established."
