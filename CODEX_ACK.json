@@ -235,16 +235,17 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T22:44:20.6266110Z",
+  "last_poll_utc": "2026-11-28T23:00:10.6270426Z",
   "heartbeat": {
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "last_poll_utc": "2026-11-28T22:44:20.6266110Z",
-    "validation": "RC5 git show --check passed. Both worker and watchdog PID pairs present. Prior x64/x86 D3D11 and DXVK host validation retained.",
+    "last_poll_utc": "2026-11-28T23:00:10.6270426Z",
+    "validation": "SHA256 recorded for four existing x64/x86 D3D11 shell and DXVK engine DLLs in scratch/sup007-d3d11-partial-inventory.json.",
     "blockers": [
-      "Live refill, reviews, matching rebuild and package pending.",
-      "Local scheduler launch evidence unavailable."
+      "Live refill and Nagi reviews pending.",
+      "RC5-matched rebuild, admission and packaging pending.",
+      "Scheduler launch evidence unavailable."
     ]
   }
 }
