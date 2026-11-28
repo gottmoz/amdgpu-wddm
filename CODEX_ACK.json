@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T22:14:38.9375281Z",
+  "last_poll_utc": "2026-11-28T22:29:17.2324439Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T22:14:38.9375281Z",
+    "last_poll_utc": "2026-11-28T22:29:17.2324439Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Published RC5 b6022c919 matches clean local HEAD. git show --check passed. Only Mesa manifest and WDDM2 patch changed. Nagi Python PID 37252 exists.",
+    "validation": "Local and published RC5 b6022c919 match; clean tree and git show --check passed. Verified both live worker/watchdog parent pairs. Existing x64/x86 D3D11 shell logs show OpenAdapter10_2 host PASS and DLL hashes. DXVK source 4cf4e386 has all five submodules initialized; both architecture logs show video_csc and video_format exit 0.",
     "blockers": [
-      "Last recorded Nagi INF review was rejected by the bounded-source check. Live refill, review dispositions, Mesa rebuild, matching admission and development package remain open.",
-      "Local scheduler launch evidence unavailable."
+      "Live refill and two validated publications per worker, eight review dispositions, Mesa rebuild, matching component admission and package remain open.",
+      "No local scheduler launch evidence for this poll."
     ]
   }
 }
