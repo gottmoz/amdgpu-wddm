@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T19:14:23.8560439Z",
+  "last_poll_utc": "2026-11-28T19:29:39.3417707Z",
   "heartbeat": {
-    "result": "SUP-007 pending",
+    "trigger": "manual",
     "blockers": [
-      "Resolve the Nagi source-path rejection and verify live refill and publication. Eight Nagi review dispositions, RC5 Mesa rebuild, matching admission and package validation remain open.",
-      "Local scheduler launch evidence unavailable."
+      "Live Nagi validation and refill/publication remain unverified. Review dispositions, RC5 Mesa rebuild, matching admission and package validation remain open.",
+      "Local scheduler launch evidence was not established."
     ],
-    "validation": "Published RC5 b6022c919 matches the local integration HEAD and git show --check passed. The live Nagi rejection ledger records IN-NAGI-INF-IDENTITY-REVIEW-01 rejected because a source path did not meet the existing bounded text file check; inbox also retains a historical done record for that ID.",
+    "last_poll_utc": "2026-11-28T19:29:39.3417707Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
-    "last_poll_utc": "2026-11-28T19:14:23.8560439Z",
-    "trigger": "manual"
+    "result": "SUP-007 pending",
+    "validation": "The three declared Nagi INF review sources exist in the configured worker worktree (9662, 22598 and 16004 bytes). On-disk coordinator code allows .inf as a read-only source with a 1 MB cap. The historical rejection is recorded, but the current files do not explain it. Prior RC5 evidence: published b6022c919 matched local HEAD and passed git show --check."
   }
 }
