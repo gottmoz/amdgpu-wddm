@@ -235,14 +235,14 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T20:44:39.7595976Z",
+  "last_poll_utc": "2026-11-28T21:05:07.3681877Z",
   "heartbeat": {
-    "validation": "RC5 b6022c919 passes git show --check. Mesa WDDM2 patch passes isolated-index git apply --cached --check against pinned Mesa 05e6c9622e. Both worker PIDs present.",
+    "validation": "Existing DXVK DDI DLLs match MSVC build-log SHA256 and expected PE machine IDs on x64 and x86. Pinned source checkout clean at 4cf4e386ffda0cd32a5360004607bee56f293653. Both Strata worker PIDs present.",
     "blockers": [
       "Nagi bounded-source rejection for IN-NAGI-INF-IDENTITY-REVIEW-01. Live refill, review dispositions, Mesa rebuild, matching admission and package pending.",
       "Local scheduler launch evidence unavailable."
     ],
-    "last_poll_utc": "2026-11-28T20:44:39.7595976Z",
+    "last_poll_utc": "2026-11-28T21:05:07.3681877Z",
     "trigger": "manual",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "result": "SUP-007 pending"
