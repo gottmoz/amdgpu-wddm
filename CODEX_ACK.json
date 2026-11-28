@@ -235,7 +235,7 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T18:29:19.8198092Z",
+  "last_poll_utc": "2026-11-28T18:44:05.8758371Z",
   "heartbeat": {
     "result": "SUP-007 pending",
     "blockers": [
@@ -243,9 +243,9 @@
       "RC5 Mesa rebuild, matching component admission and package validation remain open.",
       "Local scheduler launch evidence unavailable."
     ],
-    "validation": "Verified clean local RC5 b6022c919 matches published fork ref, git show --check passed, and Mesa WDDM2 patch SHA256 matches the RC5 source manifest (71f4ff87ac000b2e7adc615a915b394d0446e2bc73cf897c32eb19545821ed56).",
+    "validation": "Reviewed saved RC5 host shared-record TSV summaries: x64 212 pairs, 5 failed, 59 noted; x86 212 pairs, 5 failed, 59 noted. Verified clean local RC5 b6022c919 matches published fork ref, git show --check passed, and Mesa WDDM2 patch SHA256 matches the RC5 source manifest (71f4ff87ac000b2e7adc615a915b394d0446e2bc73cf897c32eb19545821ed56).",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
-    "last_poll_utc": "2026-11-28T18:29:19.8198092Z",
+    "last_poll_utc": "2026-11-28T18:44:05.8758371Z",
     "trigger": "manual"
   }
 }
