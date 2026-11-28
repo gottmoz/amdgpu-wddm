@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T21:14:20.8713445Z",
+  "last_poll_utc": "2026-11-28T21:29:22.6702616Z",
   "heartbeat": {
-    "validation": "Published RC5 integration head b6022c919 matches local HEAD and passes git show --check. Nagi PID 37252 present. Prior DXVK x64/x86 PE and SHA256 checks remain the latest binary evidence.",
-    "blockers": [
-      "Nagi bounded-source rejection for IN-NAGI-INF-IDENTITY-REVIEW-01. Live refill, review dispositions, Mesa rebuild, matching admission and package pending.",
-      "Local scheduler launch evidence unavailable."
-    ],
-    "last_poll_utc": "2026-11-28T21:14:20.8713445Z",
-    "trigger": "manual",
+    "last_poll_utc": "2026-11-28T21:29:22.6702616Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
-    "result": "SUP-007 pending"
+    "trigger": "manual",
+    "result": "SUP-007 pending",
+    "validation": "Saved DXVK x64 and x86 host logs each record exit 0 for app_options, cache_quota, video_csc and video_format. Nagi PID 37252 present.",
+    "blockers": [
+      "IN-NAGI-INF-IDENTITY-REVIEW-01 rejected: source path must be an existing bounded text file. Live refill, remaining reviews, Mesa rebuild, matching admission and development package pending.",
+      "Local scheduler launch evidence unavailable."
+    ]
   }
 }
