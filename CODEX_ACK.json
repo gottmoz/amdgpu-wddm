@@ -237,14 +237,14 @@
   "result": "SUP-007 pending",
   "last_poll_utc": "2026-11-28T21:44:07.912981Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T21:44:07.912981Z",
-    "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
-    "trigger": "manual",
-    "result": "SUP-007 pending",
-    "validation": "GitHub confirmed RC5 b6022c919 touches only the Mesa source manifest and WDDM2 patch. Nagi PID 37252 is present. Previous saved DXVK host logs record four passing tests per architecture.",
-    "blockers": [
-      "IN-NAGI-INF-IDENTITY-REVIEW-01 rejected: source path must be an existing bounded text file. Live refill, remaining reviews, Mesa rebuild, matching admission and development package pending.",
-      "Local scheduler launch evidence unavailable."
-    ]
-  }
+  "last_poll_utc": "2026-11-28T21:59:09.7094146Z",
+  "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
+  "trigger": "manual",
+  "result": "SUP-007 pending",
+  "validation": "Published RC5 b6022c919 matches clean local integration tip, one commit ahead of ca95cf88e, limited to the Mesa manifest and WDDM2 patch. git show --check passed. Nagi PID 37252 is present.",
+  "blockers": [
+    "Last recorded Nagi INF review was rejected by the bounded-source check. Live refill, review dispositions, Mesa rebuild, matching admission and development package remain open.",
+    "Local scheduler launch evidence unavailable."
+  ]
+}
 }
