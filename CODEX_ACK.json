@@ -235,14 +235,14 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T21:05:07.3681877Z",
+  "last_poll_utc": "2026-11-28T21:14:20.8713445Z",
   "heartbeat": {
-    "validation": "Existing DXVK DDI DLLs match MSVC build-log SHA256 and expected PE machine IDs on x64 and x86. Pinned source checkout clean at 4cf4e386ffda0cd32a5360004607bee56f293653. Both Strata worker PIDs present.",
+    "validation": "Published RC5 integration head b6022c919 matches local HEAD and passes git show --check. Nagi PID 37252 present. Prior DXVK x64/x86 PE and SHA256 checks remain the latest binary evidence.",
     "blockers": [
       "Nagi bounded-source rejection for IN-NAGI-INF-IDENTITY-REVIEW-01. Live refill, review dispositions, Mesa rebuild, matching admission and package pending.",
       "Local scheduler launch evidence unavailable."
     ],
-    "last_poll_utc": "2026-11-28T21:05:07.3681877Z",
+    "last_poll_utc": "2026-11-28T21:14:20.8713445Z",
     "trigger": "manual",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "result": "SUP-007 pending"
