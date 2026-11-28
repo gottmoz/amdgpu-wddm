@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T18:59:26.9851378Z",
+  "last_poll_utc": "2026-11-28T19:14:23.8560439Z",
   "heartbeat": {
     "result": "SUP-007 pending",
     "blockers": [
-      "Live refill and publication proof, eight Nagi review dispositions, RC5 Mesa rebuild, matching component admission and package validation remain open.",
+      "Resolve the Nagi source-path rejection and verify live refill and publication. Eight Nagi review dispositions, RC5 Mesa rebuild, matching admission and package validation remain open.",
       "Local scheduler launch evidence unavailable."
     ],
-    "validation": "Published RC5 ref b6022c919 verified. Nagi worker PID 37252 resolves to Python and the review ledger records three task IDs. Retained daemon error records an HTTP 409 ref conflict on 2026-11-27; current refill and publication were not demonstrated.",
+    "validation": "Published RC5 b6022c919 matches the local integration HEAD and git show --check passed. The live Nagi rejection ledger records IN-NAGI-INF-IDENTITY-REVIEW-01 rejected because a source path did not meet the existing bounded text file check; inbox also retains a historical done record for that ID.",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
-    "last_poll_utc": "2026-11-28T18:59:26.9851378Z",
+    "last_poll_utc": "2026-11-28T19:14:23.8560439Z",
     "trigger": "manual"
   }
 }
