@@ -235,15 +235,15 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T01:59:01.8898699Z",
+  "last_poll_utc": "2026-11-29T02:14:37.9228991Z",
   "heartbeat": {
+    "last_poll_utc": "2026-11-29T02:14:37.9228991Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "last_poll_utc": "2026-11-29T01:59:01.8898699Z",
-    "validation": "RC5 integration HEAD b6022c9192a1081049e9b0bac72361795de2bdc9 matches the fork branch and passes git show --check. Prior inventory verification matched all four D3D11/DXVK DLL SHA256 hashes.",
+    "validation": "RC5 fork and local HEAD agree at b6022c919 (one commit ahead of upstream ca95cf88e); git show --check passed. Four D3D11/DXVK artifact hashes matched inventory. Saved x64/x86 CSC and directional-format host logs show exit 0. PS5 worker/watchdog 21908/5712, Nagi 37252/31704. PS5 queue empty; Nagi primary queue 9 done and 3 quarantined, generated queue 1 done and 1 quarantined.",
     "blockers": [
-      "Automatic refill and live publication unverified. Eight Nagi reviews pending per prior evidence.",
+      "Zero ready tasks in inspected queues; automatic refill and required live publications unverified. Three Nagi reviewed IDs recorded; full dispositions unverified.",
       "RC5-matched rebuild, admission and package validation pending.",
       "Local scheduler launch evidence unavailable."
     ]
