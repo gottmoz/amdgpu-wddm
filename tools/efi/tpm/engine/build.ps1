@@ -130,13 +130,28 @@ $libcrypto = Join-Path $ssl 'libcrypto.a'
 #define WITH_TPM2 1
 #define USE_OPENSSL_CRYPTO_LIBRARY 1
 '@ | Set-Content -Encoding ascii (Join-Path $Out 'config.h')
+# libtpms ships this public header as a configure template. Generate it under the output root so
+# the pinned source checkout stays read-only and compiler includes do not depend on a prior configure run.
+$generatedInclude = Join-Path $Out 'generated-include'
+$generatedHeaderDir = Join-Path $generatedInclude 'libtpms'
+$generatedHeader = Join-Path $generatedHeaderDir 'tpm_library.h'
+$configureText = Get-Content -Raw (Join-Path $Libtpms 'configure.ac')
+$version = [regex]::Match($configureText, 'AC_INIT\(\[libtpms\],\[([0-9]+)\.([0-9]+)\.([0-9]+)\]\)')
+if (-not $version.Success) { throw 'Could not read the libtpms version from configure.ac' }
+$header = Get-Content -Raw (Join-Path $Libtpms 'include\libtpms\tpm_library.h.in')
+$header = $header.Replace('@LIBTPMS_VER_MAJOR@', $version.Groups[1].Value)
+$header = $header.Replace('@LIBTPMS_VER_MINOR@', $version.Groups[2].Value)
+$header = $header.Replace('@LIBTPMS_VER_MICRO@', $version.Groups[3].Value)
+if ($header -match '@LIBTPMS_VER_(MAJOR|MINOR|MICRO)@') { throw 'libtpms public header version substitution is incomplete' }
+New-Item -ItemType Directory -Force $generatedHeaderDir | Out-Null
+[IO.File]::WriteAllText($generatedHeader, $header, [Text.UTF8Encoding]::new($false))
 $t = Join-Path $Libtpms 'src\tpm2'
 # The define set of the Windows core (driver\tpm\core\build.ps1): the upstream build (src\Makefile.am) with
 # RADIX_BITS for x64 and the POSIX branches. The same set on both sides keeps the state blobs compatible.
 $tpmsDefines = @('-include', 'tpm_library_conf.h', '-DTPM_LIBTPMS_CALLBACKS', '-DTPM_NV_DISK', '-D_POSIX_', '-DTPM_POSIX',
     '-DRADIX_BITS=64', '-D__linux__')
 $sslInclude = @("-I$ssl\include")
-$tpmsInclude = @("-I$Out", "-I$Libtpms\src", "-I$Libtpms\include", "-I$Libtpms\include\libtpms",
+$tpmsInclude = @("-I$generatedHeaderDir", "-I$generatedInclude", "-I$Out", "-I$Libtpms\src", "-I$Libtpms\include", "-I$Libtpms\include\libtpms",
     "-I$t", "-I$t\crypto\openssl", "-I$t\TPMCmd\Platform\include", "-I$t\TPMCmd\Simulator\include",
     "-I$t\TPMCmd\Simulator\include\prototypes", "-I$t\TPMCmd\TpmConfiguration", "-I$t\TPMCmd\tpm\include",
     "-I$t\TPMCmd\tpm\include\private", "-I$t\TPMCmd\tpm\include\private\prototypes",
@@ -174,8 +189,8 @@ foreach ($source in Get-ChildItem "$crt\*.c") {
 }
 # The engine includes the headers of OpenSSL and libtpms: the same macro set as their objects, and -isystem so that
 # their own warnings do not count as ours.
-$engineFlags = $stageFlags + $noWindows + $strict + @('-include', $platformHeader, "-I$crt\include", "-I$crt", "-I$here",
-    '-isystem', "$ssl\include", '-isystem', "$Libtpms\include")
+$engineFlags = $stageFlags + $noWindows + $strict + @('-include', $platformHeader, "-I$crt\include", "-I$crt", "-I$here", "-I$generatedInclude",
+    '-isystem', "$ssl\include", '-isystem', "$Libtpms\include", '-isystem', "$Libtpms\include\libtpms")
 foreach ($source in Get-ChildItem "$here\*.c") {
     Invoke-Tool $clang ($engineFlags + @("-I$repo\driver\tpm", '-c', $source.FullName, '-o', (Join-Path $objOwn "engine_$($source.BaseName).o")))
 }
