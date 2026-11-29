@@ -282,6 +282,52 @@
       "allowed_writes": [
         "docs/research/strata/ps5-extended-numbering-review.md"
       ]
+    },
+    {
+      "id": "IN-NAGI-UMD-EXPORT-DECL-SUP11",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Compare the DXVK UMD export definition with its own entry-point implementation and focused entry test. State the exact exported name, the function verified by the test, and what the `.def` plus these sources do not establish about the separate router. Do not infer packagecheck requirements or propose export changes without a demonstrated contract mismatch. Keep the result concise and cite exact symbols and paths.",
+      "sources": [
+        "driver/umd/dxvk/amdgpu_wddm_d3d11.def",
+        "driver/umd/dxvk/umd-entry.cpp",
+        "driver/umd/dxvk/umd-entry-test.cpp"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-umd-export-declaration-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/nagi-umd-export-declaration-review.md"
+        ]
+      ]
+    },
+    {
+      "id": "IN-NAGI-MEMABI-ARCH-SCOPE-SUP11",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Inspect the hosted memory-allocation ABI test and its build script. Record exactly which ABI fields/signatures are compared, how `-Arch` is applied, and whether one invocation compares x86 against x64 or only compares shell and Mesa declarations for the selected target. Identify one untested architecture case only when these sources prove it. Do not claim driver runtime compatibility.",
+      "sources": [
+        "tools/build/test-umd-memory-allocation-abi.ps1",
+        "driver/umd/dxvk/engine-memory-allocation-abi-test.cpp",
+        "driver/umd/dxvk/engine-abi.h"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-memory-abi-arch-scope.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/nagi-memory-abi-arch-scope.md"
+        ]
+      ]
     }
   ]
 }
