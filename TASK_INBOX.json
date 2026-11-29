@@ -121,7 +121,7 @@
       "objective": "Compare the existing ELF type cross-check with the mapping cross-check and version summary. Identify exactly which observations cover e_type, PT_LOAD permissions and entry-point mapping. Do not generalize beyond named candidates or claim Sony loader behavior. Cite paths and keep under 180 words.",
       "sources": [
         "docs/research/ps5-elf-type-crosscheck.md",
-        "docs/research/strata/ps5-elf-mapping-crosscheck.md",
+        "docs/research/strata-ps5-elf-mapping-crosscheck.md",
         "PS5_VERSION_COMPARISON.md"
       ],
       "allowed_writes": [
