@@ -264,19 +264,19 @@
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-  "trigger": "manual",
-  "result": "progress; Strata refill, reviewed outputs, budget and hash validation checked",
-  "last_poll_utc": "2026-11-29T16:49:00Z",
+  "trigger": "scheduler-triggered",
+  "result": "SUP-008 pending; partial graphics inventory revalidated",
+  "last_poll_utc": "2026-11-29T16:59:24Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T16:49:00Z",
+    "last_poll_utc": "2026-11-29T16:59:24Z",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "trigger": "manual",
-    "result": "progress; Strata refill, reviewed outputs, budget and hash validation checked",
-    "validation": "Strata V3 refill fix 4fe1d7eae and hash regression update 3a375a24b are published; focused Strata tests 66+9 passed, PS5 analysis suites 128 passed; PS5 worker 31196 and Nagi worker 37252 remain active.",
+    "trigger": "scheduler-triggered",
+    "result": "SUP-008 pending; partial graphics inventory revalidated",
+    "validation": "Verified all four local D3D11/DXVK inventory SHA-256 hashes. Clean RC5 b6022c919 matches published ref and passes git show --check. Both worker PIDs present. Local scheduler rollout 01a2283e-2a15-7f23-a5f5-7cb38bf5f029 started 16:58:12 UTC after the 16:43 dispatch.",
     "blockers": [
-      "RC5-matched rebuild and package admission remain open: llvm-mingw and TPM engine prerequisites were not present at documented integration paths; no RC5-specific build/admission result is claimed.",
-      "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
-      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established."
+      "RC5-matched rebuild and package admission pending: llvm-mingw and TPM engine prerequisites missing at documented paths.",
+      "Upstream integration awaits relevant host gates.",
+      "Live worker task publication and refill after consumption still need end-to-end evidence."
     ]
   }
 }
