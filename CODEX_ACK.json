@@ -323,13 +323,13 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. Both worker/watchdog PID pairs observed. Release-set input context reports complete with zero incomplete inputs.",
-  "last_poll_utc": "2026-11-29T21:30:14.763449Z",
+  "result": "unchanged",
+  "last_poll_utc": "2026-11-29T21:43:55.4216946Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T21:30:14.763449Z",
+    "last_poll_utc": "2026-11-29T21:43:55.4216946Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. Both worker/watchdog PID pairs observed. Release-set input context reports complete with zero incomplete inputs.",
+    "result": "SUP-010 unchanged. Existing instruction acknowledgement retained.",
     "validation": "Previously validated RC5 TPM host build/test and mismatch rejection. Fresh git show --check passed for f3f299c89. Parsed release-set build-context.json with complete=true and zero incomplete inputs.",
     "blockers": [
       "Full release-set plan and matched graphics package remain unverified. Lock is empty and draft manifest is one byte.",
