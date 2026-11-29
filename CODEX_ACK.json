@@ -291,17 +291,18 @@
   ],
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
-  "result": "SUP-009 pending. TPM host build retried with local MakeMaker and failed at Pod::Usage.",
-  "last_poll_utc": "2026-11-29T19:00:00.2232576Z",
+  "result": "SUP-009 pending",
+  "last_poll_utc": "2026-11-29T19:15:05.0365071Z",
   "heartbeat": {
-    "blockers": [
-      "Use a complete compatible Perl environment for OpenSSL Configure and rerun the TPM host build/test.",
-      "RC5-matched package admission, two live consume/refill cycles and review reconciliation remain open."
-    ],
-    "result": "SUP-009 pending. TPM host build retried with local MakeMaker and failed at Pod::Usage.",
-    "last_poll_utc": "2026-11-29T19:00:00.2232576Z",
-    "validation": "RC5 b6022c919 passed git show --check. TPM host retry reached OpenSSL 3.5.9 configdata.pm with MakeMaker available and exited 1 on missing Pod/Usage.pm. Six Strata Python processes observed. Upstream main still d58af2be9.",
     "trigger": "manual",
+    "result": "SUP-009 pending",
+    "blockers": [
+      "Compatible Perl required for TPM build",
+      "Matched package, live refill and review reconciliation pending",
+      "Local scheduler provenance inconclusive"
+    ],
+    "last_poll_utc": "2026-11-29T19:15:05.0365071Z",
+    "validation": "RC5 b6022c919 passed git show --check. Git Perl fails to load Pod::Usage, matching the TPM OpenSSL retry log.",
     "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129"
   }
 }
