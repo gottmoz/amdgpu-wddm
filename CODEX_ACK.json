@@ -323,13 +323,13 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. Prior engineering evidence carried forward.",
-  "last_poll_utc": "2026-11-29T23:28:53.9336856Z",
+  "result": "SUP-010 unchanged. Prior validated engineering evidence carried forward.",
+  "last_poll_utc": "2026-11-29T23:43:58.632451Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T23:28:53.9336856Z",
+    "last_poll_utc": "2026-11-29T23:43:58.632451Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. Prior engineering evidence carried forward.",
+    "result": "SUP-010 unchanged. Prior validated engineering evidence carried forward.",
     "validation": "git grep at Mesa 64c082d37c48de149cd90a1e9e308ee3250ee26f found driver_zink dependencies in d3d10umd/meson.build at lines 25, 51, 59 and 67. This is source evidence only.",
     "blockers": [
       "Exact Mesa source must be configured and produce compile_commands.json for the matching UMD gate.",
