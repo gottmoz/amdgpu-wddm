@@ -235,16 +235,16 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T02:59:37.1540728Z",
+  "last_poll_utc": "2026-11-29T03:14:19.5418846Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T02:59:37.1540728Z",
+    "last_poll_utc": "2026-11-29T03:14:19.5418846Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "LLVM readobj exited 0 for four existing D3D11/DXVK DLLs. SHA256 matched the partial inventory, PE machine and exported entry points matched across x64/x86, and import DLL lists matched within each component. Local clean RC5 b6022c919 matches the published integration branch. PS5 and Nagi worker-to-watchdog parent links were visible.",
+    "validation": "Clean local RC5 and published integration match b6022c9192a1081049e9b0bac72361795de2bdc9. git show --check passed for its Mesa x86 WDDM2 dispatch patch and source manifest. Prior four D3D11/DXVK DLLs passed PE inspection and inventory hash checks.",
     "blockers": [
-      "Automatic refill, required live task publications and all eight Nagi review dispositions remain unverified.",
-      "RC5-matched rebuild, admission, and package validation remain open.",
+      "Automatic refill, live publications and eight Nagi review dispositions remain unverified.",
+      "RC5-matched rebuild, admission and package validation remain open.",
       "Local scheduler launch evidence unavailable."
     ]
   }
