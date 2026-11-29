@@ -238,6 +238,72 @@ class CoordinatorTests(unittest.TestCase):
         self.assertEqual([task["id"] for task in tasks], ["NAGI-1"])
         self.assertEqual(tasks[0]["branch"], "agent/strata-nagi")
 
+    def test_profile_backlog_accepts_ps5_research_area(self):
+        base = Path(self.temp.name)
+        queue = base / "profile-queue.json"
+        objectives = base / "STRATA_OBJECTIVES.json"
+        (base / "source.md").write_text("source fixture\n", encoding="utf-8")
+        daemon.save(queue, {"schema_version": 1, "tasks": []})
+        daemon.save(objectives, {"schema_version": 1, "tasks": [
+            {"id": "PS5-GENERIC", "area": "PS5", "objective": "Inspect a bounded PS5 report.",
+             "sources": ["source.md"], "allowed_writes": ["docs/research/generic.md"]},
+            {"id": "PS5-RE03", "area": "RE03", "branch": "research/ps5-firmware",
+             "task_type": "PS5", "objective": "Inspect a bounded PS5 ELF report.",
+             "sources": ["source.md"], "allowed_writes": ["docs/research/re03.md"]},
+        ]})
+        with patch.object(daemon, "ROOT", base), patch.object(daemon, "QUEUE", queue), \
+                patch.object(daemon, "OBJECTIVES", objectives), \
+                patch.object(daemon, "APPROVED_AREAS", {"RE03"}), \
+                patch.object(daemon, "APPROVED_TYPES", {"PS5"}), \
+                patch.object(daemon, "worker_profile_active", return_value=True):
+            self.assertEqual(daemon.replenish_backlog("research/ps5-firmware", floor=5), 1)
+            tasks = daemon.load(queue)["tasks"]
+        self.assertEqual([task["id"] for task in tasks], ["PS5-RE03"])
+        self.assertEqual(tasks[0]["branch"], "research/ps5-firmware")
+
+    def test_enabled_ps5_objectives_use_approved_profile_areas(self):
+        data = json.loads(daemon.OBJECTIVES.read_text(encoding="utf-8"))
+        tasks = [task for task in data["tasks"]
+                 if task.get("enabled", True) and task.get("task_type") == "PS5"]
+        self.assertTrue(tasks)
+        self.assertTrue(all(task.get("area") in {f"RE{i:02d}" for i in range(1, 9)}
+                            and task.get("branch") == "research/ps5-firmware"
+                            for task in tasks))
+
+    def test_profile_backlog_skips_existing_output_and_duplicate_objective(self):
+        base = Path(self.temp.name)
+        queue = base / "profile-queue.json"
+        inbox = base / "inbox.json"
+        objectives = base / "STRATA_OBJECTIVES.json"
+        (base / "source.md").write_text("source fixture\n", encoding="utf-8")
+        (base / "docs/research").mkdir(parents=True)
+        (base / "docs/research/already.md").write_text("prior result\n", encoding="utf-8")
+        daemon.save(queue, {"schema_version": 1, "tasks": []})
+        daemon.save(inbox, {"schema_version": 1, "tasks": [{
+            "id": "IN-NAGI-EXISTING", "area": "NAGI", "objective": "Inspect a Nagi build pin.",
+            "sources": ["source.md"], "allowed_writes": ["docs/research/existing.md"],
+            "branch": "agent/strata-nagi", "status": "done"}]})
+        daemon.save(objectives, {"schema_version": 1, "tasks": [
+            {"id": "NAGI-OUTPUT-EXISTS", "area": "NAGI", "objective": "Inspect an old output.",
+             "sources": ["source.md"], "allowed_writes": ["docs/research/already.md"]},
+            {"id": "NAGI-DUPLICATE", "area": "NAGI", "objective": "Inspect a Nagi build pin.",
+             "sources": ["source.md"], "allowed_writes": ["docs/research/duplicate.md"]},
+            {"id": "NAGI-BATCH-1", "area": "NAGI", "objective": "Review the KMD package closure.",
+             "sources": ["source.md"], "allowed_writes": ["docs/research/batch1.md"]},
+            {"id": "NAGI-BATCH-2", "area": "NAGI", "objective": "review the KMD package closure.",
+             "sources": ["source.md"], "allowed_writes": ["docs/research/batch2.md"]},
+        ]})
+        with patch.object(daemon, "ROOT", base), patch.object(daemon, "QUEUE", queue), \
+                patch.object(daemon, "INBOX_QUEUE", inbox), patch.object(daemon, "OBJECTIVES", objectives), \
+                patch.object(daemon, "XBOX_QUEUE", base / "xbox.json"), \
+                patch.object(daemon, "GENERATED_QUEUE", base / "generated.json"), \
+                patch.object(daemon, "APPROVED_AREAS", {"NAGI"}), \
+                patch.object(daemon, "APPROVED_TYPES", {"NAGI"}), \
+                patch.object(daemon, "worker_profile_active", return_value=True):
+            self.assertEqual(daemon.replenish_backlog("agent/strata-nagi", floor=5), 1)
+        tasks = daemon.load(queue)["tasks"]
+        self.assertEqual([task["id"] for task in tasks], ["NAGI-BATCH-1"])
+
     def test_worker_retry_is_not_overwritten_by_daemon(self):
         task = {"id": "T-retry", "branch": "agent/strata-v2", "status": "retry_scheduled",
                 "attempts": 1, "error": "model API timeout"}

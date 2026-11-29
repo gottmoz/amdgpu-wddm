@@ -310,10 +310,13 @@ def replenish_backlog(branch, floor=20):
     known_tasks = queue["tasks"] + [t for path in other_queues for t in load(path)["tasks"]]
     ready = sum(t.get("branch")==branch and t.get("status") in ("pending","retry_scheduled","running") for t in known_tasks)
     known = {t["id"] for t in known_tasks}
+    known_objectives = {task_key(t) for t in known_tasks if isinstance(t.get("objective"), str)}
     added = 0
     for template in templates:
         if ready >= floor: break
-        if template["id"] in known: continue
+        if template.get("enabled", True) is False: continue
+        objective_key = task_key(template)
+        if template["id"] in known or objective_key in known_objectives: continue
         if branch != "agent/strata-v2":
             task_type = infer_task_type(template.get("area"))
             if (TASK_BRANCHES.get(task_type) != branch
@@ -321,12 +324,21 @@ def replenish_backlog(branch, floor=20):
                     or template.get("area") not in APPROVED_AREAS
                     or (APPROVED_TYPES and task_type not in APPROVED_TYPES)):
                 continue
-        if any(not (ROOT / source).is_file() for source in template.get("sources", [])):
+        sources = template.get("sources")
+        if not isinstance(sources, list) or not sources or any(not (ROOT / source).is_file() for source in sources):
+            continue
+        outputs = template.get("allowed_writes")
+        if not isinstance(outputs, list) or not outputs:
+            continue
+        root = ROOT.resolve()
+        output_paths = [(ROOT / target).resolve() for target in outputs]
+        if any(not path.is_relative_to(root) or path.exists() for path in output_paths):
             continue
         task = dict(template, branch=branch, status="pending")
+        task.setdefault("task_type", infer_task_type(task.get("area")))
         task.setdefault("publish", False)
         task.setdefault("verify", [["python","tools/quality/doclint.py","--files",*task["allowed_writes"]]])
-        queue["tasks"].append(task); known.add(task["id"]); ready += 1; added += 1
+        queue["tasks"].append(task); known.add(task["id"]); known_objectives.add(objective_key); ready += 1; added += 1
     if added: save(task_queue_path(), queue)
     return added
 
@@ -583,7 +595,7 @@ def main():
                 import_inbox(args.repo, branch)
                 generate_task(branch)
                 generate_followup_reviews(branch)
-                replenish_backlog(branch)
+                replenish_backlog(branch, floor=5 if worker_profile_active() else 20)
                 path, task = next_task(branch)
                 state = "working" if task else "idle"
                 if time.time() - last_heartbeat >= args.heartbeat_seconds:

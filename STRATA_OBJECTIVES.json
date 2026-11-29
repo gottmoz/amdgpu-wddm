@@ -23,7 +23,8 @@
           "--files",
           "docs/research/strata/ps5-elf-counts.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-02",
@@ -46,7 +47,8 @@
           "--files",
           "docs/research/strata/ps5-parser-reassessment.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-03",
@@ -69,7 +71,8 @@
           "--files",
           "docs/research/strata/ps5-entry-hash-summary.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-04",
@@ -92,7 +95,8 @@
           "--files",
           "docs/research/strata/ps5-ghidra-settings-gap.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-05",
@@ -115,7 +119,8 @@
           "--files",
           "docs/research/strata/ps5-component-evidence.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-06",
@@ -138,7 +143,8 @@
           "--files",
           "docs/research/strata/ps5-report-consistency.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-07",
@@ -161,7 +167,8 @@
           "--files",
           "docs/research/strata/binary-audit-coverage.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-08",
@@ -184,7 +191,8 @@
           "--files",
           "docs/research/strata/binary-audit-test-map.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "NAGI-DEP-01",
@@ -299,7 +307,8 @@
           "--files",
           "docs/research/strata/ps5-public-amd-manifest.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-AMD-02",
@@ -322,7 +331,8 @@
           "--files",
           "docs/research/strata/psp-loader-open-questions.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-AMD-03",
@@ -345,7 +355,8 @@
           "--files",
           "docs/research/strata/smu-source-boundary.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-AMD-04",
@@ -368,7 +379,8 @@
           "--files",
           "docs/research/strata/memory-init-evidence.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-AMD-05",
@@ -391,7 +403,8 @@
           "--files",
           "docs/research/strata/ps5-portability-blockers.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "STRATA-OPS-01",
@@ -483,7 +496,8 @@
           "--files",
           "docs/research/strata/ps5-provenance-summary.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-INV-10",
@@ -506,7 +520,8 @@
           "--files",
           "docs/research/strata/ps5-version-limits.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "NAGI-DEP-05",
@@ -550,7 +565,8 @@
           "--files",
           "docs/research/strata/ps5-review-artifact-status.md"
         ]
-      ]
+      ],
+      "enabled": false
     },
     {
       "id": "PS5-SUMMARY-STRICT-01",
@@ -586,7 +602,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 summary strict 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-SEGMENT-GROUP-01",
@@ -622,7 +639,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 segment group 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-VERSION-DELTA-01",
@@ -658,7 +676,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 version delta 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-REPORT-VALIDATE-01",
@@ -694,7 +713,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 report validate 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "NAGI-BUILD-CONTEXT-01",
@@ -871,7 +891,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 summary cli 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-SUMMARY-MALFORMED-01",
@@ -907,7 +928,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 summary malformed 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-SUMMARY-HASH-CASE-01",
@@ -942,7 +964,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 summary hash case 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-SUMMARY-SPARSE-01",
@@ -977,7 +1000,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 summary sparse 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-SUMMARY-PROVENANCE-01",
@@ -1012,7 +1036,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 summary provenance 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-GHIDRA-JSON-VALIDATOR-01",
@@ -1048,7 +1073,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 ghidra json validator 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-SEGMENT-GROUP-EDGE-01",
@@ -1084,7 +1110,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 segment group edge 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "PS5-VERSION-DELTA-EDGE-01",
@@ -1120,7 +1147,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: implement ps5 version delta edge 01",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "NAGI-VERIFIER-JSON-01",
@@ -1439,7 +1467,8 @@
       "publish": true,
       "publication_policy": "unit-tested-code",
       "commit_message": "ps5: add deterministic inventory markdown report",
-      "origin": "implementation_template"
+      "origin": "implementation_template",
+      "enabled": false
     },
     {
       "id": "NAGI-VERIFIER-REDACT-PATH-01",
@@ -1477,6 +1506,148 @@
       "publication_policy": "unit-tested-code",
       "commit_message": "nagi: avoid absolute paths in dependency reports",
       "origin": "implementation_template"
+    },
+    {
+      "id": "NAGI-D3D11-DXVK-PKG-GATES-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the D3D11/DXVK host build inventory with packagecheck. List exact static metadata checks covered by the inventory and fields that still need a package. Do not claim runtime or package validation.",
+      "sources": [
+        "docs/testing/d3d11-dxvk-build-2026-11-29.md",
+        "tools/packagecheck/README.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-d3d11-dxvk-package-gates.md"
+      ]
+    },
+    {
+      "id": "NAGI-GFX-SOURCE-IDENTITY-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the documented KMD, RADV, Zink, D3D11 and DXVK artifact identities. Separate binary hashes, recipe revisions and component source commits. List exact identity gaps that block one matching package. Do not claim a source match from a binary hash.",
+      "sources": [
+        "docs/testing/d3d11-dxvk-build-2026-11-29.md",
+        "docs/research/strata/nagi-compiled-artifact-audit.md",
+        "docs/testing/mesa-radv-msvc-build-2026-11-27.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-graphics-source-identity.md"
+      ]
+    },
+    {
+      "id": "NAGI-D3D11-VERSION-STAMP-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Use the D3D11 build inventory and packagecheck documentation to explain the exact version-stamping and BUILDINFO gates. State what the current D3D11 output lacks and what evidence a development package needs. Do not claim a complete package.",
+      "sources": [
+        "docs/testing/d3d11-dxvk-build-2026-11-29.md",
+        "tools/packagecheck/README.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-d3d11-version-stamp-gate.md"
+      ]
+    },
+    {
+      "id": "NAGI-DXVK-SOURCE-CLOSURE-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Interpret the DXVK receipt's tracked-diff hash and untracked-entry count. State what source identity is verified, what is not, and the smallest additional record needed for a reproducible build. Do not infer the untracked file's contents or name.",
+      "sources": [
+        "docs/testing/d3d11-dxvk-build-2026-11-29.md",
+        "docs/build-playbook.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-dxvk-source-closure.md"
+      ]
+    },
+    {
+      "id": "NAGI-KMD-HVCI-PACKAGE-GATE-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the KMD artifact audit with packagecheck's documented metadata checks. Separate verified PE and package fields from the unverified HVCI acceptance and missing source receipt. Name the exact next non-installing gate; no hardware claims.",
+      "sources": [
+        "docs/research/strata/nagi-compiled-artifact-audit.md",
+        "tools/packagecheck/README.md",
+        "docs/build.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-kmd-package-gates.md"
+      ]
+    },
+    {
+      "id": "PS5-PARSER-REJECTION-TERMS-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Reconcile the rejection report title with its parser outcomes and version summary. Distinguish parser rejection, bounded candidate acceptance and zero Ghidra functions. Cite only the exact counts in the declared reports. Do not infer component identity.",
+      "sources": [
+        "PS5_ELF_REJECTION_REPORT.md",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-parser-rejection-terms.md"
+      ]
+    },
+    {
+      "id": "PS5-PUP-STABLE-ENTRY-REVIEW-01",
+      "area": "RE02",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Cross-check the compact stable-entry summary against the version comparison. Verify stable and changed position counts, source hash provenance and stated identity limits. Do not assign component names.",
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-pup-stable-entry-review.md"
+      ]
+    },
+    {
+      "id": "PS5-PSP-BOUNDARY-01",
+      "area": "RE06",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare the public-source PSP loader boundary note with the PS5 ELF type cross-check. Separate documented format handling from PS5 platform behavior and list unanswered interface requirements. Do not discuss keys or protected payloads.",
+      "sources": [
+        "docs/research/psp-loader-boundaries.md",
+        "docs/research/ps5-elf-type-crosscheck.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-psp-interface-boundary.md"
+      ]
+    },
+    {
+      "id": "PS5-SMU-BOUNDARY-01",
+      "area": "RE06",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Separate public SMU source observations from PS5-specific evidence in the portability note. State which interfaces are documented and which dump components remain unidentified. Do not infer a firmware match.",
+      "sources": [
+        "docs/research/bc250-smu-source-map.md",
+        "docs/research/ps5-firmware-portability.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-smu-evidence-boundary.md"
+      ]
+    },
+    {
+      "id": "PS5-MEMORY-INIT-BOUNDARY-01",
+      "area": "RE06",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare the public memory-initialization source map with the PS5 portability note. Record supported platform differences and what the local dump does not establish about memory initialization. Do not identify protected components.",
+      "sources": [
+        "docs/research/bc250-memory-init-source-map.md",
+        "docs/research/ps5-firmware-portability.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-memory-init-evidence-boundary.md"
+      ]
     }
   ]
 }
