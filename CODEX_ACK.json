@@ -275,20 +275,18 @@
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-  "trigger": "manual",
-  "result": "Four local D3D11 and DXVK DLL hashes matched the partial inventory",
-  "last_poll_utc": "2026-11-29T17:14:00Z",
+  "trigger": "scheduler-triggered",
+  "result": "Two consecutive scheduler launches corroborated by local rollout records; RC5 checkout matches published integration tip",
+  "last_poll_utc": "2026-11-29T17:29:17.6247867Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T17:14:00Z",
+    "last_poll_utc": "2026-11-29T17:29:17.6247867Z",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "trigger": "manual",
-    "result": "Four local D3D11 and DXVK DLL hashes matched the partial inventory",
-    "validation": "Recomputed SHA-256 for D3D11 shell and DXVK DDI engine, x64 and x86. All four matched the existing local inventory. Prior ACK commit 4e3a9e098d97afdd4c3b5f993b7e0fede53755c7 changed only CODEX_ACK.json.",
+    "trigger": "scheduler-triggered",
+    "result": "Two consecutive scheduler launches corroborated by local rollout records; RC5 checkout matches published integration tip",
+    "validation": "Local rollout records 01a2284b-e6aa-7062-be6d-b6138b20a332 (17:13:12 UTC) and 01a22859-a30c-7382-a0a1-75da1d01f401 (17:28:12 UTC) contain the same automation ID and chained Last run times. Prior ACK 11343080d8f268c80574c0b684075fe3e471dfe9 is preserved with its original manual label. Clean RC5 HEAD equals published b6022c9192a1081049e9b0bac72361795de2bdc9; git show --check passed. Prior inventory verified four D3D11/DXVK DLL hashes.",
     "blockers": [
-      "RC5-matched rebuild and package admission remain open: llvm-mingw and TPM engine prerequisites were not present at documented integration paths; no RC5-specific build/admission result is claimed.",
-      "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
-      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established.",
-      "Both active worker profiles have no eligible ready task; last useful validation timestamps remain PS5 16:57:32Z and Nagi 16:45:54Z."
+      "Live Strata refill and task publication remain unverified.",
+      "RC5-matched package gates await documented llvm-mingw and TPM engine prerequisites."
     ]
   }
 }
