@@ -235,13 +235,13 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T00:29:26.695424Z",
+  "last_poll_utc": "2026-11-29T00:59:11.712354Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T00:44:23.6216419Z",
+    "last_poll_utc": "2026-11-29T00:59:11.712354Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Saved D3D11/DXVK host test logs record four successful exits per architecture (x64 and x86).",
+    "validation": "4/4 local D3D11/DXVK DLL SHA256 hashes match the partial inventory. RC5 b6022c919 passed git show --check. Previously identified Nagi worker PID is present.",
     "blockers": [
       "Nagi and PS5 lack eligible work. Nagi bounded-source rejection and review dispositions remain open.",
       "RC5-matched rebuild, admission and package gates remain open.",
