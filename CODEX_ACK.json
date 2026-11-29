@@ -235,13 +235,13 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T03:14:19.5418846Z",
+  "last_poll_utc": "2026-11-29T03:29:19.6105217+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T03:14:19.5418846Z",
+    "last_poll_utc": "2026-11-29T03:29:19.6105217+00:00",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Clean local RC5 and published integration match b6022c9192a1081049e9b0bac72361795de2bdc9. git show --check passed for its Mesa x86 WDDM2 dispatch patch and source manifest. Prior four D3D11/DXVK DLLs passed PE inspection and inventory hash checks.",
+    "validation": "Local RC5 b6022c919 passed git show --check and its worktree was clean. Nagi recorded three reviewed task IDs. Recorded Nagi worker PID present: True. Prior partial D3D11/DXVK inventory remains the latest build evidence.",
     "blockers": [
       "Automatic refill, live publications and eight Nagi review dispositions remain unverified.",
       "RC5-matched rebuild, admission and package validation remain open.",
