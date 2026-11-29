@@ -235,13 +235,13 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T23:59:22.4979260Z",
+  "last_poll_utc": "2026-11-29T00:14:21.585971Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T23:59:22.4979260Z",
+    "last_poll_utc": "2026-11-29T00:14:21.585971Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Recomputed SHA256 for all four existing x64/x86 D3D11 and DXVK DLLs. All four match the partial inventory. Prior adapter-owner baseline and mutation results are retained in acknowledgement history.",
+    "validation": "All four existing D3D11/DXVK DLLs match inventory SHA256 and have the expected x64 AMD64/PE32+ or x86 I386/PE32 headers and DLL flag.",
     "blockers": [
       "Nagi records rejection of IN-NAGI-INF-IDENTITY-REVIEW-01 at bounded-text-source validation. Automatic refill and review dispositions pending.",
       "RC5-matched rebuild, admission and package validation pending.",
