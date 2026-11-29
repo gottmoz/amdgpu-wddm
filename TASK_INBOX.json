@@ -127,6 +127,161 @@
       "allowed_writes": [
         "docs/research/strata/ps5-elf-type-mapping-review.md"
       ]
+    },
+    {
+      "id": "IN-NAGI-TMP-HEADER-REVIEW-SUP10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Review the committed libtpms public-header generation against its pinned configure.ac and template. Verify the version substitutions and include roots for direct and prefixed includes. Identify any missing path or unsupported assumption. State that this is a host build and does not establish physical TPM behavior. Cite exact source locations.",
+      "sources": [
+        "https://raw.githubusercontent.com/gottmoz/amdgpu-wddm/05a3e96bb400f74d2119af6e5b53d485de90678c/tools/efi/tpm/engine/build.ps1",
+        "https://raw.githubusercontent.com/stefanberger/libtpms/165c303ccc4784fb3d8cadbb3d71205641ba380b/configure.ac",
+        "https://raw.githubusercontent.com/stefanberger/libtpms/165c303ccc4784fb3d8cadbb3d71205641ba380b/include/libtpms/tpm_library.h.in"
+      ],
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/nagi-tpm-header-generation-review.md"
+      ]
+    },
+    {
+      "id": "IN-NAGI-GRAPHICS-ONLY-PATH-SUP10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Inspect the build playbook, build guide, release manifest schema, and packagecheck contract. Determine whether a supported graphics-only development build can omit the TPM engine and historical ROCm rows without editing release requirements. Cite the exact command path and each remaining gate. Do not claim a completed package.",
+      "sources": [
+        "docs/build.md",
+        "docs/build-playbook.md",
+        "tools/release/release-manifest.schema.json",
+        "tools/packagecheck/README.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-graphics-only-build-path.md"
+      ]
+    },
+    {
+      "id": "IN-NAGI-X86-CALLCONV-REVIEW-SUP10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Review the x86 calling-convention gate and its ABI declarations. State which architectures and entry points the gate checks, whether a negative control exists, and one uncovered case only if the sources prove it. Cite exact test names and source paths. Do not infer runtime behavior.",
+      "sources": [
+        "tools/build/test-x86-callconv.ps1",
+        "driver/umd/dxvk/engine-abi.h",
+        "driver/umd/dxvk/engine-memory-allocation-abi-test.cpp",
+        "docs/design/d3d11-ddi-engine.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-x86-callconv-gate-review.md"
+      ]
+    },
+    {
+      "id": "IN-NAGI-SHARED-RECORD-ABI-REVIEW-SUP10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Compare the D3D12 shared-buffer record declaration with its engine ABI manifest. Report exact field names and any recorded size or architecture differences. Identify one bounded host test needed for a mismatch only when supported by source. Do not infer GPU runtime compatibility.",
+      "sources": [
+        "driver/umd/d3d12/shared-buffer-record.h",
+        "driver/umd/d3d12/engine-ddi/engine-abi.json",
+        "driver/umd/dxvk/engine-abi.h"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-shared-record-abi-review.md"
+      ]
+    },
+    {
+      "id": "IN-NAGI-UMD-EXPORT-SCOPE-SUP10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Compare the DXVK UMD export definition with the router adapter entry points and packagecheck's export requirements. Determine which OpenAdapter names belong to each role and whether the reported export gap applies. Do not propose an export change without a demonstrated contract mismatch.",
+      "sources": [
+        "driver/umd/dxvk/amdgpu_wddm_d3d11.def",
+        "driver/umd/router/front-adapter.cpp",
+        "tools/packagecheck/README.md",
+        "driver/umd/dxvk/adapter-identity.h"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-umd-export-scope-review.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-SIX-CANDIDATE-GAP-SUP10",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Compare the 40-row ELF inventory with the 34-row PUP reassessment. Identify the exact six rows outside that PUP subset and report only their recorded source containers and metadata. Explain what the counts do not establish. Do not read firmware binaries or infer component identities.",
+      "sources": [
+        "PS5_ELF_INVENTORY.json",
+        "PS5_ELF_REJECTION_REPORT.json",
+        "PS5_ELF_REJECTION_REPORT.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-six-candidate-gap.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-ENTRY-ZERO-SEMANTICS-SUP10",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Inspect binary_audit.py, its focused tests, and the structured ELF inventory. State exactly how e_entry zero is validated and reported, and whether the available evidence proves sentinel semantics. Name one missing metadata test only if the sources show a gap. Do not infer console loader behavior.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py",
+        "PS5_ELF_INVENTORY.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-entry-zero-semantics.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-PTNOTE-WARNING-REVIEW-SUP10",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Trace PT_NOTE boundary warnings from the deterministic parser and its tests to the published Ghidra status. Separate a parser error from a recorded warning and state one bounded follow-up. Cite exact code paths and test names. Do not re-import binaries or infer component identity.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py",
+        "GHIDRA_ANALYSIS_STATUS.md",
+        "PS5_ELF_REJECTION_REPORT.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-pt-note-warning-review.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-GHIDRA-SINGLE-CONTROL-SUP10",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Select one candidate for a possible single-file Ghidra configuration control using only the inventory and existing analysis status. Give its exact candidate name, mapped entry evidence, executable-segment evidence, and one setting or warning to inspect. Do not run Ghidra or claim a component identity.",
+      "sources": [
+        "PS5_ELF_INVENTORY.json",
+        "GHIDRA_ANALYSIS_STATUS.md",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-ghidra-single-control-candidate.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-EXTENDED-NUMBERING-REVIEW-SUP10",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Review the ELF extended-numbering parser path against its focused regression tests and current rejection report. State which values are explicitly supported or rejected and identify any uncovered boundary case. Cite the function and test names. Do not read firmware binaries.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py",
+        "PS5_ELF_REJECTION_REPORT.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-extended-numbering-review.md"
+      ]
     }
   ]
 }
