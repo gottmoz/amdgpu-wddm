@@ -291,17 +291,17 @@
   ],
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
-  "result": "SUP-009 in progress. Pinned llvm-mingw acquired and validated.",
-  "last_poll_utc": "2026-11-29T18:14:56.3832344Z",
+  "result": "SUP-009 pending. TPM inputs staged and verified. Host build stopped at OpenSSL Configure.",
+  "last_poll_utc": "2026-11-29T18:30:04.8782212Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T18:14:56.3832344Z",
-    "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
+    "validation": "RC5 b6022c919 pinned libtpms 165c303ccc4784fb3d8cadbb3d71205641ba380b verified clean and OpenSSL 3.5.9 tarball matched the repo SHA256. Perl Locale::Maketext::Simple loaded. OpenSSL Configure exited 2 because ExtUtils::MakeMaker is missing. Prior RC5 packagecheck: 38 passed, 6 skipped. Upstream remains d58af2be9.",
     "trigger": "manual",
-    "result": "SUP-009 in progress. Pinned llvm-mingw acquired and validated.",
-    "validation": "Official llvm-mingw 20261020 UCRT x86_64 ZIP SHA256 FD5462B7F5D93B2FF981FCD3F9C7E427E47F3203C64EA91C27BCC444EEBD74CD verified. Clang 23.1.4 and GNU Make 4.4.1 started; x64 UCRT smoke compile and execution exited 0. RC5 b6022c919 packagecheck unittest exited 0: 38 passed, six skipped. Upstream main unchanged at d58af2be9.",
+    "result": "SUP-009 pending. TPM inputs staged and verified. Host build stopped at OpenSSL Configure.",
     "blockers": [
-      "TPM host build still needs verified libtpms 165c303 and OpenSSL 3.5.9, then build and host test. RC5-matched package admission remains open.",
-      "Two live consume/refill cycles and review reconciliation remain open."
-    ]
+      "Supply ExtUtils::MakeMaker for Git Perl or use a compatible complete Perl and rerun host build and tests.",
+      "RC5-matched package admission, two live consume/refill cycles and review reconciliation remain open."
+    ],
+    "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
+    "last_poll_utc": "2026-11-29T18:30:04.8782212Z"
   }
 }
