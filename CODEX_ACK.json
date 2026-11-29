@@ -235,15 +235,15 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-28T23:44:23.9270137Z",
+  "last_poll_utc": "2026-11-28T23:59:22.4979260Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-28T23:44:23.9270137Z",
+    "last_poll_utc": "2026-11-28T23:59:22.4979260Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Saved adapter-owner host validation records show 96 baseline checks, zero failures, and expected failure for all five mutations: admission, bootmark, cleanup, poison and wrong-owner.",
+    "validation": "Recomputed SHA256 for all four existing x64/x86 D3D11 and DXVK DLLs. All four match the partial inventory. Prior adapter-owner baseline and mutation results are retained in acknowledgement history.",
     "blockers": [
-      "Nagi rejected IN-NAGI-INF-IDENTITY-REVIEW-01: source path must be an existing bounded text file. Automatic refill and remaining review dispositions pending.",
+      "Nagi records rejection of IN-NAGI-INF-IDENTITY-REVIEW-01 at bounded-text-source validation. Automatic refill and review dispositions pending.",
       "RC5-matched rebuild, admission and package validation pending.",
       "Local scheduler launch evidence unavailable."
     ]
