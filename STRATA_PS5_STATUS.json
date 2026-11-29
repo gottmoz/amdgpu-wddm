@@ -1,15 +1,15 @@
 {
-  "utc": "2026-11-29T16:47:27Z",
-  "state": "idle",
-  "current_task_id": null,
-  "research_area": null,
+  "utc": "2026-11-29T16:48:29Z",
+  "state": "working",
+  "current_task_id": "PS5-PSP-BOUNDARY-01",
+  "research_area": "RE06",
   "completed_count": 10,
   "failed_count": 1,
   "tool_calls": 56,
   "input_tokens": 245704,
   "output_tokens": 67008,
   "last_successful_validation_utc": "2026-11-29T16:47:26Z",
-  "uptime_seconds": 210765,
+  "uptime_seconds": 210827,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 1607.7,
   "idle_seconds": 199834.1,
@@ -18,6 +18,6 @@
   "pending_reviews": 3,
   "published_commits": 20,
   "last_successful_commit": "bca55c24f80f48f84eb4a8d115ef22462e4aadb3",
-  "next_task_id": "PS5-PSP-BOUNDARY-01",
+  "next_task_id": "PS5-MEMORY-INIT-BOUNDARY-01",
   "work_branch": "research/ps5-firmware"
 }
