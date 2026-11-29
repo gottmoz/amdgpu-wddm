@@ -253,18 +253,18 @@
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
   "trigger": "scheduler-triggered",
-  "result": "Recovery pending; two automation launches correlated locally; upstream graphics relevance screened.",
-  "last_poll_utc": "2026-11-29T16:14:38.9761289Z",
+  "result": "Recovery pending",
+  "last_poll_utc": "2026-11-29T16:29:08.1694030Z",
   "heartbeat": {
-    "result": "Recovery pending; two automation launches correlated locally; upstream graphics relevance screened.",
-    "last_poll_utc": "2026-11-29T16:14:38.9761289Z",
     "blockers": [
-      "Live refill, worker publication and Nagi review dispositions remain open.",
-      "RC5-matched component rebuild and package admission remain open."
+      "Live refill, worker publication and remaining Nagi review dispositions pending.",
+      "RC5-matched rebuild and package admission pending."
     ],
+    "trigger": "scheduler-triggered",
+    "result": "Recovery pending",
+    "latest_validated_engineering_evidence": "Upstream main d58af2be9 still matches prior observation. RC5 b6022c919 passed git show --check. Local files: nagi queue/inbox/reviewed IDs 12/3/13; ps5 queue/inbox/reviewed IDs 0/8/7. Queue counts are entries.",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "validation": "Local automation sessions 01a22807-3819-7c22-9998-6fa5f3051901 at 15:58:11Z and 01a22814-f47d-7690-931b-26594be72990 at 16:13:11Z; first session records ACK 8ab2a20f (ACK-only verified).",
-    "latest_validated_engineering_evidence": "Fetched upstream d58af2be9: RC5 diverges 1 local / 4 upstream. Changed paths concern SPI evidence, EFI and Windows lab watchdog. Eight saved D3D11/DXVK host test exits were 0 across x64/x86. Both worker and watchdog PID pairs exist; Nagi queue/inbox 12/3, PS5 0/7 (file entries, eligibility unverified).",
-    "trigger": "scheduler-triggered"
+    "validation": "Local rollout 01a22822-b106-74b0-9c6c-52e32c6aaf85 started 16:28:11.915Z with automation dispatch, one 15-minute interval after prior scheduler launch.",
+    "last_poll_utc": "2026-11-29T16:29:08.1694030Z"
   }
 }
