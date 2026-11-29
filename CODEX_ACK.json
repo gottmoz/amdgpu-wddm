@@ -272,21 +272,36 @@
       ],
       "last_checked_utc": "2026-11-29T17:10:23Z",
       "run_status": "manual Codex review/publish; both isolated workers and watchdogs verified active but queues have no eligible work"
+    },
+    {
+      "disposition": "in progress",
+      "validation": [
+        "Host unittest exit 0. Local rollout 01a22875-1c15-7fb2-98e4-294a0d459a90 recorded the scheduled automation dispatch at 17:58:16Z with prior run 17:43:12.993Z."
+      ],
+      "observed_utc": "2026-11-29T17:59:46.7413819Z",
+      "instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
+      "evidence": [
+        "Clean RC5 b6022c9192a1081049e9b0bac72361795de2bdc9: 47 passed, 1 skipped across KMD resource version, version stamping, version records, VKD3D build identity and UMD config host tests. Both Strata worker/parent pairs observed: 31196/5712 and 37252/31704."
+      ],
+      "blockers": [
+        "TPM host recipe requires llvm-mingw 20261020 UCRT x86_64, clean libtpms 165c303 and OpenSSL 3.5.9 archive SHA256 603F5602E2EEF00D77FBD429D34DCD5822BB301757A1BC9CDB24C670F1EB859A. All three absent at recipe defaults. RC5-matched build and package admission remain open.",
+        "Two live consume/refill cycles and review reconciliation remain open."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
+  "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "scheduler-triggered",
-  "result": "SUP-008 remains open; 7 engine ABI host tests passed on RC5 integration",
-  "last_poll_utc": "2026-11-29T17:44:02.0365958Z",
+  "result": "SUP-009 in progress; RC5 host validation passed with one skip",
+  "last_poll_utc": "2026-11-29T17:59:46.7413819Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T17:44:02.0365958Z",
-    "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "trigger": "scheduler-triggered",
-    "result": "SUP-008 remains open; 7 engine ABI host tests passed on RC5 integration",
-    "validation": "Local rollout 01a22867-5f90-7bf0-90e9-304a4ca63219 recorded the scheduled automation at 17:43:15 UTC and chained the 17:28:12 UTC last run. Clean RC5 b6022c9192a1081049e9b0bac72361795de2bdc9: python -B -m unittest test_engine_abi passed 7/7 host tests.",
+    "last_poll_utc": "2026-11-29T17:59:46.7413819Z",
     "blockers": [
-      "Live Strata refill and task publication remain unverified.",
-      "RC5-matched package gates await documented llvm-mingw and TPM engine prerequisites."
-    ]
+      "TPM host recipe requires llvm-mingw 20261020 UCRT x86_64, clean libtpms 165c303 and OpenSSL 3.5.9 archive SHA256 603F5602E2EEF00D77FBD429D34DCD5822BB301757A1BC9CDB24C670F1EB859A. All three absent at recipe defaults. RC5-matched build and package admission remain open.",
+      "Two live consume/refill cycles and review reconciliation remain open."
+    ],
+    "result": "SUP-009 in progress; RC5 host validation passed with one skip",
+    "validation": "Clean RC5 b6022c9192a1081049e9b0bac72361795de2bdc9: 47 passed, 1 skipped across KMD resource version, version stamping, version records, VKD3D build identity and UMD config host tests. Both Strata worker/parent pairs observed: 31196/5712 and 37252/31704.",
+    "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
+    "trigger": "scheduler-triggered"
   }
 }
