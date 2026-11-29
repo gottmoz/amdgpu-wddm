@@ -323,48 +323,18 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. Both worker/watchdog pairs observed. Release-set plan completion remains unverified.",
-  "last_poll_utc": "2026-11-29T21:14:05.9409284Z",
+  "result": "SUP-010 unchanged. Both worker/watchdog PID pairs observed. Release-set input context reports complete with zero incomplete inputs.",
+  "last_poll_utc": "2026-11-29T21:30:14.763449Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T21:14:05.9409284Z",
+    "last_poll_utc": "2026-11-29T21:30:14.763449Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. Both worker/watchdog pairs observed. Release-set plan completion remains unverified.",
-    "validation": "RC5 TPM host build and test passed against the exact full libtpms commit; mismatch pin control rejected. Commits: dev/upstream-nagi-rc5-integration f3f299c89a7df2954b11ab5952060c480f1f8e59; agent/strata-nagi 1fd7c52fb5b9f22fd295d65b09ce59accd6929ec, 06f7512479cae8eb3ea39d61e77b2c1fbde89053, ec35b7b6807533d80e2130729596ec43baced684; research/ps5-firmware 7e04c520257fc681aa3851da7a105ebbc6520760 and 422de443482f7466584bab2bc381af5760ac475c. Doclint passed for all published reports. Isolated scratch\\py package preflight verified Meson 1.12.0, Mako 1.4.1, MarkupSafe 3.0.3, PyYAML 6.0.3 and packaging 25.0.  Local git show --check passed for f3f299c89. The isolated release-set plan directory contains build-context.json and set.lock.",
-    "worker_status": {
-      "nagi": {
-        "pid": 37252,
-        "watchdog_pid": 31704,
-        "alive": true,
-        "done": 22,
-        "quarantined": 5,
-        "pending_reviews": 0,
-        "ready": 0,
-        "running": 0,
-        "tool_calls": 136,
-        "input_tokens": 706387,
-        "output_tokens": 187570,
-        "last_validation_utc": "2026-11-29T21:02:07Z"
-      },
-      "ps5": {
-        "pid": 31196,
-        "watchdog_pid": 5712,
-        "alive": true,
-        "done": 16,
-        "quarantined": 2,
-        "pending_reviews": 0,
-        "ready": 0,
-        "running": 0,
-        "tool_calls": 92,
-        "input_tokens": 444485,
-        "output_tokens": 117435,
-        "last_validation_utc": "2026-11-29T20:48:25Z"
-      }
-    },
+    "result": "SUP-010 unchanged. Both worker/watchdog PID pairs observed. Release-set input context reports complete with zero incomplete inputs.",
+    "validation": "Previously validated RC5 TPM host build/test and mismatch rejection. Fresh git show --check passed for f3f299c89. Parsed release-set build-context.json with complete=true and zero incomplete inputs.",
     "blockers": [
-      "No ready Strata tasks remain after processing the current inbox. No filler tasks were added.",
-      "Release-set plan completion and a matched graphics package remain unverified.",
-      "This poll was manual. Scheduler-triggered execution is not proven in this turn."
+      "Full release-set plan and matched graphics package remain unverified. Lock is empty and draft manifest is one byte.",
+      "No local scheduler launch evidence verified.",
+      "No fresh queue reconciliation."
     ]
   }
 }
