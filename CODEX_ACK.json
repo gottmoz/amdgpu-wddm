@@ -261,19 +261,19 @@
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-  "trigger": "manual",
-  "result": "progress; queue refill and reviewed engineering outputs validated",
-  "last_poll_utc": "2026-11-29T16:41:05Z",
+  "trigger": "scheduler-triggered",
+  "result": "Two scheduled polls verified; engineering recovery pending",
+  "last_poll_utc": "2026-11-29T16:44:42.0576966Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T16:41:05Z",
+    "result": "Two scheduled polls verified; engineering recovery pending",
+    "last_poll_utc": "2026-11-29T16:44:42.0576966Z",
+    "validation": "Consecutive Codex automation dispatches at 16:28:14Z (01a22822-b106-74b0-9c6c-52e32c6aaf85, ACK 4e741860188c031a3f60aa01b2b64ead252b54cf) and 16:43:15Z (01a22830-6d9c-7171-bc3f-00d60e1fa0a6).",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "trigger": "manual",
-    "result": "progress; queue refill and reviewed engineering outputs validated",
-    "validation": "agent/strata-v3 4fe1d7eae tests 66/66; PS5 worker 31196 started five eligible tasks under watchdog 5712; Nagi worker 37252 active; Nagi/PS5 reviews and result commits recorded in the SUP-008 acknowledgement.",
+    "latest_validated_engineering_evidence": "RC5 b6022c919 passed git show --check. Latest engineering ACK reports: agent/strata-v3 4fe1d7eae tests 66/66; PS5 worker 31196 started five eligible tasks under watchdog 5712; Nagi worker 37252 active; Nagi/PS5 reviews and result commits recorded in the SUP-008 acknowledgement.",
     "blockers": [
-      "RC5-matched rebuild and package admission remain open: prerequisite llvm-mingw and TPM engine were absent at documented locations, so no RC5-specific build or admission result is claimed.",
-      "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
-      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not yet independently established."
-    ]
+      "RC5-matched rebuild and package admission await documented LLVM-MinGW and TPM engine inputs.",
+      "Worker task completion, publication and upstream integration await verification."
+    ],
+    "trigger": "scheduler-triggered"
   }
 }
