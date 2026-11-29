@@ -290,18 +290,18 @@
     }
   ],
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
-  "trigger": "scheduler-triggered",
-  "result": "SUP-009 in progress; RC5 host validation passed with one skip",
-  "last_poll_utc": "2026-11-29T17:59:46.7413819Z",
+  "trigger": "manual",
+  "result": "SUP-009 in progress. Pinned llvm-mingw acquired and validated.",
+  "last_poll_utc": "2026-11-29T18:14:56.3832344Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T17:59:46.7413819Z",
-    "blockers": [
-      "TPM host recipe requires llvm-mingw 20261020 UCRT x86_64, clean libtpms 165c303 and OpenSSL 3.5.9 archive SHA256 603F5602E2EEF00D77FBD429D34DCD5822BB301757A1BC9CDB24C670F1EB859A. All three absent at recipe defaults. RC5-matched build and package admission remain open.",
-      "Two live consume/refill cycles and review reconciliation remain open."
-    ],
-    "result": "SUP-009 in progress; RC5 host validation passed with one skip",
-    "validation": "Clean RC5 b6022c9192a1081049e9b0bac72361795de2bdc9: 47 passed, 1 skipped across KMD resource version, version stamping, version records, VKD3D build identity and UMD config host tests. Both Strata worker/parent pairs observed: 31196/5712 and 37252/31704.",
+    "last_poll_utc": "2026-11-29T18:14:56.3832344Z",
     "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
-    "trigger": "scheduler-triggered"
+    "trigger": "manual",
+    "result": "SUP-009 in progress. Pinned llvm-mingw acquired and validated.",
+    "validation": "Official llvm-mingw 20261020 UCRT x86_64 ZIP SHA256 FD5462B7F5D93B2FF981FCD3F9C7E427E47F3203C64EA91C27BCC444EEBD74CD verified. Clang 23.1.4 and GNU Make 4.4.1 started; x64 UCRT smoke compile and execution exited 0. RC5 b6022c919 packagecheck unittest exited 0: 38 passed, six skipped. Upstream main unchanged at d58af2be9.",
+    "blockers": [
+      "TPM host build still needs verified libtpms 165c303 and OpenSSL 3.5.9, then build and host test. RC5-matched package admission remains open.",
+      "Two live consume/refill cycles and review reconciliation remain open."
+    ]
   }
 }
