@@ -323,44 +323,30 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. TPM pin/build work and four bounded PS5 reports were validated and published. Two new small Nagi tasks are queued; workers are alive, but the new Nagi tasks are not yet present in the local worker inbox.",
-  "last_poll_utc": "2026-11-29T20:56:42Z",
+  "result": "SUP-010 unchanged. Project-local Meson 1.12.0 introspected the existing pinned Zink configuration (exit 0). Both worker/watchdog pairs are alive; local task snapshots show no ready or running entries.",
+  "last_poll_utc": "2026-11-29T20:59:47Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T20:56:42Z",
+    "last_poll_utc": "2026-11-29T20:59:47Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. TPM pin/build work and four bounded PS5 reports were validated and published. Two new small Nagi tasks are queued; workers are alive, but the new Nagi tasks are not yet present in the local worker inbox.",
-    "validation": "RC5 TPM host build against the full pinned libtpms SHA passed with zero host-test failures; three mutation controls failed as expected and the mismatched-pin control was rejected. Follow-up commit f3f299c89a7df2954b11ab5952060c480f1f8e59. Doclint passed for the corrected Nagi TPM review (commit 1fd7c52fb5b9f22fd295d65b09ce59accd6929ec) and four PS5 reports (commits 7e04c520257fc681aa3851da7a105ebbc6520760 and 422de443482f7466584bab2bc381af5760ac475c). Existing packagecheck and RC5 ABI suites remain at 38 passed/6 skipped and 55 passed/1 skipped.",
+    "result": "SUP-010 unchanged. Project-local Meson 1.12.0 introspected the existing pinned Zink configuration (exit 0). Both worker/watchdog pairs are alive; local task snapshots show no ready or running entries.",
+    "validation": "Meson invoked via project-local scratch/py Python path. Existing Zink build options: debugoptimized, gallium zink/softpipe, no Vulkan driver.",
+    "previous_validation": "RC5 TPM host build against the full pinned libtpms SHA passed with zero host-test failures; three mutation controls failed as expected and the mismatched-pin control was rejected. Follow-up commit f3f299c89a7df2954b11ab5952060c480f1f8e59. Doclint passed for the corrected Nagi TPM review (commit 1fd7c52fb5b9f22fd295d65b09ce59accd6929ec) and four PS5 reports (commits 7e04c520257fc681aa3851da7a105ebbc6520760 and 422de443482f7466584bab2bc381af5760ac475c). Existing packagecheck and RC5 ABI suites remain at 38 passed/6 skipped and 55 passed/1 skipped.",
     "blockers": [
-      "New Nagi task inbox commit cd1d0c71736cf040d59560b4e1cb6f8aa5f69483 is not yet reflected in the local worker queue. Do not count the tasks as accepted or running.",
-      "Meson was not found by the checked PATH, Python module lookup, or targeted project scratch search. No Meson-dependent build stage was attempted.",
-      "This poll was manual. No scheduler-triggered run evidence was observed."
+      "The two recently published Nagi tasks have no verified local acceptance. Consume/refill remains unproven.",
+      "Matching graphics package remains open. No scheduler launch evidence tied to this poll."
     ],
     "workers": {
       "nagi": {
         "pid": 37252,
         "watchdog_pid": 31704,
-        "alive": true,
-        "completed_queue_tasks": 20,
-        "quarantined_queue_tasks": 5,
-        "pending_reviews": 0,
-        "latest_validation_utc": "2026-11-29T20:43:10Z",
-        "tool_calls": 128,
-        "input_tokens": 673235,
-        "output_tokens": 180226
+        "local_queue_done": 13,
+        "local_queue_quarantined": 4
       },
       "ps5": {
         "pid": 31196,
         "watchdog_pid": 5712,
-        "alive": true,
-        "completed_queue_tasks": 16,
-        "quarantined_queue_tasks": 2,
-        "pending_reviews": 0,
-        "latest_validation_utc": "2026-11-29T20:48:25Z",
-        "tool_calls": 92,
-        "input_tokens": 444485,
-        "output_tokens": 117435,
-        "current_local_task": "none; last checkpoint completed"
+        "local_queue_done": 5
       }
     }
   }
