@@ -323,40 +323,18 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 in progress. TPM engine host build passed. Ten bounded Strata tasks were added and two are running.",
-  "last_poll_utc": "2026-11-29T20:35:29Z",
+  "result": "SUP-010 unchanged. Both recorded Strata workers and their watchdogs are present. Latest validated TPM host build passed.",
+  "last_poll_utc": "2026-11-29T20:43:53.2771245Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T20:35:29Z",
+    "last_poll_utc": "2026-11-29T20:43:53.2771245Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 in progress. TPM engine host build passed. Ten bounded Strata tasks were added and two are running.",
+    "result": "SUP-010 unchanged. Both recorded Strata workers and their watchdogs are present. Latest validated TPM host build passed.",
     "validation": "TPM engine host build exit 0; host test passed; packagecheck 38 passed/6 skipped; RC5 identity and ABI tests 55 passed/1 skipped.",
     "blockers": [
-      "The two active workers have not yet completed a new SUP-010 task, so validation and publication of their results remain pending.",
-      "Review disposition counters need reconciliation against durable review records.",
-      "A complete graphics package is not validated. Component source identity, x86/x64 pairing, package admission, and runtime compatibility remain open.",
-      "This poll is manual. No local scheduler-trigger launch was observed for this run, although the 15-minute automation remains configured ACTIVE.",
-      "Meson is absent from the active Python environment. CMake 4.1.2 and Ninja 1.12.1 are present. The TPM recipe does not use these tools."
-    ],
-    "strata": {
-      "ps5": {
-        "worker_pid": 31196,
-        "watchdog_pid": 5712,
-        "running_task": "IN-RE03-PS5-SIX-CANDIDATE-GAP-SUP10",
-        "ready_tasks": 4,
-        "completed": 12,
-        "failed": 1,
-        "pending_reviews": 5
-      },
-      "nagi": {
-        "worker_pid": 37252,
-        "watchdog_pid": 31704,
-        "running_task": "IN-NAGI-TMP-HEADER-REVIEW-SUP10",
-        "ready_tasks": 4,
-        "completed": 17,
-        "failed": 5,
-        "pending_reviews": 4
-      }
-    }
+      "Live task outcomes and review reconciliation remain open.",
+      "Matching graphics package and admission remain open.",
+      "No launch evidence correlated to this poll."
+    ]
   }
 }
