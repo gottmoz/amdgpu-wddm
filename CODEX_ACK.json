@@ -235,13 +235,13 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T01:14:07.4971296Z",
+  "last_poll_utc": "2026-11-29T01:29:18.5201391Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T01:14:07.4971296Z",
+    "last_poll_utc": "2026-11-29T01:29:18.5201391Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Published worker snapshots at 01:13Z and 01:12Z show Nagi 11 completed / 4 failed and PS5 5 completed / 1 failed, both idle with no next task. Latest published successful validations remain Nov 27. Prior poll matched 4/4 D3D11/DXVK DLL hashes.",
+    "validation": "Local and GitHub RC5 integration HEAD match b6022c9192a1081049e9b0bac72361795de2bdc9. git show --check exited 0. Prior published worker evidence records eight pending Nagi reviews.",
     "blockers": [
       "Automatic refill remains unverified. Nagi has eight pending reviews and neither worker advertises an eligible next task.",
       "RC5-matched rebuild, admission and package gates remain open.",
