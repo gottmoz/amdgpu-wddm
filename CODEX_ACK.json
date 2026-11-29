@@ -291,17 +291,17 @@
   ],
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
-  "result": "SUP-009 pending. TPM inputs staged and verified. Host build stopped at OpenSSL Configure.",
-  "last_poll_utc": "2026-11-29T18:30:04.8782212Z",
+  "result": "SUP-009 pending. RC5 packagecheck rerun passed with six skips.",
+  "last_poll_utc": "2026-11-29T18:44:00.8140012Z",
   "heartbeat": {
-    "validation": "RC5 b6022c919 pinned libtpms 165c303ccc4784fb3d8cadbb3d71205641ba380b verified clean and OpenSSL 3.5.9 tarball matched the repo SHA256. Perl Locale::Maketext::Simple loaded. OpenSSL Configure exited 2 because ExtUtils::MakeMaker is missing. Prior RC5 packagecheck: 38 passed, 6 skipped. Upstream remains d58af2be9.",
+    "validation": "RC5 b6022c919 packagecheck rerun: 38 passed, 6 skipped. git show --check passed. Last TPM build stopped at OpenSSL Configure with ExtUtils::MakeMaker missing.",
     "trigger": "manual",
-    "result": "SUP-009 pending. TPM inputs staged and verified. Host build stopped at OpenSSL Configure.",
+    "result": "SUP-009 pending. RC5 packagecheck rerun passed with six skips.",
     "blockers": [
       "Supply ExtUtils::MakeMaker for Git Perl or use a compatible complete Perl and rerun host build and tests.",
       "RC5-matched package admission, two live consume/refill cycles and review reconciliation remain open."
     ],
     "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
-    "last_poll_utc": "2026-11-29T18:30:04.8782212Z"
+    "last_poll_utc": "2026-11-29T18:44:00.8140012Z"
   }
 }
