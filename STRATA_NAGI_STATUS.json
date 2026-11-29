@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-29T21:02:11Z",
+  "utc": "2026-11-29T21:03:14Z",
   "state": "idle",
   "current_task_id": null,
   "research_area": null,
@@ -9,15 +9,15 @@
   "input_tokens": 706387,
   "output_tokens": 187570,
   "last_successful_validation_utc": "2026-11-29T21:02:07Z",
-  "uptime_seconds": 215515,
+  "uptime_seconds": 215578,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 4898.3,
-  "idle_seconds": 201686.3,
-  "idle_reason": null,
+  "idle_seconds": 201746.3,
+  "idle_reason": "no eligible ready task (queue empty or waiting for retry)",
   "automatic_recoveries": 8,
   "pending_reviews": 2,
-  "published_commits": 10,
-  "last_successful_commit": "1fd7c52fb5b9f22fd295d65b09ce59accd6929ec",
+  "published_commits": 11,
+  "last_successful_commit": "06f7512479cae8eb3ea39d61e77b2c1fbde89053",
   "next_task_id": null,
   "work_branch": "agent/strata-nagi"
 }
