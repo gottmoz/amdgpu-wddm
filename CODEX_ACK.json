@@ -238,7 +238,7 @@
         "Live refill, worker results and Nagi review dispositions await validation.",
         "RC5-matched rebuild, upstream integration and package admission await validation."
       ],
-      "observed_utc": "2026-11-29T15:58:55.5743863+00:00",
+      "observed_utc": "2026-11-29T16:58:55.5743863+01:00",
       "disposition": "in progress; six-step recovery started",
       "evidence": [
         "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
@@ -252,19 +252,19 @@
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-  "trigger": "manual",
-  "result": "SUP-008 in progress; recovery inventory started.",
-  "last_poll_utc": "2026-11-29T15:59:27Z",
+  "trigger": "scheduler-triggered",
+  "result": "Recovery pending; two automation launches correlated locally; upstream graphics relevance screened.",
+  "last_poll_utc": "2026-11-29T16:14:38.9761289Z",
   "heartbeat": {
-    "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
+    "result": "Recovery pending; two automation launches correlated locally; upstream graphics relevance screened.",
+    "last_poll_utc": "2026-11-29T16:14:38.9761289Z",
     "blockers": [
-      "Two consecutive scheduler launches still need local run identity and ACK correlation.",
-      "Live refill, worker results and Nagi review dispositions await validation.",
-      "RC5-matched rebuild, upstream integration and package admission await validation."
+      "Live refill, worker publication and Nagi review dispositions remain open.",
+      "RC5-matched component rebuild and package admission remain open."
     ],
-    "validation": "Authenticated inbox read; initial ACK published before recovery actions.",
-    "result": "SUP-008 in progress; recovery inventory started.",
-    "trigger": "manual",
-    "last_poll_utc": "2026-11-29T15:59:27Z"
+    "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
+    "validation": "Local automation sessions 01a22807-3819-7c22-9998-6fa5f3051901 at 15:58:11Z and 01a22814-f47d-7690-931b-26594be72990 at 16:13:11Z; first session records ACK 8ab2a20f (ACK-only verified).",
+    "latest_validated_engineering_evidence": "Fetched upstream d58af2be9: RC5 diverges 1 local / 4 upstream. Changed paths concern SPI evidence, EFI and Windows lab watchdog. Eight saved D3D11/DXVK host test exits were 0 across x64/x86. Both worker and watchdog PID pairs exist; Nagi queue/inbox 12/3, PS5 0/7 (file entries, eligibility unverified).",
+    "trigger": "scheduler-triggered"
   }
 }
