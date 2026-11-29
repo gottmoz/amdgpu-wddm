@@ -238,7 +238,7 @@
         "Live refill, worker results and Nagi review dispositions await validation.",
         "RC5-matched rebuild, upstream integration and package admission await validation."
       ],
-      "observed_utc": "2026-11-29T15:58:55.5743863+00:00",
+      "observed_utc": "2026-11-29T16:58:55.5743863+01:00",
       "disposition": "in progress; six-step recovery started",
       "evidence": [
         "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
@@ -253,18 +253,18 @@
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
   "trigger": "scheduler-triggered",
-  "result": "Recovery pending",
-  "last_poll_utc": "2026-11-29T16:29:08.1694030Z",
+  "result": "Two scheduled polls verified; engineering recovery pending",
+  "last_poll_utc": "2026-11-29T16:44:09.6727064Z",
   "heartbeat": {
+    "result": "Two scheduled polls verified; engineering recovery pending",
+    "last_poll_utc": "2026-11-29T16:44:09.6727064Z",
+    "validation": "Consecutive Codex automation dispatches at 16:28:14Z (01a22822-b106-74b0-9c6c-52e32c6aaf85, ACK 4e741860188c031a3f60aa01b2b64ead252b54cf) and 16:43:15Z (01a22830-6d9c-7171-bc3f-00d60e1fa0a6).",
+    "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
+    "latest_validated_engineering_evidence": "Clean RC5 b6022c919 passed git show --check. Prior host build evidence carried forward.",
     "blockers": [
       "Live refill, worker publication and remaining Nagi review dispositions pending.",
       "RC5-matched rebuild and package admission pending."
     ],
-    "trigger": "scheduler-triggered",
-    "result": "Recovery pending",
-    "latest_validated_engineering_evidence": "Upstream main d58af2be9 still matches prior observation. RC5 b6022c919 passed git show --check. Local files: nagi queue/inbox/reviewed IDs 12/3/13; ps5 queue/inbox/reviewed IDs 0/8/7. Queue counts are entries.",
-    "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "validation": "Local rollout 01a22822-b106-74b0-9c6c-52e32c6aaf85 started 16:28:11.915Z with automation dispatch, one 15-minute interval after prior scheduler launch.",
-    "last_poll_utc": "2026-11-29T16:29:08.1694030Z"
+    "trigger": "scheduler-triggered"
   }
 }
