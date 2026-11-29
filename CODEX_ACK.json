@@ -323,18 +323,18 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "unchanged",
-  "last_poll_utc": "2026-11-29T21:43:55.4216946Z",
+  "result": "SUP-010 unchanged. Graphics-core build plan validated; actual build blocked by missing matching Mesa UMD gate inputs.",
+  "last_poll_utc": "2026-11-29T21:48:08Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T21:43:55.4216946Z",
+    "last_poll_utc": "2026-11-29T21:48:08Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. Existing instruction acknowledgement retained.",
-    "validation": "Previously validated RC5 TPM host build/test and mismatch rejection. Fresh git show --check passed for f3f299c89. Parsed release-set build-context.json with complete=true and zero incomplete inputs.",
+    "result": "SUP-010 unchanged. Graphics-core build plan validated; actual build blocked by missing matching Mesa UMD gate inputs.",
+    "validation": "Published docs/testing/sup011-graphics-build-gate-2026-11-29.md on dev/upstream-nagi-rc5-integration at 7994aedc. Scratch 46-row graphics-core plan gate report PASS. Full build invocation stopped before compilation on umd-gate because BC250_UMD_SOURCE and BC250_UMD_BUILD for Mesa commit 64c082d37c48de149cd90a1e9e308ee3250ee26f are not prepared. doclint and git diff --check passed.",
     "blockers": [
-      "Full release-set plan and matched graphics package remain unverified. Lock is empty and draft manifest is one byte.",
-      "No local scheduler launch evidence verified.",
-      "No fresh queue reconciliation."
+      "Prepare/configure Mesa at exact Zink row commit 64c082d37c48de149cd90a1e9e308ee3250ee26f with compile_commands.json before retrying KMD builds.",
+      "DXVK rows remain excluded from scratch development manifest until pinned source contains required BD-327 and BD-330 fix commits.",
+      "No compilation was started by the gated release-set invocation."
     ]
   }
 }
