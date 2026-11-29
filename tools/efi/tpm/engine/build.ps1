@@ -18,7 +18,7 @@ param(
     [string]$Llvm = 'P:\BC-250\toolchain\llvm-23.1.4-win64\bin',
     [string]$Mingw = 'P:\BC-250\toolchain\llvm-mingw-20261020-ucrt-x86_64',
     [string]$Libtpms = 'P:\BC-250\scratch\t39\tpm-core-check\src',
-    [string]$LibtpmsCommit = '165c303',
+    [string]$LibtpmsCommit = '165c303ccc4784fb3d8cadbb3d71205641ba380b',
     [string]$OpenSslArchive = 'P:\BC-250\scratch\t39\tpm-core-check\openssl-3.5.9.tar.gz',
     [string]$OpenSslSha256 = '603F5602E2EEF00D77FBD429D34DCD5822BB301757A1BC9CDB24C670F1EB859A',
     # The perl of Git for Windows. Its Params::Check needs Locale::Maketext::Simple, which it does not ship.
@@ -70,7 +70,7 @@ $asGcc = @('-D__GNUC__=4', '-D__GNUC_MINOR__=2', '-D__GNUC_PATCHLEVEL__=1')
 $platformHeader = Join-Path $here 'ossl_platform.h'
 
 # ---- the inputs
-$commit = (& git -C $Libtpms rev-parse --short=7 HEAD).Trim()
+$commit = (& git -C $Libtpms rev-parse HEAD).Trim()
 if ($commit -ne $LibtpmsCommit) { throw "libtpms at $Libtpms is $commit, not $LibtpmsCommit" }
 if (& git -C $Libtpms status --porcelain) { throw "libtpms at $Libtpms has local changes" }
 if ((Get-FileHash -Algorithm SHA256 $OpenSslArchive).Hash -ne $OpenSslSha256) { throw "$OpenSslArchive is not the pinned OpenSSL 3.5.9" }
