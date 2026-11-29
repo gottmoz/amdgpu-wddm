@@ -239,7 +239,7 @@
         "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established."
       ],
       "observed_utc": "2026-11-29T16:58:55.5743863+01:00",
-      "disposition": "in progress; Nagi reviews resolved and scoped queue refill validated; RC5 package gates remain open",
+      "disposition": "in progress; reviewed PS5 analysis notes published, Nagi generated notes reviewed",
       "evidence": [
         "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
         "Codex manually read the designated authenticated inbox file on agent/strata-inbox at 2026-11-29T15:59:27Z. The six priorities are in progress.",
@@ -250,7 +250,10 @@
         "PS5 bounded task reports published at 4bfc559e642c7b8e0a30e3c132e0d367906af160 and 3f6518ddeb578829646a2008bac5b03157587989; deterministic stable-entry metadata published at bca55c24f80f48f84eb4a8d115ef22462e4aadb3. No firmware binaries were added.",
         "Nagi worker/watchdog PIDs 37252/31704 remain active. At 16:40Z, NAGI-DXVK-SOURCE-CLOSURE-01 was running, NAGI-KMD-HVCI-PACKAGE-GATE-01 pending, and NAGI-D3D11-VERSION-STAMP-01 retry-scheduled. PS5 worker/watchdog PIDs 31196/5712 remain active.",
         "Reviewed task limits in tools/strata_supervisor.py: defaults are 8192 response tokens, 20000 cumulative output tokens and 900-second task/progress limits; repeated identical calls are guarded. Focused tools.tests.test_strata_limits passed 9 tests.",
-        "Confirmed all three SHA-256 report validation sites in tools/firmware/elf_inventory_summary.py use fullmatch. Replaced a stale synthetic test that incorrectly expected newline-suffixed candidate hashes to be accepted; added/retained renderer regressions for newline-suffixed source and duplicate hashes. Commit 3a375a24b on agent/strata-v3."
+        "Confirmed all three SHA-256 report validation sites in tools/firmware/elf_inventory_summary.py use fullmatch. Replaced a stale synthetic test that incorrectly expected newline-suffixed candidate hashes to be accepted; added/retained renderer regressions for newline-suffixed source and duplicate hashes. Commit 3a375a24b on agent/strata-v3.",
+        "Reviewed five bounded PS5 research reports against their cited project sources and structured metadata. The reports preserve component identity and firmware provenance limits.",
+        "Published five doclint-clean reports on research/ps5-firmware in commit 659436ced679d6c9f2e077432a62ca364ab0f6a3. No firmware binaries or extracts were committed.",
+        "Resolved review metadata for five PS5 outputs as published and five repetitive, incomplete or doclint-failing Nagi reports as rejected for publication. Existing endurance files and AGENT_STATUS.json were not changed."
       ],
       "validation": [
         "Authenticated inbox read and local cron configuration inspection.",
@@ -258,25 +261,28 @@
         "Reviewed each Strata report against its declared source files and corrected unsupported claims before publication; doclint passed on published notes.",
         "Validated all ten new objective templates against the actual Nagi and PS5 worktrees: declared sources exist, outputs are in-root and did not already exist.",
         "Local automation config remains ACTIVE at 15-minute recurrence. One latest rollout ID/ACK correlation is recorded in local automation memory; two consecutive scheduler-run identities with ACK readback remain unproven. This poll is manual.",
-        "PS5 summary, segment-hash grouping, malformed summary, Ghidra JSON and version-delta regression suites passed: 128 tests. Task budget regression suite passed: 9 tests."
+        "PS5 summary, segment-hash grouping, malformed summary, Ghidra JSON and version-delta regression suites passed: 128 tests. Task budget regression suite passed: 9 tests.",
+        "python tools/quality/doclint.py --files on all five PS5 reports: zero findings each.",
+        "Reconciled report counts against PS5_ELF_INVENTORY.json, PS5_ELF_REJECTION_REPORT.json, PS5_SEGMENT_COMPARISON.json and PS5_PUP_ENTRY_COMPARISON.json; stable-entry source SHA-256 and indices matched."
       ],
-      "last_checked_utc": "2026-11-29T16:49:00Z"
+      "last_checked_utc": "2026-11-29T17:07:25Z",
+      "run_status": "manual Codex review/publish; Strata workers and endurance state preserved"
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-  "trigger": "scheduler-triggered",
-  "result": "SUP-008 pending; partial graphics inventory revalidated",
-  "last_poll_utc": "2026-11-29T16:59:24Z",
+  "trigger": "manual",
+  "result": "PS5 reports reviewed and published; five Nagi summaries rejected; SUP-008 open blockers retained",
+  "last_poll_utc": "2026-11-29T17:07:25Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T16:59:24Z",
+    "last_poll_utc": "2026-11-29T17:07:25Z",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "trigger": "scheduler-triggered",
-    "result": "SUP-008 pending; partial graphics inventory revalidated",
-    "validation": "Verified all four local D3D11/DXVK inventory SHA-256 hashes. Clean RC5 b6022c919 matches published ref and passes git show --check. Both worker PIDs present. Local scheduler rollout 01a2283e-2a15-7f23-a5f5-7cb38bf5f029 started 16:58:12 UTC after the 16:43 dispatch.",
+    "trigger": "manual",
+    "result": "Five reviewed PS5 reports published at 659436ced679d6c9f2e077432a62ca364ab0f6a3; Nagi report review recorded.",
+    "validation": "All five PS5 reports pass doclint; structured metadata checks reconcile the reported counts and stable entry hash.",
     "blockers": [
-      "RC5-matched rebuild and package admission pending: llvm-mingw and TPM engine prerequisites missing at documented paths.",
-      "Upstream integration awaits relevant host gates.",
-      "Live worker task publication and refill after consumption still need end-to-end evidence."
+      "RC5-matched rebuild and package admission remain open: llvm-mingw and TPM engine prerequisites were not present at documented integration paths; no RC5-specific build/admission result is claimed.",
+      "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
+      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established."
     ]
   }
 }
