@@ -300,6 +300,51 @@ def generated_sources_available(template):
     return True
 
 
+def task_retry_is_due(task, now):
+    retry_at = task.get("retry_at", 0)
+    return (not isinstance(retry_at, bool) and isinstance(retry_at, (int, float))
+            and retry_at <= now)
+
+
+def task_is_ready(task, branch, now, tasks_by_id):
+    dependencies = task.get("depends_on", [])
+    if (task.get("branch") != branch or task.get("status") not in ("pending", "retry_scheduled")
+            or not task_retry_is_due(task, now)
+            or (worker_profile_active() and task.get("area") not in APPROVED_AREAS)
+            or (APPROVED_TYPES and task.get("task_type", infer_task_type(task.get("area")))
+                not in APPROVED_TYPES)):
+        return False
+    if not isinstance(dependencies, list) or not all(isinstance(task_id, str) for task_id in dependencies):
+        return False
+    return all((dependency := tasks_by_id.get(task_id)) is not None
+               and dependency.get("status") == "done" for task_id in dependencies)
+
+
+def task_path(relative, root, *, writable=False):
+    if not isinstance(relative, str) or not relative:
+        return None
+    try:
+        path = (root / relative).resolve()
+    except (OSError, RuntimeError, ValueError):
+        return None
+    if not path.is_relative_to(root):
+        return None
+    repo_relative = path.relative_to(root)
+    public_manifest = relative == "tools/firmware/cyan_skillfish2.json" and not writable
+    public_tool_source = (repo_relative.as_posix().startswith("tools/firmware/")
+                          and path.suffix.lower() == ".py" and not writable)
+    if (set(part.lower() for part in repo_relative.parts).intersection(worker.FORBIDDEN_PARTS)
+            and not public_manifest and not public_tool_source):
+        return None
+    if (path.name.lower().startswith((".env", "credential", "secret"))
+            or path.suffix.lower() in {".pem", ".key", ".pfx", ".p12"}):
+        return None
+    if writable and (path.suffix.lower() not in worker.TEXT_SUFFIXES
+                     or (path.exists() and path.stat().st_size > 1_000_000)):
+        return None
+    return path
+
+
 def replenish_backlog(branch, floor=20):
     """Queue only reviewed, source-scoped objectives until the useful backlog floor."""
     if not OBJECTIVES.exists():
@@ -308,9 +353,18 @@ def replenish_backlog(branch, floor=20):
     templates = json.loads(OBJECTIVES.read_text(encoding="utf-8"))["tasks"]
     other_queues = [INBOX_QUEUE, GENERATED_QUEUE, XBOX_QUEUE]
     known_tasks = queue["tasks"] + [t for path in other_queues for t in load(path)["tasks"]]
-    ready = sum(t.get("branch")==branch and t.get("status") in ("pending","retry_scheduled","running") for t in known_tasks)
+    now = time.time()
+    tasks_by_id = {task.get("id"): task for task in known_tasks if task.get("id")}
+    ready = sum(task_is_ready(task, branch, now, tasks_by_id) for task in known_tasks)
     known = {t["id"] for t in known_tasks}
     known_objectives = {task_key(t) for t in known_tasks if isinstance(t.get("objective"), str)}
+    root = ROOT.resolve()
+    reserved_outputs = set()
+    for existing in known_tasks:
+        for target in existing.get("allowed_writes", []):
+            path = task_path(target, root, writable=True)
+            if path is not None:
+                reserved_outputs.add(str(path).casefold())
     added = 0
     for template in templates:
         if ready >= floor: break
@@ -325,20 +379,32 @@ def replenish_backlog(branch, floor=20):
                     or (APPROVED_TYPES and task_type not in APPROVED_TYPES)):
                 continue
         sources = template.get("sources")
-        if not isinstance(sources, list) or not sources or any(not (ROOT / source).is_file() for source in sources):
+        source_paths = [task_path(source, root) for source in sources] if isinstance(sources, list) else []
+        if not source_paths or any(path is None or not path.is_file() for path in source_paths):
             continue
         outputs = template.get("allowed_writes")
         if not isinstance(outputs, list) or not outputs:
             continue
-        root = ROOT.resolve()
-        output_paths = [(ROOT / target).resolve() for target in outputs]
-        if any(not path.is_relative_to(root) or path.exists() for path in output_paths):
+        output_paths = [task_path(target, root, writable=True) for target in outputs]
+        output_keys = [str(path).casefold() for path in output_paths if path is not None]
+        if (len(output_keys) != len(outputs) or len(set(output_keys)) != len(output_keys)
+                or any(path.exists() for path in output_paths if path is not None)
+                or reserved_outputs.intersection(output_keys)):
             continue
         task = dict(template, branch=branch, status="pending")
         task.setdefault("task_type", infer_task_type(task.get("area")))
         task.setdefault("publish", False)
         task.setdefault("verify", [["python","tools/quality/doclint.py","--files",*task["allowed_writes"]]])
-        queue["tasks"].append(task); known.add(task["id"]); known_objectives.add(objective_key); ready += 1; added += 1
+        if not task_is_ready(task, branch, now, tasks_by_id):
+            continue
+        queue["tasks"].append(task)
+        known_tasks.append(task)
+        tasks_by_id[task["id"]] = task
+        known.add(task["id"])
+        known_objectives.add(objective_key)
+        reserved_outputs.update(output_keys)
+        ready += 1
+        added += 1
     if added: save(task_queue_path(), queue)
     return added
 
@@ -351,18 +417,23 @@ def generate_followup_reviews(branch, floor=5):
 def next_task(branch):
     now = time.time()
     paths = (INBOX_QUEUE, GENERATED_QUEUE, XBOX_QUEUE, task_queue_path())
-    candidates = [(path, task) for path in paths for task in load(path)["tasks"]
-                  if task.get("branch") == branch and task.get("status") in ("pending", "retry_scheduled", "running")
-                  and (not worker_profile_active() or task.get("area") in APPROVED_AREAS)
-                  and (not APPROVED_TYPES or task.get("task_type", infer_task_type(task.get("area"))) in APPROVED_TYPES)
-                  and task.get("retry_at", 0) <= now]
-    if not candidates:
-        return None, None
-    # Recover an existing lease first; otherwise rotate areas so a large queue
-    # in one project cannot starve independent work.
-    running = next(((path, task) for path, task in candidates if task.get("status") == "running"), None)
+    all_tasks = [task for path in paths for task in load(path)["tasks"]]
+    tasks_by_id = {task.get("id"): task for task in all_tasks if task.get("id")}
+    scoped = [(path, task) for path in paths for task in load(path)["tasks"]
+              if task.get("branch") == branch
+              and (not worker_profile_active() or task.get("area") in APPROVED_AREAS)
+              and (not APPROVED_TYPES or task.get("task_type", infer_task_type(task.get("area")))
+                   in APPROVED_TYPES)]
+    # Running entries are recoverable leases; only immediately runnable work
+    # contributes to the ready count and may start a new attempt.
+    running = next(((path, task) for path, task in scoped if task.get("status") == "running"
+                    and task_retry_is_due(task, now)), None)
     if running:
         return running
+    candidates = [(path, task) for path, task in scoped
+                  if task_is_ready(task, branch, now, tasks_by_id)]
+    if not candidates:
+        return None, None
     rotation = load(AREA_ROTATION)
     areas = list(dict.fromkeys(task.get("area", "GENERAL") for _, task in candidates))
     last = rotation.get("last_area")

@@ -1,7 +1,10 @@
 """Host-only checks for the continuous Strata coordinator."""
 
 import json
+import os
 from pathlib import Path
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -197,6 +200,130 @@ class CoordinatorTests(unittest.TestCase):
             path, task = daemon.next_task("agent/strata-v2")
         self.assertEqual(path, root_queue)
         self.assertEqual(task["id"], "T-0")
+
+    def test_replenishment_counts_only_immediately_runnable_tasks(self):
+        base = Path(self.temp.name)
+        queue = base / "TASK_QUEUE.json"
+        objectives = base / "STRATA_OBJECTIVES.json"
+        (base / "README.md").write_text("source fixture\n", encoding="utf-8")
+        daemon.save(queue, {"schema_version": 1, "tasks": [
+            {"id": "ready", "branch": "agent/strata-v2", "status": "pending"},
+            {"id": "retry-due", "branch": "agent/strata-v2", "status": "retry_scheduled",
+             "retry_at": 0},
+            {"id": "retry-later", "branch": "agent/strata-v2", "status": "retry_scheduled",
+             "retry_at": 9_999_999_999},
+            {"id": "lease", "branch": "agent/strata-v2", "status": "running"},
+        ]})
+        daemon.save(objectives, {"schema_version": 1, "tasks": [
+            {"id": f"new-{i}", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": f"Review source {i}", "sources": ["README.md"],
+             "allowed_writes": [f"out/{i}.md"]} for i in range(3)
+        ]})
+        with patch.object(daemon, "ROOT", base), patch.object(daemon, "QUEUE", queue), \
+                patch.object(daemon, "OBJECTIVES", objectives), \
+                patch.object(daemon, "worker_profile_active", return_value=False):
+            added = daemon.replenish_backlog("agent/strata-v2", floor=4)
+        self.assertEqual(added, 2)
+        queued = daemon.load(queue)["tasks"]
+        self.assertEqual([t["id"] for t in queued[-2:]], ["new-0", "new-1"])
+
+    def test_replenishment_skips_missing_dependencies_and_reserved_outputs(self):
+        base = Path(self.temp.name)
+        queue = base / "TASK_QUEUE.json"
+        objectives = base / "STRATA_OBJECTIVES.json"
+        (base / "README.md").write_text("source fixture\n", encoding="utf-8")
+        daemon.save(queue, {"schema_version": 1, "tasks": [
+            {"id": "done-output", "branch": "agent/strata-v2", "status": "done",
+             "allowed_writes": ["out/reserved.md"]},
+        ]})
+        daemon.save(objectives, {"schema_version": 1, "tasks": [
+            {"id": "missing-dep", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": "Blocked by an unknown predecessor.", "depends_on": ["absent"],
+             "sources": ["README.md"], "allowed_writes": ["out/blocked.md"]},
+            {"id": "duplicate-output", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": "Must not claim a reserved output.", "sources": ["README.md"],
+             "allowed_writes": ["out/reserved.md"]},
+            {"id": "unsafe-source", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": "Must not read outside the worktree.", "sources": ["../outside.md"],
+             "allowed_writes": ["out/unsafe.md"]},
+            {"id": "unsafe-output", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": "Must not write outside the worktree.", "sources": ["README.md"],
+             "allowed_writes": ["../outside-output.md"]},
+        ]})
+        with patch.object(daemon, "ROOT", base), patch.object(daemon, "QUEUE", queue), \
+                patch.object(daemon, "OBJECTIVES", objectives), \
+                patch.object(daemon, "worker_profile_active", return_value=False):
+            self.assertEqual(daemon.replenish_backlog("agent/strata-v2", floor=1), 0)
+        self.assertEqual([t["id"] for t in daemon.load(queue)["tasks"]], ["done-output"])
+
+    def test_replenishment_rejects_symlink_source_and_output_escapes(self):
+        base = Path(self.temp.name)
+        queue = base / "TASK_QUEUE.json"
+        objectives = base / "STRATA_OBJECTIVES.json"
+        (base / "README.md").write_text("source fixture\n", encoding="utf-8")
+        outside = base.parent / f"{base.name}-outside"
+        outside.mkdir()
+        (outside / "input.md").write_text("outside fixture\n", encoding="utf-8")
+        self.addCleanup(lambda: shutil.rmtree(outside, ignore_errors=True))
+        link = base / "escape"
+        try:
+            if os.name == "nt":
+                result = subprocess.run(["cmd.exe", "/c", "mklink", "/J", str(link), str(outside)],
+                                        capture_output=True, text=True, check=False)
+                if result.returncode:
+                    self.skipTest(f"directory junction is unavailable: {result.stderr or result.stdout}")
+            else:
+                link.symlink_to(outside, target_is_directory=True)
+        except OSError as error:
+            self.skipTest(f"directory link is unavailable: {error}")
+        daemon.save(queue, {"schema_version": 1, "tasks": []})
+        daemon.save(objectives, {"schema_version": 1, "tasks": [
+            {"id": "symlink-source", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": "Reject source symlink escape.", "sources": ["escape/input.md"],
+             "allowed_writes": ["out/source.md"]},
+            {"id": "symlink-output", "branch": "agent/strata-v2", "area": "PS5",
+             "objective": "Reject output symlink escape.", "sources": ["README.md"],
+             "allowed_writes": ["escape/output.md"]},
+        ]})
+        with patch.object(daemon, "ROOT", base), patch.object(daemon, "QUEUE", queue), \
+                patch.object(daemon, "OBJECTIVES", objectives), \
+                patch.object(daemon, "worker_profile_active", return_value=False):
+            self.assertEqual(daemon.replenish_backlog("agent/strata-v2", floor=1), 0)
+        self.assertEqual(daemon.load(queue)["tasks"], [])
+
+    def test_next_task_skips_unresolved_dependency(self):
+        path = Path(self.temp.name) / "TASK_QUEUE.json"
+        daemon.save(path, {"schema_version": 1, "tasks": [
+            {"id": "blocked", "branch": "agent/strata-v2", "status": "pending",
+             "depends_on": ["missing"]},
+            {"id": "ready", "branch": "agent/strata-v2", "status": "pending"},
+        ]})
+        with patch.object(daemon, "ROOT", Path(self.temp.name)), patch.object(daemon, "QUEUE", path):
+            selected_path, selected = daemon.next_task("agent/strata-v2")
+        self.assertEqual(selected_path, path)
+        self.assertEqual(selected["id"], "ready")
+
+    def test_next_task_skips_malformed_retry_and_dependency_metadata(self):
+        path = Path(self.temp.name) / "TASK_QUEUE.json"
+        daemon.save(path, {"schema_version": 1, "tasks": [
+            {"id": "bad-retry", "branch": "agent/strata-v2", "status": "pending",
+             "retry_at": "now"},
+            {"id": "bad-dependency", "branch": "agent/strata-v2", "status": "pending",
+             "depends_on": [None]},
+            {"id": "ready", "branch": "agent/strata-v2", "status": "pending"},
+        ]})
+        with patch.object(daemon, "ROOT", Path(self.temp.name)), patch.object(daemon, "QUEUE", path):
+            selected_path, selected = daemon.next_task("agent/strata-v2")
+        self.assertEqual(selected_path, path)
+        self.assertEqual(selected["id"], "ready")
+
+    def test_task_path_keeps_existing_sensitive_path_restrictions(self):
+        root = Path(self.temp.name).resolve()
+        self.assertIsNone(daemon.task_path("scratch/source.md", root))
+        self.assertIsNone(daemon.task_path("firmware/source.md", root))
+        self.assertIsNone(daemon.task_path("credential.json", root))
+        self.assertIsNone(daemon.task_path("private.pem", root))
+        self.assertIsNone(daemon.task_path("out/tool.exe", root, writable=True))
 
     def test_replenishment_preserves_explicit_publication_policy(self):
         base = Path(self.temp.name)
