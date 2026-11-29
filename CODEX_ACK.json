@@ -323,18 +323,18 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. The exact Mesa object is absent from the three checked local Mesa clones.",
-  "last_poll_utc": "2026-11-29T22:14:06.8478129Z",
+  "result": "SUP-010 unchanged. Exact Mesa source pin confirmed upstream.",
+  "last_poll_utc": "2026-11-29T22:29:48.5056256Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T22:14:06.8478129Z",
+    "last_poll_utc": "2026-11-29T22:29:48.5056256Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. The exact Mesa object is absent from the three checked local Mesa clones.",
-    "validation": "Published docs/testing/sup011-graphics-build-gate-2026-11-29.md on dev/upstream-nagi-rc5-integration at 7994aedc. Scratch 46-row graphics-core plan gate report PASS. Full build invocation stopped before compilation on umd-gate because BC250_UMD_SOURCE and BC250_UMD_BUILD for Mesa commit 64c082d37c48de149cd90a1e9e308ee3250ee26f are not prepared. doclint and git diff --check passed. Local Meson metadata links the three Zink compilation databases to Mesa source HEAD 05e6c9622e135ac2aeaf56ec70222642627e2162. The scratch graphics-core plan passed; the matching Mesa UMD gate remains open. git cat-file found no object for the required revision in mesa-radv-build-src, mesa, or mesa-amdgpu-wddm. RC5 b6022c919 passed git show --check.",
+    "result": "SUP-010 unchanged. Exact Mesa source pin confirmed upstream.",
+    "validation": "Authenticated GitHub commit lookup returned exact manifest pin 64c082d37c48de149cd90a1e9e308ee3250ee26f from D-Ogi/mesa-amdgpu-wddm. Shallow fetch into isolated local source repository succeeded and git cat-file verified the pinned commit object. Prior validation: 46-row graphics-core plan passed; build stopped at the matched UMD gate before compilation.",
     "blockers": [
-      "Prepare/configure Mesa at exact Zink row commit 64c082d37c48de149cd90a1e9e308ee3250ee26f with compile_commands.json before retrying KMD builds.",
-      "DXVK rows remain excluded from scratch development manifest until pinned source contains required BD-327 and BD-330 fix commits.",
-      "No compilation was started by the gated release-set invocation."
+      "Exact Mesa source must be configured and produce compile_commands.json for the matching UMD gate.",
+      "DXVK pin lacks required BD-327 and BD-330 changes for the scratch development manifest.",
+      "Matching graphics package and live Strata refill proof remain open."
     ]
   }
 }
