@@ -235,13 +235,13 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T02:29:08.875345Z",
+  "last_poll_utc": "2026-11-29T02:44:10.1233222Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T02:29:08.875345Z",
+    "last_poll_utc": "2026-11-29T02:44:10.1233222Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Local RC5 HEAD b6022c9192a1081049e9b0bac72361795de2bdc9 passed git show --check. Previous poll recorded four matching D3D11/DXVK artifact hashes and passing saved x64/x86 host logs.",
+    "validation": "Four local D3D11/DXVK DLLs matched the partial inventory SHA256 values and expected x64/x86 PE machine types. Prior RC5 integration b6022c919 passed git show --check.",
     "blockers": [
       "Zero ready tasks in inspected queues; automatic refill and required live publications unverified. Three Nagi reviewed IDs recorded; full dispositions unverified.",
       "RC5-matched rebuild, admission and package validation pending.",
