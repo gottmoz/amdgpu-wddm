@@ -276,14 +276,14 @@
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
   "trigger": "scheduler-triggered",
-  "result": "Two consecutive scheduler launches corroborated by local rollout records; RC5 checkout matches published integration tip",
-  "last_poll_utc": "2026-11-29T17:29:17.6247867Z",
+  "result": "SUP-008 remains open; 7 engine ABI host tests passed on RC5 integration",
+  "last_poll_utc": "2026-11-29T17:44:02.0365958Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T17:29:17.6247867Z",
+    "last_poll_utc": "2026-11-29T17:44:02.0365958Z",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
     "trigger": "scheduler-triggered",
-    "result": "Two consecutive scheduler launches corroborated by local rollout records; RC5 checkout matches published integration tip",
-    "validation": "Local rollout records 01a2284b-e6aa-7062-be6d-b6138b20a332 (17:13:12 UTC) and 01a22859-a30c-7382-a0a1-75da1d01f401 (17:28:12 UTC) contain the same automation ID and chained Last run times. Prior ACK 11343080d8f268c80574c0b684075fe3e471dfe9 is preserved with its original manual label. Clean RC5 HEAD equals published b6022c9192a1081049e9b0bac72361795de2bdc9; git show --check passed. Prior inventory verified four D3D11/DXVK DLL hashes.",
+    "result": "SUP-008 remains open; 7 engine ABI host tests passed on RC5 integration",
+    "validation": "Local rollout 01a22867-5f90-7bf0-90e9-304a4ca63219 recorded the scheduled automation at 17:43:15 UTC and chained the 17:28:12 UTC last run. Clean RC5 b6022c9192a1081049e9b0bac72361795de2bdc9: python -B -m unittest test_engine_abi passed 7/7 host tests.",
     "blockers": [
       "Live Strata refill and task publication remain unverified.",
       "RC5-matched package gates await documented llvm-mingw and TPM engine prerequisites."
