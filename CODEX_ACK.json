@@ -287,22 +287,37 @@
         "TPM host recipe requires llvm-mingw 20261020 UCRT x86_64, clean libtpms 165c303 and OpenSSL 3.5.9 archive SHA256 603F5602E2EEF00D77FBD429D34DCD5822BB301757A1BC9CDB24C670F1EB859A. All three absent at recipe defaults. RC5-matched build and package admission remain open.",
         "Two live consume/refill cycles and review reconciliation remain open."
       ]
+    },
+    {
+      "instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
+      "observed_utc": "2026-11-29T20:29:14.7331865Z",
+      "disposition": "in progress",
+      "evidence": [
+        "Published integration 05a3e96bb: pinned TPM engine host build and host test exited 0; all three mutation controls failed as expected. Local engine archive SHA-256 matches the committed evidence note. Upstream main resolves to d58af2be9."
+      ],
+      "validation": [
+        "Archive hash and integration branch readback verified this poll."
+      ],
+      "blockers": [
+        "Matched RC5 graphics package and component identity gates remain open.",
+        "Live Strata consume/refill cycles and review reconciliation are unverified."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
+  "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-009 pending",
-  "last_poll_utc": "2026-11-29T20:14:11.0141861Z",
+  "result": "SUP-010 in progress",
+  "last_poll_utc": "2026-11-29T20:29:14.7331865Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T20:14:11.0141861Z",
-    "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
+    "last_poll_utc": "2026-11-29T20:29:14.7331865Z",
+    "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-009 pending",
-    "validation": "RC5 b6022c919: 7 engine ABI host tests passed this poll. Latest pinned TPM recipe stopped in OpenSSL Configure at missing Pod::Text (exit 1).",
+    "result": "SUP-010 in progress",
+    "validation": "Published integration 05a3e96bb: pinned TPM engine host build and host test exited 0; all three mutation controls failed as expected. Local engine archive SHA-256 matches the committed evidence note. Upstream main resolves to d58af2be9.",
     "blockers": [
-      "Host Perl Pod::Text dependency blocks the TPM build",
-      "Matched graphics package, live refill and review reconciliation pending",
-      "No verified local scheduler launch for this poll"
+      "Matched RC5 graphics package and component identity gates remain open.",
+      "Live Strata consume/refill cycles and review reconciliation are unverified.",
+      "Local scheduler dispatch unverified for this poll."
     ]
   }
 }
