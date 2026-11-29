@@ -235,15 +235,15 @@
   "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
   "trigger": "manual",
   "result": "SUP-007 pending",
-  "last_poll_utc": "2026-11-29T03:29:19.6105217+00:00",
+  "last_poll_utc": "2026-11-29T03:44:19.5375830+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T03:29:19.6105217+00:00",
+    "last_poll_utc": "2026-11-29T03:44:19.5375830+00:00",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Local RC5 b6022c919 passed git show --check and its worktree was clean. Nagi recorded three reviewed task IDs. Recorded Nagi worker PID present: True. Prior partial D3D11/DXVK inventory remains the latest build evidence.",
+    "validation": "Clean RC5 integration worktree b6022c919 passed git show --check. Local Nagi review registry contains three task IDs. Prior partial D3D11/DXVK inventory remains latest build evidence.",
     "blockers": [
-      "Automatic refill, live publications and eight Nagi review dispositions remain unverified.",
+      "Automatic refill, live task publication and eight Nagi review dispositions remain unverified.",
       "RC5-matched rebuild, admission and package validation remain open.",
       "Local scheduler launch evidence unavailable."
     ]
