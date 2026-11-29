@@ -292,17 +292,17 @@
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
   "result": "SUP-009 pending",
-  "last_poll_utc": "2026-11-29T19:44:16.0910786Z",
+  "last_poll_utc": "2026-11-29T20:00:22.3736450Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T19:44:16.0910786Z",
+    "last_poll_utc": "2026-11-29T20:00:22.3736450Z",
     "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
     "trigger": "manual",
     "result": "SUP-009 pending",
-    "validation": "RC5 b6022c919 passed all seven engine ABI host tests and git show --check. Git Perl loaded local Pod::Usage and ExtUtils::MakeMaker via temporary PERL5LIB. OpenSSL configdata.pm passed perl -c.",
+    "validation": "Clean RC5 b6022c919 ran the pinned TPM engine recipe in a fresh host output directory. OpenSSL Configure advanced past Pod::Usage loading and failed with missing Pod::Text (exit 1). Prior RC5 engine ABI host suite: 7 passed.",
     "blockers": [
-      "TPM host build needs a full retry with the verified module path",
-      "Matched package, live refill and review reconciliation pending",
-      "Scheduler provenance unverified for this poll"
+      "Supply Pod::Text and its dependencies to the host Perl environment, then rerun the TPM build and host test",
+      "Matched graphics package, live refill and review reconciliation pending",
+      "Local scheduler launch evidence unavailable for this poll"
     ]
   }
 }
