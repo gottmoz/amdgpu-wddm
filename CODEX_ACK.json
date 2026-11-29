@@ -239,19 +239,22 @@
         "RC5-matched rebuild, upstream integration and package admission await validation."
       ],
       "observed_utc": "2026-11-29T15:58:55.5743863+00:00",
-      "disposition": "pending",
+      "disposition": "in progress; six-step recovery started",
       "evidence": [
-        "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established."
+        "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
+        "Codex manually read the designated authenticated inbox file on agent/strata-inbox at 2026-11-29T15:59:27Z. The six priorities are in progress."
       ],
       "validation": [
-        "Authenticated inbox read and local cron configuration inspection."
-      ]
+        "Authenticated inbox read and local cron configuration inspection.",
+        "Initial ACK update preserves prior acknowledgement history. Scheduler trigger is recorded as manual until local run identity is proven."
+      ],
+      "last_checked_utc": "2026-11-29T15:59:27Z"
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
   "trigger": "manual",
-  "result": "SUP-008 pending",
-  "last_poll_utc": "2026-11-29T15:58:55.5743863+00:00",
+  "result": "SUP-008 in progress; recovery inventory started.",
+  "last_poll_utc": "2026-11-29T15:59:27Z",
   "heartbeat": {
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
     "blockers": [
@@ -259,9 +262,9 @@
       "Live refill, worker results and Nagi review dispositions await validation.",
       "RC5-matched rebuild, upstream integration and package admission await validation."
     ],
-    "validation": "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
-    "result": "SUP-008 pending",
+    "validation": "Authenticated inbox read; initial ACK published before recovery actions.",
+    "result": "SUP-008 in progress; recovery inventory started.",
     "trigger": "manual",
-    "last_poll_utc": "2026-11-29T15:58:55.5743863+00:00"
+    "last_poll_utc": "2026-11-29T15:59:27Z"
   }
 }
