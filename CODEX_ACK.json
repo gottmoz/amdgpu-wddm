@@ -237,11 +237,11 @@
   "result": "SUP-007 pending",
   "last_poll_utc": "2026-11-29T00:29:26.695424Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T00:29:26.695424Z",
+    "last_poll_utc": "2026-11-29T00:44:23.6216419Z",
     "observed_instruction_id": "SUP-007-GRAPHICS-REFILL-20261128",
     "trigger": "manual",
     "result": "SUP-007 pending",
-    "validation": "Two live Strata worker/watchdog pairs identified by profile. Nagi and PS5 endurance snapshots both report no eligible ready task. Local RC5 HEAD b6022c9192a1081049e9b0bac72361795de2bdc9 passed git show --check. Prior verified D3D11/DXVK evidence covers four DLL SHA256 hashes and PE architecture/type checks.",
+    "validation": "Saved D3D11/DXVK host test logs record four successful exits per architecture (x64 and x86).",
     "blockers": [
       "Nagi and PS5 lack eligible work. Nagi bounded-source rejection and review dispositions remain open.",
       "RC5-matched rebuild, admission and package gates remain open.",
