@@ -292,17 +292,17 @@
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
   "result": "SUP-009 pending",
-  "last_poll_utc": "2026-11-29T20:00:22.3736450Z",
+  "last_poll_utc": "2026-11-29T20:14:11.0141861Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T20:00:22.3736450Z",
+    "last_poll_utc": "2026-11-29T20:14:11.0141861Z",
     "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
     "trigger": "manual",
     "result": "SUP-009 pending",
-    "validation": "Clean RC5 b6022c919 ran the pinned TPM engine recipe in a fresh host output directory. OpenSSL Configure advanced past Pod::Usage loading and failed with missing Pod::Text (exit 1). Prior RC5 engine ABI host suite: 7 passed.",
+    "validation": "RC5 b6022c919: 7 engine ABI host tests passed this poll. Latest pinned TPM recipe stopped in OpenSSL Configure at missing Pod::Text (exit 1).",
     "blockers": [
-      "Supply Pod::Text and its dependencies to the host Perl environment, then rerun the TPM build and host test",
+      "Host Perl Pod::Text dependency blocks the TPM build",
       "Matched graphics package, live refill and review reconciliation pending",
-      "Local scheduler launch evidence unavailable for this poll"
+      "No verified local scheduler launch for this poll"
     ]
   }
 }
