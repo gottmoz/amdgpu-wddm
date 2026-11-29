@@ -290,34 +290,73 @@
     },
     {
       "instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
-      "observed_utc": "2026-11-29T20:29:14.7331865Z",
-      "disposition": "in progress",
+      "observed_utc": "2026-11-29T20:35:29Z",
+      "disposition": "in progress; TPM engine host build validated and worker queues refilled",
       "evidence": [
-        "Published integration 05a3e96bb: pinned TPM engine host build and host test exited 0; all three mutation controls failed as expected. Local engine archive SHA-256 matches the committed evidence note. Upstream main resolves to d58af2be9."
+        "Read SUP-010-OVERNIGHT-ENGINEERING-20261129 from agent/strata-inbox/CODEX_INSTRUCTIONS.md, blob 1a91017e1b844d9265ccfa9a148c0b003d9245f6.",
+        "Published TPM build correction and report on dev/upstream-nagi-rc5-integration, commit 05a3e96bb400f74d2119af6e5b53d485de90678c.",
+        "Pinned libtpms 165c303 and OpenSSL 3.5.9 host build exited 0. The generated public header stayed in scratch. The host test passed with zero failed assertions. Three mutation cases failed as expected.",
+        "TPM outputs were verified outside Git: tpm_engine.lib 9246976 bytes; size_probe.efi 2205696 bytes; engine_test.exe 2224128 bytes. Their hashes are in the committed build report.",
+        "RC5 packagecheck regression suite: 38 passed, 6 skipped. RC5 build identity and ABI suites: 55 passed, 1 skipped.",
+        "The RC5 source branch now matches upstream main d58af2be9cc84e4f09ebdc28d1f7a3573ba4ae9e; no newer upstream commit was found.",
+        "Verified V3 commit aef4077d7 at the running worker source path. PS5 worker/watchdog 31196/5712 and Nagi 37252/31704 are alive.",
+        "Added five PS5 and five Nagi bounded tasks to TASK_INBOX.json, commit 06920ee2a77370d636e8e7dd9f811e050df56ce1. At 20:34Z both workers had accepted and started one task.",
+        "Current worker status at 20:34Z: PS5 12 completed, 1 failed, 5 pending reviews; Nagi 17 completed, 5 failed, 4 pending reviews. Remaining new tasks are queued."
       ],
       "validation": [
-        "Archive hash and integration branch readback verified this poll."
+        "Full TPM engine build from the clean pinned source checkout exited 0 and generated its header under the output directory.",
+        "Host test reported PASS with zero failed checks; expected mutation failures were observed for pcr-after-resume, volatile-intact, and gcm-tag.",
+        "python tools/quality/doclint.py --files docs/testing/tpm-engine-host-build-2026-11-29.md: 0 findings.",
+        "git diff --check passed before commit. Commit 05a3e96bb was pushed to the requested RC5 integration branch.",
+        "python -m unittest discover -s tools/packagecheck -p test_*.py: 44 tests, 38 passed and 6 skipped.",
+        "Six RC5 build and ABI modules: 56 tests, 55 passed and 1 skipped."
       ],
       "blockers": [
-        "Matched RC5 graphics package and component identity gates remain open.",
-        "Live Strata consume/refill cycles and review reconciliation are unverified."
-      ]
+        "The two active workers have not yet completed a new SUP-010 task, so validation and publication of their results remain pending.",
+        "Review disposition counters need reconciliation against durable review records.",
+        "A complete graphics package is not validated. Component source identity, x86/x64 pairing, package admission, and runtime compatibility remain open.",
+        "This poll is manual. No local scheduler-trigger launch was observed for this run, although the 15-minute automation remains configured ACTIVE.",
+        "Meson is absent from the active Python environment. CMake 4.1.2 and Ninja 1.12.1 are present. The TPM recipe does not use these tools."
+      ],
+      "run_status": "manual Codex execution; PS5 and Nagi workers accepted new tasks"
     }
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 in progress",
-  "last_poll_utc": "2026-11-29T20:29:14.7331865Z",
+  "result": "SUP-010 in progress. TPM engine host build passed. Ten bounded Strata tasks were added and two are running.",
+  "last_poll_utc": "2026-11-29T20:35:29Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T20:29:14.7331865Z",
+    "last_poll_utc": "2026-11-29T20:35:29Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 in progress",
-    "validation": "Published integration 05a3e96bb: pinned TPM engine host build and host test exited 0; all three mutation controls failed as expected. Local engine archive SHA-256 matches the committed evidence note. Upstream main resolves to d58af2be9.",
+    "result": "SUP-010 in progress. TPM engine host build passed. Ten bounded Strata tasks were added and two are running.",
+    "validation": "TPM engine host build exit 0; host test passed; packagecheck 38 passed/6 skipped; RC5 identity and ABI tests 55 passed/1 skipped.",
     "blockers": [
-      "Matched RC5 graphics package and component identity gates remain open.",
-      "Live Strata consume/refill cycles and review reconciliation are unverified.",
-      "Local scheduler dispatch unverified for this poll."
-    ]
+      "The two active workers have not yet completed a new SUP-010 task, so validation and publication of their results remain pending.",
+      "Review disposition counters need reconciliation against durable review records.",
+      "A complete graphics package is not validated. Component source identity, x86/x64 pairing, package admission, and runtime compatibility remain open.",
+      "This poll is manual. No local scheduler-trigger launch was observed for this run, although the 15-minute automation remains configured ACTIVE.",
+      "Meson is absent from the active Python environment. CMake 4.1.2 and Ninja 1.12.1 are present. The TPM recipe does not use these tools."
+    ],
+    "strata": {
+      "ps5": {
+        "worker_pid": 31196,
+        "watchdog_pid": 5712,
+        "running_task": "IN-RE03-PS5-SIX-CANDIDATE-GAP-SUP10",
+        "ready_tasks": 4,
+        "completed": 12,
+        "failed": 1,
+        "pending_reviews": 5
+      },
+      "nagi": {
+        "worker_pid": 37252,
+        "watchdog_pid": 31704,
+        "running_task": "IN-NAGI-TMP-HEADER-REVIEW-SUP10",
+        "ready_tasks": 4,
+        "completed": 17,
+        "failed": 5,
+        "pending_reviews": 4
+      }
+    }
   }
 }
