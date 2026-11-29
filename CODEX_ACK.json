@@ -292,15 +292,15 @@
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
   "result": "SUP-009 pending",
-  "last_poll_utc": "2026-11-29T19:29:09.6583665Z",
+  "last_poll_utc": "2026-11-29T19:44:16.0910786Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T19:29:09.6583665Z",
+    "last_poll_utc": "2026-11-29T19:44:16.0910786Z",
     "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
     "trigger": "manual",
     "result": "SUP-009 pending",
-    "validation": "RC5 b6022c919 passed git show --check. Inspected the retained host retry log: OpenSSL configdata.pm aborts while loading Pod::Usage. No alternate Perl found on PATH or at the checked Strawberry/MSYS2 default paths.",
+    "validation": "RC5 b6022c919 passed all seven engine ABI host tests and git show --check. Git Perl loaded local Pod::Usage and ExtUtils::MakeMaker via temporary PERL5LIB. OpenSSL configdata.pm passed perl -c.",
     "blockers": [
-      "Compatible Perl required for TPM host build",
+      "TPM host build needs a full retry with the verified module path",
       "Matched package, live refill and review reconciliation pending",
       "Scheduler provenance unverified for this poll"
     ]
