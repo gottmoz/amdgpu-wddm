@@ -238,7 +238,7 @@
         "Live refill, worker results and Nagi review dispositions await validation.",
         "RC5-matched rebuild, upstream integration and package admission await validation."
       ],
-      "observed_utc": "2026-11-29T16:58:55.5743863+01:00",
+      "observed_utc": "2026-11-29T15:58:55.5743863+00:00",
       "disposition": "in progress; six-step recovery started",
       "evidence": [
         "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
