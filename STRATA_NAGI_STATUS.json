@@ -1,15 +1,15 @@
 {
-  "utc": "2026-11-29T16:45:57Z",
-  "state": "idle",
-  "current_task_id": null,
-  "research_area": null,
+  "utc": "2026-11-29T16:46:59Z",
+  "state": "working",
+  "current_task_id": "NAGI-KMD-HVCI-PACKAGE-GATE-01",
+  "research_area": "NAGI",
   "completed_count": 17,
   "failed_count": 4,
   "tool_calls": 103,
   "input_tokens": 539785,
   "output_tokens": 141359,
   "last_successful_validation_utc": "2026-11-29T16:45:54Z",
-  "uptime_seconds": 200141,
+  "uptime_seconds": 200203,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 3574.1,
   "idle_seconds": 188186.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 4,
   "published_commits": 8,
   "last_successful_commit": "697313205d3dd256645b06298787bdd42256a530",
-  "next_task_id": "NAGI-KMD-HVCI-PACKAGE-GATE-01",
+  "next_task_id": null,
   "work_branch": "agent/strata-nagi"
 }
