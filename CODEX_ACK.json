@@ -234,37 +234,46 @@
     {
       "instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
       "blockers": [
-        "Two consecutive scheduler launches still need local run identity and ACK correlation.",
-        "Live refill, worker results and Nagi review dispositions await validation.",
-        "RC5-matched rebuild, upstream integration and package admission await validation."
+        "RC5-matched rebuild and package admission remain open: prerequisite llvm-mingw and TPM engine were absent at documented locations, so no RC5-specific build or admission result is claimed.",
+        "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
+        "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not yet independently established."
       ],
       "observed_utc": "2026-11-29T16:58:55.5743863+01:00",
-      "disposition": "in progress; six-step recovery started",
+      "disposition": "in progress; Nagi reviews resolved and scoped queue refill validated; RC5 package gates remain open",
       "evidence": [
         "Existing local Codex cron is ACTIVE with a 15-minute interval. Scheduler record supplies a prior run timestamp, but two correlated local launch records with ACK readback have not been established.",
-        "Codex manually read the designated authenticated inbox file on agent/strata-inbox at 2026-11-29T15:59:27Z. The six priorities are in progress."
+        "Codex manually read the designated authenticated inbox file on agent/strata-inbox at 2026-11-29T15:59:27Z. The six priorities are in progress.",
+        "Published Strata V3 refill fix and ten scoped queue templates on agent/strata-v3, commit 4fe1d7eae92301c9dfcab20b32c753afcc8fd9b5. The refiller now excludes disabled, duplicate-objective, missing-source, unsafe-path and existing-output templates; profile workers use a five-ready-task floor.",
+        "Ran 66 focused coordinator, worker-profile, publish and watchdog regression tests: all passed; git diff --check passed.",
+        "PS5 queue was empty. After confirming its queue had no ready/running task and validating the owned process command line, restarted only PS5 worker PID 21908 through its existing watchdog. Watchdog PID 5712 started worker PID 31196. The new worker populated five eligible tasks, then began PS5-PARSER-REJECTION-TERMS-01; metrics show validation at 2026-11-29T16:40:06Z.",
+        "Reviewed eight Nagi pending results: three already-published code results passed focused tests and actual Python dependency verification (5/5 pins); five low-value, truncated-source or stale summaries were rejected for publication. Two bounded Nagi results were corrected, validated and published on agent/strata-nagi: 0de0ddd1bcf6c1a7068f4803a2a10a6914e68133 and 74b7562f891409c0468d4874ba9007d44f2a7b83. D3D11/DXVK artifact inventory published as 697313205d3dd256645b06298787bdd42256a530.",
+        "PS5 bounded task reports published at 4bfc559e642c7b8e0a30e3c132e0d367906af160 and 3f6518ddeb578829646a2008bac5b03157587989; deterministic stable-entry metadata published at bca55c24f80f48f84eb4a8d115ef22462e4aadb3. No firmware binaries were added.",
+        "Nagi worker/watchdog PIDs 37252/31704 remain active. At 16:40Z, NAGI-DXVK-SOURCE-CLOSURE-01 was running, NAGI-KMD-HVCI-PACKAGE-GATE-01 pending, and NAGI-D3D11-VERSION-STAMP-01 retry-scheduled. PS5 worker/watchdog PIDs 31196/5712 remain active."
       ],
       "validation": [
         "Authenticated inbox read and local cron configuration inspection.",
-        "Initial ACK update preserves prior acknowledgement history. Scheduler trigger is recorded as manual until local run identity is proven."
+        "Initial ACK update preserves prior acknowledgement history. Scheduler trigger is recorded as manual until local run identity is proven.",
+        "Reviewed each Strata report against its declared source files and corrected unsupported claims before publication; doclint passed on published notes.",
+        "Validated all ten new objective templates against the actual Nagi and PS5 worktrees: declared sources exist, outputs are in-root and did not already exist.",
+        "Local automation config remains ACTIVE at 15-minute recurrence. One latest rollout ID/ACK correlation is recorded in local automation memory; two consecutive scheduler-run identities with ACK readback remain unproven. This poll is manual."
       ],
-      "last_checked_utc": "2026-11-29T15:59:27Z"
+      "last_checked_utc": "2026-11-29T16:41:05Z"
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-  "trigger": "scheduler-triggered",
-  "result": "Two scheduled polls verified; engineering recovery pending",
-  "last_poll_utc": "2026-11-29T16:44:09.6727064Z",
+  "trigger": "manual",
+  "result": "progress; queue refill and reviewed engineering outputs validated",
+  "last_poll_utc": "2026-11-29T16:41:05Z",
   "heartbeat": {
-    "result": "Two scheduled polls verified; engineering recovery pending",
-    "last_poll_utc": "2026-11-29T16:44:09.6727064Z",
-    "validation": "Consecutive Codex automation dispatches at 16:28:14Z (01a22822-b106-74b0-9c6c-52e32c6aaf85, ACK 4e741860188c031a3f60aa01b2b64ead252b54cf) and 16:43:15Z (01a22830-6d9c-7171-bc3f-00d60e1fa0a6).",
+    "last_poll_utc": "2026-11-29T16:41:05Z",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
-    "latest_validated_engineering_evidence": "Clean RC5 b6022c919 passed git show --check. Prior host build evidence carried forward.",
+    "trigger": "manual",
+    "result": "progress; queue refill and reviewed engineering outputs validated",
+    "validation": "agent/strata-v3 4fe1d7eae tests 66/66; PS5 worker 31196 started five eligible tasks under watchdog 5712; Nagi worker 37252 active; Nagi/PS5 reviews and result commits recorded in the SUP-008 acknowledgement.",
     "blockers": [
-      "Live refill, worker publication and remaining Nagi review dispositions pending.",
-      "RC5-matched rebuild and package admission pending."
-    ],
-    "trigger": "scheduler-triggered"
+      "RC5-matched rebuild and package admission remain open: prerequisite llvm-mingw and TPM engine were absent at documented locations, so no RC5-specific build or admission result is claimed.",
+      "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
+      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not yet independently established."
+    ]
   }
 }
