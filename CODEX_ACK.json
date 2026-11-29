@@ -236,7 +236,8 @@
       "blockers": [
         "RC5-matched rebuild and package admission remain open: llvm-mingw and TPM engine prerequisites were not present at documented integration paths; no RC5-specific build/admission result is claimed.",
         "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
-        "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established."
+        "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established.",
+        "Current worker and watchdog process ownership could not be reverified from this poll; both profiles show no eligible ready work and stale last-validation timestamps."
       ],
       "observed_utc": "2026-11-29T16:58:55.5743863+01:00",
       "disposition": "in progress; reviewed PS5 analysis notes published, Nagi generated notes reviewed",
@@ -253,7 +254,8 @@
         "Confirmed all three SHA-256 report validation sites in tools/firmware/elf_inventory_summary.py use fullmatch. Replaced a stale synthetic test that incorrectly expected newline-suffixed candidate hashes to be accepted; added/retained renderer regressions for newline-suffixed source and duplicate hashes. Commit 3a375a24b on agent/strata-v3.",
         "Reviewed five bounded PS5 research reports against their cited project sources and structured metadata. The reports preserve component identity and firmware provenance limits.",
         "Published five doclint-clean reports on research/ps5-firmware in commit 659436ced679d6c9f2e077432a62ca364ab0f6a3. No firmware binaries or extracts were committed.",
-        "Resolved review metadata for five PS5 outputs as published and five repetitive, incomplete or doclint-failing Nagi reports as rejected for publication. Existing endurance files and AGENT_STATUS.json were not changed."
+        "Resolved review metadata for five PS5 outputs as published and five repetitive, incomplete or doclint-failing Nagi reports as rejected for publication. Existing endurance files and AGENT_STATUS.json were not changed.",
+        "Latest local V3 snapshots show PS5 5 catalog tasks completed with 66 tool calls and last validation 16:57:32Z; Nagi 4 tasks completed and one quarantined with 115 calls and last validation 16:45:54Z. Endurance counters retain the prior run IDs and report no eligible ready task; no counter reset was performed."
       ],
       "validation": [
         "Authenticated inbox read and local cron configuration inspection.",
@@ -263,26 +265,28 @@
         "Local automation config remains ACTIVE at 15-minute recurrence. One latest rollout ID/ACK correlation is recorded in local automation memory; two consecutive scheduler-run identities with ACK readback remain unproven. This poll is manual.",
         "PS5 summary, segment-hash grouping, malformed summary, Ghidra JSON and version-delta regression suites passed: 128 tests. Task budget regression suite passed: 9 tests.",
         "python tools/quality/doclint.py --files on all five PS5 reports: zero findings each.",
-        "Reconciled report counts against PS5_ELF_INVENTORY.json, PS5_ELF_REJECTION_REPORT.json, PS5_SEGMENT_COMPARISON.json and PS5_PUP_ENTRY_COMPARISON.json; stable-entry source SHA-256 and indices matched."
+        "Reconciled report counts against PS5_ELF_INVENTORY.json, PS5_ELF_REJECTION_REPORT.json, PS5_SEGMENT_COMPARISON.json and PS5_PUP_ENTRY_COMPARISON.json; stable-entry source SHA-256 and indices matched.",
+        "The worker process command-line query did not provide verifiable current worker/watchdog identities. No process was restarted; live operation is therefore not claimed from stale PID notes."
       ],
-      "last_checked_utc": "2026-11-29T17:07:25Z",
-      "run_status": "manual Codex review/publish; Strata workers and endurance state preserved"
+      "last_checked_utc": "2026-11-29T17:08:33Z",
+      "run_status": "manual Codex review/publish; worker state snapshots idle with process liveness unverified"
     }
   ],
   "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
   "trigger": "manual",
-  "result": "PS5 reports reviewed and published; five Nagi summaries rejected; SUP-008 open blockers retained",
-  "last_poll_utc": "2026-11-29T17:07:25Z",
+  "result": "Published reviewed PS5 reports; resolved local review decisions; worker liveness and ready-queue starvation remain open",
+  "last_poll_utc": "2026-11-29T17:08:33Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T17:07:25Z",
+    "last_poll_utc": "2026-11-29T17:08:33Z",
     "observed_instruction_id": "SUP-008-SIX-STEP-RECOVERY-20261129",
     "trigger": "manual",
-    "result": "Five reviewed PS5 reports published at 659436ced679d6c9f2e077432a62ca364ab0f6a3; Nagi report review recorded.",
-    "validation": "All five PS5 reports pass doclint; structured metadata checks reconcile the reported counts and stable entry hash.",
+    "result": "Published reviewed PS5 reports; resolved local review decisions; worker liveness and ready-queue starvation remain open",
+    "validation": "Five PS5 reports pass doclint; structured metadata checks reconcile counts; current V3 snapshots show idle/no eligible queue and process liveness could not be verified.",
     "blockers": [
       "RC5-matched rebuild and package admission remain open: llvm-mingw and TPM engine prerequisites were not present at documented integration paths; no RC5-specific build/admission result is claimed.",
       "Upstream integration remains deferred until the relevant host stage gates pass; no unrelated branch was merged.",
-      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established."
+      "Only one local scheduler rollout/ACK correlation is evidenced; two consecutive scheduler-triggered polls are not independently established.",
+      "Current worker and watchdog process ownership could not be reverified from this poll; both profiles show no eligible ready work and stale last-validation timestamps."
     ]
   }
 }
