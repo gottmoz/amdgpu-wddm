@@ -292,17 +292,17 @@
   "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
   "trigger": "manual",
   "result": "SUP-009 pending",
-  "last_poll_utc": "2026-11-29T19:15:05.0365071Z",
+  "last_poll_utc": "2026-11-29T19:29:09.6583665Z",
   "heartbeat": {
+    "last_poll_utc": "2026-11-29T19:29:09.6583665Z",
+    "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129",
     "trigger": "manual",
     "result": "SUP-009 pending",
+    "validation": "RC5 b6022c919 passed git show --check. Inspected the retained host retry log: OpenSSL configdata.pm aborts while loading Pod::Usage. No alternate Perl found on PATH or at the checked Strawberry/MSYS2 default paths.",
     "blockers": [
-      "Compatible Perl required for TPM build",
+      "Compatible Perl required for TPM host build",
       "Matched package, live refill and review reconciliation pending",
-      "Local scheduler provenance inconclusive"
-    ],
-    "last_poll_utc": "2026-11-29T19:15:05.0365071Z",
-    "validation": "RC5 b6022c919 passed git show --check. Git Perl fails to load Pod::Usage, matching the TPM OpenSSL retry log.",
-    "observed_instruction_id": "SUP-009-ENGINEERING-BUILD-20261129"
+      "Scheduler provenance unverified for this poll"
+    ]
   }
 }
