@@ -70,6 +70,63 @@
           "docs/research/strata/ps5-segment-comparison-review.md"
         ]
       ]
+    },
+    {
+      "id": "IN-NAGI-PKG-GATES-01",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Extract the exact supported non-installing package metadata checks from tools/packagecheck/README.md and compare them with the existing compiled artifact audit. List which fields have evidence and which are still missing. Cite source paths and test names. Do not claim a package or runtime result. Keep under 180 words.",
+      "sources": [
+        "tools/packagecheck/README.md",
+        "docs/research/strata/nagi-compiled-artifact-audit.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-package-static-gates.md"
+      ]
+    },
+    {
+      "id": "IN-NAGI-RADV-PROVENANCE-01",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "objective": "Compare the RADV build report with the compiled artifact audit. Report the exact source revision, architecture coverage and export evidence stated by each source. Identify any unsupported link between the build outputs and the audited binaries. Cite exact file paths and keep under 180 words.",
+      "sources": [
+        "docs/testing/mesa-radv-msvc-build-2026-11-27.md",
+        "docs/research/strata/nagi-compiled-artifact-audit.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/nagi-radv-provenance-review.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-GHIDRA-BOUNDS-01",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Cross-check the zero-function Ghidra result against the existing Ghidra status and static-analysis report. Separate successful imports, executable mappings, entry-point evidence and unresolved PT_NOTE warnings. State what the data cannot establish and one bounded metadata-only follow-up. Do not rerun the import batch or infer component identity. Keep under 200 words.",
+      "sources": [
+        "GHIDRA_ANALYSIS_STATUS.md",
+        "docs/research/ps5-dump-static-analysis.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-ghidra-bounds-review.md"
+      ]
+    },
+    {
+      "id": "IN-RE03-PS5-ELF-MAPPING-TYPE-01",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Compare the existing ELF type cross-check with the mapping cross-check and version summary. Identify exactly which observations cover e_type, PT_LOAD permissions and entry-point mapping. Do not generalize beyond named candidates or claim Sony loader behavior. Cite paths and keep under 180 words.",
+      "sources": [
+        "docs/research/ps5-elf-type-crosscheck.md",
+        "docs/research/strata/ps5-elf-mapping-crosscheck.md",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-elf-type-mapping-review.md"
+      ]
     }
   ]
 }
