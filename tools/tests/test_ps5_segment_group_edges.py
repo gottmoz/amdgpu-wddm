@@ -13,10 +13,8 @@ Covers the `by_source_container` grouping edges of
 
 Only synthetic JSON payloads are used. No firmware bytes are read.
 
-Documented implementation edge observed by these tests: the digest validator
-regex `^[0-9a-fA-F]{64}$` uses `$`, which also matches before a trailing
-newline, so a hash value ending in `\\n` is accepted and then grouped as a
-digest distinct from the same value without the newline.
+Digest validation requires the complete value to be 64 hexadecimal characters.
+A trailing newline is rejected rather than treated as part of a distinct digest.
 """
 
 import hashlib
@@ -256,14 +254,8 @@ class MissingHashRejectionTest(unittest.TestCase):
         self._assert_rejected([row("a", " " + digest(1), "A")], 0)
         self._assert_rejected([row("a", digest(1) + " ", "A")], 0)
 
-    def test_trailing_newline_hash_is_accepted_and_grouped_as_distinct(self):
-        # Documented edge: the validator regex uses `$`, which tolerates a
-        # trailing newline, and grouping keys the raw (lowercased) string.
-        clean = digest(1)
-        report = summarize([row("a", clean, "A"), row("b", clean + "\n", "A")])
-        self.assertEqual(report["by_source_container"]["A"]["distinct_candidate_hash_count"], 2)
-        self.assertEqual(report["duplicate_candidate_hashes"], [])
-        self.assertEqual(report["distinct_candidate_hash_count"], 2)
+    def test_trailing_newline_hash_is_rejected(self):
+        self._assert_rejected([row("a", digest(1) + "\n", "A")], 0)
 
     def test_missing_container_is_rejected_before_grouping(self):
         bad = row("a", digest(1), "A")
