@@ -323,14 +323,14 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. TPM build and four PS5 reports plus three corrected Nagi review notes are published on scoped development branches. Both new bounded Nagi tasks were accepted, completed, validated and published.",
-  "last_poll_utc": "2026-11-29T21:10:49Z",
+  "result": "SUP-010 unchanged. Both worker/watchdog pairs observed. Release-set plan completion remains unverified.",
+  "last_poll_utc": "2026-11-29T21:14:05.9409284Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T21:10:49Z",
+    "last_poll_utc": "2026-11-29T21:14:05.9409284Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. TPM build and four PS5 reports plus three corrected Nagi review notes are published on scoped development branches. Both new bounded Nagi tasks were accepted, completed, validated and published.",
-    "validation": "RC5 TPM host build and test passed against the exact full libtpms commit; mismatch pin control rejected. Commits: dev/upstream-nagi-rc5-integration f3f299c89a7df2954b11ab5952060c480f1f8e59; agent/strata-nagi 1fd7c52fb5b9f22fd295d65b09ce59accd6929ec, 06f7512479cae8eb3ea39d61e77b2c1fbde89053, ec35b7b6807533d80e2130729596ec43baced684; research/ps5-firmware 7e04c520257fc681aa3851da7a105ebbc6520760 and 422de443482f7466584bab2bc381af5760ac475c. Doclint passed for all published reports. Isolated scratch\\py package preflight verified Meson 1.12.0, Mako 1.4.1, MarkupSafe 3.0.3, PyYAML 6.0.3 and packaging 25.0. A fresh documented release-set -Plan preflight is running in scratch\\sup011-release-set-plan; compilation has not started.",
+    "result": "SUP-010 unchanged. Both worker/watchdog pairs observed. Release-set plan completion remains unverified.",
+    "validation": "RC5 TPM host build and test passed against the exact full libtpms commit; mismatch pin control rejected. Commits: dev/upstream-nagi-rc5-integration f3f299c89a7df2954b11ab5952060c480f1f8e59; agent/strata-nagi 1fd7c52fb5b9f22fd295d65b09ce59accd6929ec, 06f7512479cae8eb3ea39d61e77b2c1fbde89053, ec35b7b6807533d80e2130729596ec43baced684; research/ps5-firmware 7e04c520257fc681aa3851da7a105ebbc6520760 and 422de443482f7466584bab2bc381af5760ac475c. Doclint passed for all published reports. Isolated scratch\\py package preflight verified Meson 1.12.0, Mako 1.4.1, MarkupSafe 3.0.3, PyYAML 6.0.3 and packaging 25.0.  Local git show --check passed for f3f299c89. The isolated release-set plan directory contains build-context.json and set.lock.",
     "worker_status": {
       "nagi": {
         "pid": 37252,
@@ -363,7 +363,7 @@
     },
     "blockers": [
       "No ready Strata tasks remain after processing the current inbox. No filler tasks were added.",
-      "Release-set planning has not completed. No full package or graphics-driver runtime success is claimed.",
+      "Release-set plan completion and a matched graphics package remain unverified.",
       "This poll was manual. Scheduler-triggered execution is not proven in this turn."
     ]
   }
