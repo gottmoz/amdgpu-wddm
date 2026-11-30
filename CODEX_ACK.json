@@ -376,16 +376,16 @@
   "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T17:29:23.4044419Z",
+  "last_poll_utc": "2026-11-30T17:46:25.3000113Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T17:29:23.4044419Z",
+    "last_poll_utc": "2026-11-30T17:46:25.3000113Z",
     "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "blocked",
-    "validation": "Focused GDI runner exited 1 with pinned MSYS2 clang 22.1.8 (d34feaaa1): ld.lld could not execute; host tests were not reached. Sibling llvm-readelf.exe absent; local LLVM 23.1.4 rejected as a mixed toolchain. RC5 baseline 32 OK / 14 failed. Remote integration cancelled.",
+    "validation": "Focused GDI gate on 7994aedcd exited 0 with MSYS2 22.1.8-3 Clang/LLD/LLVM tools. Both new package SHA256s agreed across official endpoints. Seven gfx1013 kernels rebuilt byte-for-byte; 66048 host checks passed and kernel-flags compile passed. RC5 baseline 32 OK / 14 failed. Both Strata worker processes present; no pending/running/retry entries in the sampled queues. Remote integration cancelled.",
     "blockers": [
-      "GDI needs a compatible pinned LLVM package with runnable linker and sibling llvm-readelf. Other RC5 matrix gates remain open.",
-      "Strata review/refill and scheduler dispatch proof remain open."
+      "Re-run remaining RC5 gates and validate integrated package.",
+      "Strata review and eligible task starts remain unverified; scheduler dispatch proof unavailable."
     ]
   }
 }
