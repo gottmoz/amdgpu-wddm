@@ -376,16 +376,16 @@
   "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T18:29:36.8013831Z",
+  "last_poll_utc": "2026-11-30T18:45:06.2523546Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T18:29:36.8013831Z",
-    "result": "blocked",
-    "trigger": "manual",
-    "validation": "Local winsys PowerShell and Python runners now exist and were hashed. Their parameters match both tester.39 manifest calls. The recorded system-x64-rel build lacks compile_commands.json and its source fixtures are absent. Fresh focused gates remain pending. Integrated RC5 baseline remains 32 pass and 14 fail. Remote integration cancelled.",
+    "last_poll_utc": "2026-11-30T18:45:06.2523546Z",
     "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
+    "trigger": "manual",
+    "result": "blocked",
+    "validation": "Verified tester.39 RADV source a55f1b50aaab900bea8c509997192ce506002db1 and both winsys fixtures. Started isolated system x64 rebuild in scratch/sup014-radv-e1f8905a with Clang/LLD 23.1.4. Strata snapshot: Nagi 54 done, 14 pending, 1 running, 4 quarantined, 8 done IDs absent from review index. PS5 46 done, 13 pending, 1 running, 2 quarantined, 7 review gaps. RC5 baseline 32 pass / 14 fail. Remote integration cancelled.",
     "blockers": [
-      "Rebuild pinned RADV system-x64-rel in isolated scratch and rerun both winsys gates. RC5 remains partial.",
-      "Strata review/refill and scheduler dispatch proof remain open."
+      "RADV rebuild and both focused gates pending at poll. Integrated RC5 remains partial.",
+      "Strata reviews and scheduler dispatch proof remain open."
     ]
   }
 }
