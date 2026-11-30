@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T21:43:58.3332377Z",
+  "last_poll_utc": "2026-11-30T21:59:04.6922736Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T21:43:58.3332377Z",
+    "last_poll_utc": "2026-11-30T21:59:04.6922736Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 integration checkout is clean. Ledger fork-pin fixture adds --release-sources in bf6ecd198. No registration of that CLI option was found in the ledger checker across locally available refs. Prior focused fixture remains red at the fork-pin case, exit 2. Saved RC5 baseline: 32 passed, 14 failed.",
+    "validation": "RC5 integration 7994aedcd calls the workspace ledger checker with --release-sources from build-release.ps1. Direct invocation with the RC5 manifest exited 2 before validation: unrecognized arguments. This affects the packaging caller as well as the fork-pin fixture. Saved integrated baseline: 32 passed, 14 failed.",
     "blockers": [
-      "Identify the compatible ledger checker or reconcile the release manifest CLI contract. DXVK provenance and Linux chip-table source identity remain open before integrated RC5 validation.",
+      "Restore a compatible ledger CLI and validate both fork-pin fixture and package caller. DXVK provenance and Linux chip-table identity remain open.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
     ]
   }
