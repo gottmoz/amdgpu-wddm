@@ -227,7 +227,20 @@ def tool(name, args, task):
             raise ValueError("glob must stay within repository")
         return {"files": [str(p.relative_to(ROOT)).replace("\\", "/") for p in ROOT.glob(args["glob"]) if p.is_file() and not FORBIDDEN_PARTS.intersection(p.relative_to(ROOT).parts)][:80]}
     if name == "read_file":
-        return {"content": confined(args["path"]).read_text(encoding="utf-8", errors="replace")[:12000]}
+        source = confined(args["path"]).read_text(encoding="utf-8", errors="replace")
+        if "start_line" not in args and "max_lines" not in args:
+            return {"content": source[:12000], "truncated": len(source) > 12000}
+        start_line = args.get("start_line", 1)
+        max_lines = args.get("max_lines", 200)
+        if (isinstance(start_line, bool) or not isinstance(start_line, int) or not 1 <= start_line <= 1_000_000
+                or isinstance(max_lines, bool) or not isinstance(max_lines, int) or not 1 <= max_lines <= 400):
+            raise ValueError("read_file line range must use start_line 1..1000000 and max_lines 1..400")
+        lines = source.splitlines(keepends=True)
+        selected = lines[start_line - 1:start_line - 1 + max_lines]
+        content = "".join(selected)
+        return {"content": content[:12000], "start_line": start_line,
+                "end_line": start_line + len(selected) - 1,
+                "truncated": start_line - 1 + len(selected) < len(lines) or len(content) > 12000}
     if name == "fetch_url":
         url = args["url"]
         parsed = urlparse(url)
@@ -281,7 +294,10 @@ def definitions(task):
     argv = {"type": "array", "items": string}
     all_tools = [
         spec("list_files", "List up to 80 matching repository paths", {"glob": string}, ["glob"]),
-        spec("read_file", "Read at most 12k characters", {"path": string}, ["path"]),
+        spec("read_file", "Read a declared source prefix or a bounded line window", {
+            "path": string,
+            "start_line": {"type": "integer", "minimum": 1, "maximum": 1000000},
+            "max_lines": {"type": "integer", "minimum": 1, "maximum": 400}}, ["path"]),
         spec("fetch_url", "Read at most 12k bytes of an approved public source", {"url": string}, ["url"]),
         spec("write_file", "Write only a task-declared text file", {"path": string, "content": string}, ["path", "content"]),
         spec("terminal", "Read-only search or approved host test", {"argv": argv}, ["argv"]),
@@ -445,8 +461,8 @@ def work(task, model):
     if "terminal" in available_tools:
         examples["terminal"] = {"argv": task.get("test_command", ["python", "-m", "unittest", "tools.test_strata_daemon"])}
     base = [
-        {"role": "system", "content": "You are a local BC-250 engineering agent. Use only the exposed task-scoped tools. File access is not implicit: read_file may read only exact paths in sources, and write_file may write only exact paths in allowed_writes. Never read user-profile, Strata application, environment, secret or undeclared paths. Do not touch hardware or firmware bytes. For terminal, run only the supplied test_command. For Markdown output, keep sentences to 25 words or fewer. Avoid semicolons, en or em dashes, and synonym rotation. If a source is insufficient, continue with a bounded implementation from the declared source and document the limitation in the output. Complete the declared artifact and keep the final summary concise."},
-        {"role": "user", "content": json.dumps({"objective": task["objective"], "sources": fixed_sources, "allowed_writes": task["allowed_writes"], "available_tools": available_tools, "tool_limits": {"read_file": "exact local paths listed in sources only", "fetch_url": "exact public URLs listed in sources only", "write_file": "exact paths listed in allowed_writes only", "terminal": "only test_command"}, "execution_limits": limits, "examples": examples, "test_command": task.get("test_command"), "previous_validation_error": task.get("validation_error"), "prior_tool_errors": [{"tool": item.get("tool"), "reason": "A prior call was rejected by task-scoped permissions."} for item in task.get("invalid_tool_history", [])[-3:] if isinstance(item, dict)], "prior_memory": memory}, ensure_ascii=False)},
+        {"role": "system", "content": "You are a local BC-250 engineering agent. Use only the exposed task-scoped tools. File access is not implicit: read_file may read only exact paths in sources, and write_file may write only exact paths in allowed_writes. Never read user-profile, Strata application, environment, secret or undeclared paths. Do not touch hardware or firmware bytes. read_file returns a bounded prefix; use start_line and max_lines for a later window, and never repeat an identical read. For terminal, run only the supplied test_command. After a test failure, make one correction and rerun once; if it still fails, stop and report the exact error. For Markdown output, keep sentences to 25 words or fewer. Avoid semicolons, en or em dashes, and synonym rotation. If a source is insufficient, continue with a bounded implementation from the declared source and document the limitation in the output. Complete the declared artifact and keep the final summary concise."},
+        {"role": "user", "content": json.dumps({"objective": task["objective"], "sources": fixed_sources, "allowed_writes": task["allowed_writes"], "available_tools": available_tools, "tool_limits": {"read_file": "exact local source paths only; optional bounded start_line/max_lines window", "fetch_url": "exact public URLs listed in sources only", "write_file": "exact paths listed in allowed_writes only", "terminal": "only test_command"}, "execution_limits": limits, "examples": examples, "test_command": task.get("test_command"), "previous_validation_error": task.get("validation_error"), "prior_tool_errors": [{"tool": item.get("tool"), "reason": "A prior call was rejected by task-scoped permissions."} for item in task.get("invalid_tool_history", [])[-3:] if isinstance(item, dict)], "prior_memory": memory}, ensure_ascii=False)},
     ]
     recent = []
     compact = []
