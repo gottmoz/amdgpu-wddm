@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-30T14:02:45Z",
+  "utc": "2026-11-30T14:03:47Z",
   "state": "working",
   "current_task_id": "LIVE-NAGI-THIRDPARTY-CHECKOUT",
   "research_area": "NAGI",
@@ -9,7 +9,7 @@
   "input_tokens": 1476951,
   "output_tokens": 307229,
   "last_successful_validation_utc": "2026-11-30T13:14:29Z",
-  "uptime_seconds": 276749,
+  "uptime_seconds": 276811,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 10373.3,
   "idle_seconds": 255176.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 5,
   "published_commits": 16,
   "last_successful_commit": "f350fd5c83953e346ae68ecfb6113e0ce5e58653",
-  "next_task_id": "LIVE-NAGI-SOURCE-VERSION-MIX",
+  "next_task_id": "LIVE-NAGI-DXVK-SUBMODULE",
   "work_branch": "agent/strata-nagi"
 }
