@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-30T14:34:01Z",
+  "utc": "2026-11-30T14:35:02Z",
   "state": "working",
   "current_task_id": "LIVE-PS5-SECTIONLESS-ELF",
   "research_area": "RE03",
@@ -9,7 +9,7 @@
   "input_tokens": 1610470,
   "output_tokens": 333212,
   "last_successful_validation_utc": "2026-11-30T14:31:21Z",
-  "uptime_seconds": 289159,
+  "uptime_seconds": 289220,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 10903.1,
   "idle_seconds": 266134.2,
@@ -18,6 +18,6 @@
   "pending_reviews": 5,
   "published_commits": 26,
   "last_successful_commit": "6daaa2fab4e8c038b77cce1d44dfee7ffd44ab5d",
-  "next_task_id": "LIVE-PS5-PHDR-ENTRY-SIZE",
+  "next_task_id": "LIVE-PS5-HASH-EOF",
   "work_branch": "research/ps5-firmware"
 }
