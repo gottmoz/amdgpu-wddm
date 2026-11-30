@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T22:44:16.6551472Z",
+  "last_poll_utc": "2026-11-30T22:59:22.9749486Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T22:44:16.6551472Z",
+    "last_poll_utc": "2026-11-30T22:59:22.9749486Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd: both existing fork landing regression tests pass. Manifest argument still rejected (exit 2 in prior poll). Saved integrated baseline: 32 passed, 14 failed. Nagi PID 51384 and PS5 PID 40256 live.",
+    "validation": "RC5 7994aedcd: ledger manifest call wiring passed (exit 0). Gate fixture with the in-tree checker failed (exit 1): open release work without a reason returned PASS. Saved integrated baseline 32 passed, 14 failed. Both Strata worker PIDs present.",
     "blockers": [
-      "Manifest-aware fork-pin ancestry and integrated RC5 validation pending. DXVK provenance and Linux chip-table identity remain open.",
+      "Ledger eligibility and manifest-pin ancestry, integrated RC5 validation, DXVK provenance and Linux chip-table identity remain open.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
     ]
   }
