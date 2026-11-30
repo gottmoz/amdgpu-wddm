@@ -324,9 +324,9 @@
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
   "result": "SUP-010 unchanged. No new instruction.",
-  "last_poll_utc": "2026-11-30T03:58:55.6684747Z",
+  "last_poll_utc": "2026-11-30T04:13:56.7666235Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T03:58:55.6684747Z",
+    "last_poll_utc": "2026-11-30T04:13:56.7666235Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
     "result": "SUP-010 unchanged. No new instruction.",
