@@ -339,17 +339,17 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 in progress. Exact pinned Zink x64 UMD analysis ran and failed.",
-  "last_poll_utc": "2026-11-30T08:30:27.5282533Z",
+  "result": "SUP-012 in progress. Reviewed pinned Mesa UMD static-analysis failure.",
+  "last_poll_utc": "2026-11-30T08:44:24.9870086Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T08:30:27.5282533Z",
+    "last_poll_utc": "2026-11-30T08:44:24.9870086Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 in progress. Exact pinned Zink x64 UMD analysis ran and failed.",
-    "validation": "Pinned Mesa 64c082d37c48de149cd90a1e9e308ee3250ee26f passed source/build resolver. Quality plan exit 0. Actual MSVC Device.cpp analysis exited 1 with C6235 at line 422 twice. Both worker PIDs live. Nagi queue/inbox/generated: 22 done, 5 quarantined. PS5 queue/inbox: 16 done, 2 quarantined. Zero ready in inspected queues.",
+    "result": "SUP-012 in progress. Reviewed pinned Mesa UMD static-analysis failure.",
+    "validation": "Mesa 64c082d37c48de149cd90a1e9e308ee3250ee26f. Saved MSVC analysis records 2 C6235 diagnostics at Device.cpp:422. Source review confirms the non-lab branch sets enabled=false, making !enabled statically true in the audit guard. Prior source/build resolver and quality plan passed.",
     "blockers": [
-      "UMD analysis C6235 at Device.cpp:422; remaining UMD gates, DXVK integration and matched graphics package pending.",
-      "Live consume/refill and current scheduler dispatch unverified."
+      "UMD static analysis remains red. DXVK integration and matched graphics package gates remain open.",
+      "Live Strata consume/refill and this scheduler dispatch are unverified."
     ]
   }
 }
