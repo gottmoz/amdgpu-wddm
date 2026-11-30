@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T19:59:42.2457569Z",
+  "last_poll_utc": "2026-11-30T20:14:48.5352094Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T19:59:42.2457569Z",
     "trigger": "manual",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "validation": "Verified RC5 report blob and 46 build outcomes (32 passed, 14 failed). Refreshed 14-row failure matrix. Chip-table check exit 1 on dba894090 against local Linux inputs. Saved GDI, RADV winsys and ADL x64 focused passes retained.",
+    "validation": "Generated 308 IDs across 35 families with the dba894090 generator. Normalized diff changes only the source revision, from 7d0a66e4bb90 to unknown. Local Linux snapshot has no Git metadata. Integrated RC5 remains 32 passed / 14 failed. Both Strata worker PIDs alive; neither profile has ready or running work.",
     "result": "in_progress",
     "blockers": [
-      "Chip-table input provenance, integrated RC5 build and non-installing package validation remain open.",
+      "Verify Linux input provenance and rerun RC5 integration and package validation.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
-    ]
+    ],
+    "last_poll_utc": "2026-11-30T20:14:48.5352094Z",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130"
   }
 }
