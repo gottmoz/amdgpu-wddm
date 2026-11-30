@@ -345,16 +345,17 @@
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "partial",
-  "last_poll_utc": "2026-11-30T14:29:33.4416288Z",
+  "last_poll_utc": "2026-11-30T14:43:58.7365907Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T14:29:33.4416288Z",
-    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
-    "result": "partial",
-    "validation": "DXVK x86 video-format 1/1 passed after rebuild. RC5 report finished failed at 14:11:40 UTC. Focused logs show 7 third-party provenance errors and an unexecutable ld.lld for GDI kernels. Strata: nagi checkpoint LIVE-NAGI-PE-SECTION-BOUNDS step 1, 14 pending, 1 running / ps5 checkpoint LIVE-PS5-EXTENDED-NUMBERING step 1, 14 pending, 1 running.",
     "blockers": [
-      "Integrated RC5 validation and package remain open",
-      "Scheduled dispatch proof and Strata output review remain open"
+      "RC5 GDI linker invocation, third-party provenance and matched package validation remain open",
+      "No ready entries in inspected queues; review and refill remain open",
+      "Scheduler dispatch unverified"
     ],
+    "last_poll_utc": "2026-11-30T14:43:58.7365907Z",
+    "result": "partial",
+    "validation": "RC5 integration 7994aedcd passed git show --check. Local LLVM 23.1.4 ld.lld.exe --version exited 0, while the RC5 GDI gate log records a linker execution failure. Nagi checkpoint LIVE-NAGI-PROVENANCE-UNTRACKED reached step 13 and the queue records 51 done and 4 quarantined. PS5 checkpoint LIVE-PS5-SECTIONLESS-ELF records quarantine after two attempts and the queue records 44 done.",
+    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual"
   }
 }
