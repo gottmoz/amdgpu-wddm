@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T21:29:23.1384816Z",
+  "last_poll_utc": "2026-11-30T21:43:58.3332377Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T21:29:23.1384816Z",
+    "last_poll_utc": "2026-11-30T21:43:58.3332377Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "On KMD pin 5d19d16d, an isolated ledger fixture candidate confirmed in-progress PASS and done-unlanded FAIL/DEBT. Full gate remains red at the later fork-pin case: the pinned and workspace ledger checkers are byte-identical and reject --release-sources (exit 2). Saved RC5 baseline: 32 passed, 14 failed.",
+    "validation": "RC5 integration checkout is clean. Ledger fork-pin fixture adds --release-sources in bf6ecd198. No registration of that CLI option was found in the ledger checker across locally available refs. Prior focused fixture remains red at the fork-pin case, exit 2. Saved RC5 baseline: 32 passed, 14 failed.",
     "blockers": [
       "Identify the compatible ledger checker or reconcile the release manifest CLI contract. DXVK provenance and Linux chip-table source identity remain open before integrated RC5 validation.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
