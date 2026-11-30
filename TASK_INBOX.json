@@ -701,6 +701,28 @@
       ],
       "publish": false,
       "allow_public_fetch": false
+    },
+    {
+      "id": "IN-RE03-PS5-ELF-IDENT-BOUNDARY-01",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Review the deterministic parser's handling of truncated ELF headers and unsupported ELF identification variants. Compare the emitted error codes with the focused synthetic tests. Report the exact behavior and any remaining ambiguity in under 150 words. Do not read firmware binaries, claim architecture for unsupported variants, or infer component identity.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-elf-ident-boundary-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/ps5-elf-ident-boundary-review.md"
+        ]
+      ]
     }
   ]
 }
