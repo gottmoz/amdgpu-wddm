@@ -1,15 +1,15 @@
 {
-  "utc": "2026-11-30T14:20:23Z",
+  "utc": "2026-11-30T14:21:25Z",
   "state": "working",
   "current_task_id": "LIVE-NAGI-PE-SECTION-BOUNDS",
   "research_area": "NAGI",
   "completed_count": 60,
   "failed_count": 8,
-  "tool_calls": 306,
-  "input_tokens": 1564886,
-  "output_tokens": 335554,
+  "tool_calls": 308,
+  "input_tokens": 1574538,
+  "output_tokens": 337425,
   "last_successful_validation_utc": "2026-11-30T14:18:40Z",
-  "uptime_seconds": 277807,
+  "uptime_seconds": 277869,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 11419.1,
   "idle_seconds": 255176.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 5,
   "published_commits": 16,
   "last_successful_commit": "f350fd5c83953e346ae68ecfb6113e0ce5e58653",
-  "next_task_id": "LIVE-NAGI-PYTHON-DISTINFO",
+  "next_task_id": "LIVE-NAGI-THIRDPARTY-CHECKOUT",
   "work_branch": "agent/strata-nagi"
 }
