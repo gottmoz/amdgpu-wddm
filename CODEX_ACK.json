@@ -391,7 +391,7 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T20:59:12.8491504Z",
+  "last_poll_utc": "2026-11-30T21:14:06.4279848Z",
   "heartbeat": {
     "blockers": [
       "Resolve ledger policy/test mismatch, DXVK provenance and Linux chip-table source identity before integrated RC5 package validation.",
@@ -400,7 +400,7 @@
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Re-ran the KMD release ledger gate with the checker from pin 5d19d16d. Its SHA256 matches the workspace checker. Both return PASS on the in-progress fixture where the gate test requires FAIL; the pinned test exited 1. Integrated RC5 baseline remains 32 passed / 14 failed.",
-    "last_poll_utc": "2026-11-30T20:59:12.8491504Z"
+    "validation": "Pinned ledger gate remains red: its in-progress negative control expects FAIL, but the checker release policy filters for done-unlanded. The gate also asserts DEBT for that fixture. Saved integrated RC5 baseline: 32 passed, 14 failed.",
+    "last_poll_utc": "2026-11-30T21:14:06.4279848Z"
   }
 }
