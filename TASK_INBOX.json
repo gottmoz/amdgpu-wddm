@@ -723,6 +723,28 @@
           "docs/research/strata/ps5-elf-ident-boundary-review.md"
         ]
       ]
+    },
+    {
+      "id": "IN-RE03-PS5-PTLOAD-MAPPING-REVIEW-01",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Review the deterministic parser's new PT_LOAD virtual-to-file mapping and header-table validation. Check the emitted entry_file_offset, extended-numbering rejection, section-name index bounds, and matching synthetic tests. Report only exact covered behavior and one remaining gap, if present. Do not read firmware binaries or infer component identity. Keep under 150 words.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-ptload-mapping-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/ps5-ptload-mapping-review.md"
+        ]
+      ]
     }
   ]
 }
