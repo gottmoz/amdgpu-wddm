@@ -34,7 +34,9 @@ Updated 2026-11-30. This is an operational handoff, not the hardware facts graph
 - The refreshed audit covers 34 PUP candidates and six `kdata1001.bin` candidates. It records 22 `0xfe18`, 12 `0xfe10`, and six `ET_EXEC` values.
 - All 40 entry points map to bounded executable `PT_LOAD` bytes. The parser reports 213,718,860 file-backed executable bytes across these candidates.
 - All 40 full-file hashes and executable-segment hashes are unique. The Ghidra counts remain six functions for kdata and zero for PUP candidates.
+- The 34 PUP executable-segment hashes match `PS5_SEGMENT_COMPARISON.json`. The report has zero exact cross-version segment matches.
 - Candidate files remain outside Git. The acquisition provenance remains unverified. These metadata results do not identify components.
+- Parser code, tests, and verified metadata were pushed as commit `b953fd295` on `research/ps5-firmware`.
 
 ## Constraints
 

@@ -13,11 +13,11 @@ Complete the deterministic ELF parser correction and refresh the metadata invent
 - Added synthetic regressions. `python -m unittest tools.tests.test_binary_audit` passes 45 tests.
 - Strata completed the ELF ident review and the narrow entry-mapping review. A broader review exceeded its input-token budget and was quarantined.
 - Codex compared the entry-mapping report with the test file and corrected its unsupported coverage claim.
+- Commit `b953fd295` is pushed to `research/ps5-firmware`.
 
 ## Next
 
-1. Review the full parser diff and the refreshed inventory against the local candidate metadata.
-2. Run the PS5 parser tests and doclint, then parse the JSON files.
-3. Commit only reviewed PS5 changes on this branch. Never merge automatically to `main`.
+1. Investigate zero Ghidra functions in the 34 PUP candidates with one bounded positive control. Do not repeat the batch.
+2. Resume the PS5 and Nagi queues independently. Do not combine branches.
 
 Keep original firmware and candidate extracts under local scratch. Do not process key material, bypass protection, or perform hardware writes.

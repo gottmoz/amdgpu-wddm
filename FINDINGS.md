@@ -34,6 +34,7 @@ No new hardware fact is asserted here. Use `docs/facts/data/*.yaml` for measured
 - Every candidate is x86-64 and has one file-backed executable `PT_LOAD` segment. Every entry point maps to a file offset inside that segment.
 - The audit found 22 raw `e_type` values of `0xfe18`, 12 of `0xfe10`, and six values of `ET_EXEC`.
 - All 40 file hashes and executable segment hashes are distinct. The refreshed report preserves prior Ghidra function counts.
+- The 34 PUP segment hashes exactly match the comparison report. No exact cross-version segment hashes match.
 - The test suite passes 35 synthetic regressions. It does not establish Sony loader behavior or component identity.
 - Strata's ident and entry-mapping reviews passed doclint. A broader follow-up exceeded its input-token limit and was quarantined.
 - Codex cross-checked the entry-mapping note against the tests and revised its unsupported coverage claim.
