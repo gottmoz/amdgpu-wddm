@@ -322,34 +322,45 @@
     },
     {
       "instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
-      "observed_utc": "2026-11-30T07:14:40.7502794Z",
-      "disposition": "in progress",
+      "observed_utc": "2026-11-30T13:56:29Z",
+      "disposition": "in progress; both Strata queues refilled and executing engineering tasks",
       "evidence": [
-        "RC5 7994aedcde0b04f449859332ae329b03acbfe872 matches the published branch and git show --check passed. Live Python child/parent pairs verified: PS5 31196/5712 and Nagi 37252/31704."
+        "The approved Nagi and PS5 workers each have 20 local engineering tasks: one running and 19 pending. Nagi is executing LIVE-NAGI-LEDGER-RELEASE; PS5 is executing LIVE-PS5-CACHE-STALE.",
+        "Model execution is verified by checkpoints: Nagi read its declared ledger source; PS5 wrote a 1,322-byte regression-test update at tool step 3. Both workers remain in their scoped branches.",
+        "UMD entry host tests pass for x64 and x86.",
+        "Pinned DXVK commit 4a6c0c02 builds for x64 and x86. Video-format tests pass 1/1 on both architectures. The first x86 test attempt reused an x64 object; a targeted clean and rerun in the x86 Visual Studio environment passed.",
+        "The integrated graphics build is running: 10 rows pass, 4 fail, 2 run and 30 have not started. KMD release/lab and two host-test rows have concrete failures; KeepGoing continues the build."
       ],
       "validation": [
-        "Remote RC5 branch SHA, local commit check, Mesa Git object checks and live process parent IDs verified."
+        "Worker queue snapshots and SQLite/checkpoint records show active IDs and model tool execution.",
+        "UMD host entry tests: x64 PASS, x86 PASS. DXVK Meson video-format test: x64 PASS 1/1; x86 PASS 1/1.",
+        "Latest integrated release report: 46 rows total, 10 ok, 4 failed, 2 running and 30 not started."
       ],
       "blockers": [
-        "Exact Mesa checkout has no HEAD and the pinned object is absent from both inspected local Mesa trees.",
-        "Matched Mesa compile database, DXVK fixes and RC5 package gates remain open.",
-        "Live consume/refill cycles and scheduler dispatch for this poll remain unverified."
+        "Integrated graphics set is incomplete. KMD rows are blocked by stale generated chip-table provenance, ledger release-gate behavior and missing OpenCL/LLVM inputs; system/desktop release rows fail host tests.",
+        "Two integrated build rows are running; 30 remain not started."
       ]
     }
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 pending; fresh x64 DXVK directional-format host test passed.",
-  "last_poll_utc": "2026-11-30T13:44:11.2148635Z",
+  "result": "Strata work resumed; UMD and DXVK tests pass; integrated graphics build in progress",
+  "last_poll_utc": "2026-11-30T13:56:29Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T13:44:11.2148635Z",
-    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 pending; fresh x64 DXVK directional-format host test passed.",
-    "validation": "Ran the existing x64 directional-format executable: 27 checks, zero failures, exit 0. SHA256 before and after: 8c29dfc12dda36e7b6f689b3af97cf46d8ae6f1065834752b2dbf34fd7ccccb3. Historical receipt mismatch remains.",
+    "result": "Strata work resumed; UMD and DXVK tests pass; integrated graphics build in progress",
+    "last_poll_utc": "2026-11-30T13:56:29Z",
+    "ready_counts": {
+      "nagi": 19,
+      "ps5": 19
+    },
+    "current_tasks": [
+      "LIVE-NAGI-LEDGER-RELEASE",
+      "LIVE-PS5-CACHE-STALE"
+    ],
+    "validation": "x64/x86 UMD entry and DXVK video-format host tests passed; both Strata workers are executing; graphics build report is 10 pass, 4 fail, 2 running, 30 not started.",
     "blockers": [
-      "x64 test provenance, DXVK engine/ABI/resource gates, Zink release gates and matched RC5 package remain open.",
-      "Strata refill and scheduler dispatch proof remain open."
+      "Integrated graphics build has unresolved KMD and host-test failures; build continues."
     ]
   }
 }
