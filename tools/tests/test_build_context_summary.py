@@ -42,6 +42,9 @@ class RelativeIdentifierTests(unittest.TestCase):
     def test_keeps_relative_input_unchanged(self):
         self.assertEqual(relative_identifier("tools/release/provenance.py"), "tools/release/provenance.py")
 
+    def test_root_with_trailing_separator_is_normalized(self):
+        self.assertEqual(relative_identifier("kit/inputs/a.json", "kit/"), "inputs/a.json")
+
     def test_empty_path_falls_back_to_nothing(self):
         self.assertEqual(relative_identifier(""), "")
 
@@ -68,6 +71,11 @@ class SummaryTests(unittest.TestCase):
     def test_missing_identifiers_are_relative_and_sorted(self):
         result = summarize(receipt(), root="C:\\work")
         self.assertEqual(result["missing"], ["sdk/glslangValidator.exe", "tools/release/missing.ps1"])
+
+    def test_summary_omits_root_with_trailing_separator(self):
+        context = {"inputs": [{"path": "kit/inputs/a.json", "state": "missing"}]}
+        result = summarize(context, root="kit/")
+        self.assertEqual(result["missing"], ["inputs/a.json"])
 
     def test_other_buckets_are_reported(self):
         result = summarize(receipt(), root="C:\\work")

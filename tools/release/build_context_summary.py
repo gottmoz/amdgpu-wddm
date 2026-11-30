@@ -50,7 +50,7 @@ def relative_identifier(value, root=None):
     if not path:
         return ""
     if root:
-        prefix = normalize_path(root)
+        prefix = normalize_path(root).rstrip("/")
         if prefix and path.startswith(prefix + "/"):
             path = path[len(prefix) + 1:]
     return path
