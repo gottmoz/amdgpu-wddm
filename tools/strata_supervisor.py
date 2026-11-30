@@ -217,6 +217,27 @@ def confined(relative, *, writable=False):
     return path
 
 
+def declared_output_snapshots(task):
+    """Capture declared output hashes so pre-existing files are not mistaken for task results."""
+    snapshots = {}
+    for relative in task.get("allowed_writes", []):
+        path = confined(relative, writable=True)
+        snapshots[relative] = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
+    return snapshots
+
+
+def declared_outputs_changed(task, snapshots):
+    """Return true only when this attempt created or changed a declared output."""
+    for relative in task.get("allowed_writes", []):
+        path = confined(relative, writable=True)
+        if not path.is_file():
+            continue
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        if digest != snapshots.get(relative):
+            return True
+    return False
+
+
 def apply_patch_file(relative, patch_text, task):
     """Apply one unified diff to one exact task-declared file."""
     if relative not in task.get("allowed_writes", []):
@@ -500,6 +521,7 @@ def publish(task):
 
 def work(task, model):
     limits = task_limits(task)
+    output_snapshots = declared_output_snapshots(task)
     checkpoint = json.loads(CHECKPOINT.read_text(encoding="utf-8")) if CHECKPOINT.exists() else {}
     if checkpoint.get("task") == task["id"]:
         task["output_tokens_total"] = max(int(task.get("output_tokens_total", 0)),
@@ -542,11 +564,13 @@ def work(task, model):
                                      "output_tokens_total": task.get("output_tokens_total", 0)})
             raise RuntimeError("TASK_EXECUTION_TIMEOUT")
         if int(task.get("input_tokens_total", 0)) >= limits["max_input_tokens"]:
-            if all(confined(path).is_file() for path in task.get("allowed_writes", [])):
+            if declared_outputs_changed(task, output_snapshots):
+                task["artifact_changed"] = True
                 return "Declared artifact exists at the input-token limit. It will be validated."
             raise RuntimeError("TASK_INPUT_TOKEN_BUDGET_EXCEEDED")
         if int(task.get("output_tokens_total", 0)) >= limits["max_output_tokens"]:
-            if all(confined(path).is_file() for path in task.get("allowed_writes", [])):
+            if declared_outputs_changed(task, output_snapshots):
+                task["artifact_changed"] = True
                 return "Output artifact exists at the task output-token limit. It will be validated."
             atomic_json(CHECKPOINT, {"task": task["id"], "step": step, "status": "output_budget_exhausted",
                                      "output_tokens_total": task.get("output_tokens_total", 0)})
@@ -559,17 +583,19 @@ def work(task, model):
                                      "status": "input_token_budget_exceeded",
                                      "input_tokens_total": task.get("input_tokens_total", 0),
                                      "output_tokens_total": task.get("output_tokens_total", 0)})
-            if all(confined(path).is_file() for path in task.get("allowed_writes", [])):
+            if declared_outputs_changed(task, output_snapshots):
+                task["artifact_changed"] = True
                 return "Declared artifact exists at the input-token limit. It will be validated."
             raise RuntimeError("TASK_INPUT_TOKEN_BUDGET_EXCEEDED")
         message = choice["message"]
         group = [{k: v for k, v in message.items() if k in ("role", "content", "tool_calls")}]
         calls = message.get("tool_calls") or []
         if not calls:
-            if all(confined(path).is_file() for path in task["allowed_writes"]):
+            if declared_outputs_changed(task, output_snapshots):
+                task["artifact_changed"] = True
                 atomic_json(CHECKPOINT, {"task": task["id"], "step": step, "status": "response", "summary": (message.get("content") or "")[:3000]})
                 return message.get("content") or ""
-            group.append({"role": "user", "content": "Write the declared output file using write_file now. Keep it short."})
+            group.append({"role": "user", "content": "No declared output changed during this attempt. Make the smallest allowed change, then run the supplied validation."})
         else:
             for call in calls:
                 STATS["tool_calls"] += 1
@@ -654,8 +680,8 @@ def main():
         strata_state.upsert_task(state_db, task, "running")
         try:
             summary = work(task, model)
-            if not all(confined(path).is_file() for path in task["allowed_writes"]):
-                raise RuntimeError("task returned without writing declared output")
+            if task.get("artifact_changed") is not True:
+                raise RuntimeError("task returned without creating or changing a declared output")
             for check in task.get("verify", []):
                 result = run(check, 180)
                 if result["exit_code"]:
