@@ -3652,6 +3652,271 @@
       ],
       "publish": false,
       "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-ENG-DXVK-SUBMODULE-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Add a fail-fast check for the pinned nested SPIRV-Headers submodule used by the DXVK build. The error must name the missing path and the manual `git submodule update --init --recursive` command; do not fetch anything from the build script. Add a focused regression test using a synthetic source tree. Limit edits to the build script and its new test.",
+      "sources": [
+        "tools/build/build-dxvk.ps1",
+        "tools/build/common.ps1",
+        "tools/build/dxvk-configs.json"
+      ],
+      "allowed_writes": [
+        "tools/build/build-dxvk.ps1",
+        "tools/build/test_dxvk_submodule_preflight.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.build.test_dxvk_submodule_preflight"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-ENG-VERSION-MIXED-SOURCES-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Add a synthetic regression test proving check_source_versions checks first-party PE files but skips explicitly marked third-party files in the same source set. Follow the current implementation contract; modify only the test file. Do not read scratch binaries or run a driver build.",
+      "sources": [
+        "tools/release/check_source_versions.py",
+        "tools/release/test_source_versions.py",
+        "tools/release/release_flavour.py"
+      ],
+      "allowed_writes": [
+        "tools/release/test_source_versions.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools/release",
+          "-p",
+          "test_source_versions.py"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-ENG-PKG-PE-BOUNDS-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Use the existing synthetic PE fixture to add a focused regression for a truncated export/section range in packagecheck. First inspect current checks and tests; add no duplicate. If the test exposes an uncaught exception or false acceptance, make the smallest bounded parser fix. Modify only packagecheck.py and its test file.",
+      "sources": [
+        "tools/packagecheck/packagecheck.py",
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "tools/packagecheck/packagecheck.py",
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools/packagecheck"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-ENG-DISTINFO-VALID-NAME-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Reassess the claimed discover_dist_info split bug using only valid installed distribution metadata naming. Do not assume `meson-1.4.0-py3.dist-info` is valid. If a standards-valid reproducer exists, add a synthetic regression and minimal fix; otherwise record why the earlier claim is rejected in the designated note.",
+      "sources": [
+        "tools/release/verify_python_build_deps.py",
+        "tools/tests/test_verify_python_build_deps.py",
+        "docs/research/strata/queue-20261130/nagi-13-pydeps-test-gap.md"
+      ],
+      "allowed_writes": [
+        "tools/release/verify_python_build_deps.py",
+        "tools/tests/test_verify_python_build_deps.py",
+        "docs/research/strata/queue-20261130/nagi-40-distinfo-validity.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.tests.test_verify_python_build_deps"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-ENG-CACHE-CONTENT-01",
+      "area": "PS5",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.tests.test_binary_audit"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-ENG-BSS-ENTRY-01",
+      "area": "PS5",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Add a synthetic ELF regression for an executable PT_LOAD with p_filesz=0 and p_memsz>0. Assert zero file-backed executable bytes, distinct zero-initialized bytes, and an entry point that is not validated from file-backed code. Modify only test_binary_audit.py; no firmware inputs.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.tests.test_binary_audit"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-ENG-DYNAMIC-SEGMENT-01",
+      "area": "PS5",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Add a synthetic PT_DYNAMIC metadata regression. Confirm a bounded dynamic header appears in dynamic_segments but contributes no executable bytes or entry mapping by itself. Modify only test_binary_audit.py; do not infer firmware component identity.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.tests.test_binary_audit"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-ENG-NONLOAD-OVERLAP-01",
+      "area": "PS5",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Add a synthetic regression proving virtual overlap reporting is restricted to valid PT_LOAD mappings: place a PT_NOTE at an overlapping virtual range and assert it does not create a load overlap or executable mapping. Modify only test_binary_audit.py; no firmware data.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.tests.test_binary_audit"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-ENG-ELFTYPE-RAW-01",
+      "area": "PS5",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Add a synthetic ELF test that preserves an unrecognized e_type raw integer while labeling its interpretation as `other`. Assert the parser does not claim loader compatibility. Modify only test_binary_audit.py; no firmware data.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "-m",
+          "unittest",
+          "tools.tests.test_binary_audit"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
     }
   ]
 }
