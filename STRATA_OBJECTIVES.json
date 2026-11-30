@@ -2755,6 +2755,256 @@
       ],
       "enabled": true,
       "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-NAGI-BUF40-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Inspect the build-context summary implementation and its unit tests. Identify one concrete mismatch or uncovered input boundary, quoting the relevant function or test name. Do not infer a failure without evidence; write a concise review under 150 words.",
+      "sources": [
+        "tools/release/build_context_summary.py",
+        "tools/tests/test_build_context_summary.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-21-build-context-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-21-build-context-review.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-NAGI-BUF40-02",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the release manifest schema with the firmware preflight checks. Record which fields are checked in both places and one explicit gap only if the source proves it. Keep the result under 150 words.",
+      "sources": [
+        "tools/release/release-manifest.schema.json",
+        "tools/release/firmware-preflight.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-22-manifest-preflight.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-22-manifest-preflight.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-NAGI-BUF40-03",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Inspect the KMD package gate and compiled-artifact audit. Reconcile their required artifacts and list any acceptance condition that is documented in one but not the other. Label uncertainty and stay under 150 words.",
+      "sources": [
+        "docs/research/strata/nagi-kmd-package-gates.md",
+        "docs/research/strata/nagi-compiled-artifact-audit.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-23-kmd-gate-reconcile.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-23-kmd-gate-reconcile.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-NAGI-BUF40-04",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Review release-flavour boundary tests and summarize which build configurations they explicitly accept or reject. Identify one missing test only when the code demonstrates an untested branch. Keep under 150 words.",
+      "sources": [
+        "tools/release/release_flavour.py",
+        "tools/release/test_release_flavour.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-24-flavour-test-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-24-flavour-test-review.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-NAGI-BUF40-05",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Inspect the state-catalog byte tool and its tests. State the validated input and output invariants and any uncovered boundary case evident from the tests. Do not propose hardware actions. Keep under 150 words.",
+      "sources": [
+        "tools/release/state_catalog_bytes.py",
+        "tools/release/test_state_catalog_bytes.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-25-state-catalog-tests.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-25-state-catalog-tests.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-PS5-BUF40-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Inspect the PS5 segment comparison JSON and its review note. Verify how segment equality is established and list any limits on component attribution. Use only the sources and keep the note under 150 words.",
+      "sources": [
+        "PS5_SEGMENT_COMPARISON.json",
+        "docs/research/strata/ps5-segment-comparison-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-22-segment-equality-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-22-segment-equality-review.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-PS5-BUF40-02",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare the PUP stable-entry data with the version comparison report. Summarize which fields support the unchanged-position claim and what the position alone cannot establish. Keep under 150 words.",
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-23-stable-entry-evidence.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-23-stable-entry-evidence.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-PS5-BUF40-03",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Review the ELF inventory and Ghidra status report. Reconcile successful imports with executable mappings and function discovery; state only what the reports verify. Keep under 150 words.",
+      "sources": [
+        "PS5_ELF_INVENTORY.json",
+        "GHIDRA_ANALYSIS_STATUS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-24-ghidra-count-reconcile.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-24-ghidra-count-reconcile.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-PS5-BUF40-04",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare rejection categories in the ELF rejection report with parser warnings in the inventory. Identify any terminology that could be mistaken for confirmed component identity or actual source-file truncation. Keep under 150 words.",
+      "sources": [
+        "PS5_ELF_REJECTION_REPORT.md",
+        "PS5_ELF_INVENTORY.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-25-rejection-vocabulary.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-25-rejection-vocabulary.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-PS5-BUF40-05",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Inspect the binary-audit parser and regression tests for the handling of ELF entry-point mapping. State the tested guarantees and one missing case only if a parser branch lacks a corresponding test. Keep under 150 words.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-26-entrypoint-test-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-26-entrypoint-test-review.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "bounded source review; generated to replenish scoped worker backlog"
     }
   ]
 }
