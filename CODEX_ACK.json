@@ -339,17 +339,17 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 open; pinned Zink x64 PE inspected.",
-  "last_poll_utc": "2026-11-30T10:59:24.9602911Z",
+  "result": "SUP-012 pending; existing Zink x86 artifact checked against source pin.",
+  "last_poll_utc": "2026-11-30T11:14:41.9740321Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T10:59:24.9602911Z",
+    "last_poll_utc": "2026-11-30T11:14:41.9740321Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 open; pinned Zink x64 PE inspected.",
-    "validation": "Pinned Mesa Zink DLL: PE x64; exports OpenAdapter10 and OpenAdapter10_2; resource directory empty. SHA256 4125CAB0297A724A247E0DFE425DEAF99944D2650999DE684F1EFEC3D558B26D.",
+    "result": "SUP-012 pending; existing Zink x86 artifact checked against source pin.",
+    "validation": "Existing Zink DLL is PE32 x86 (014C/010B). Its Meson source and recipe identify the older mesa-radv-build-src tree at 05e6c9622e135ac2aeaf56ec70222642627e2162, with 63 modified and 15 untracked entries recorded in the recipe. Exact-pin x64 PE and exports were verified in the previous poll; its resource directory was empty.",
     "blockers": [
-      "Zink release resource and x86 gates, DXVK provenance and matched RC5 package remain open.",
-      "Strata refill and scheduler dispatch for this poll remain unverified."
+      "Exact-pin Zink x86, release resources, DXVK provenance and matched RC5 package remain open.",
+      "Strata refill and scheduler dispatch remain unverified."
     ]
   }
 }
