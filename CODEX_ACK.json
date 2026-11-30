@@ -339,17 +339,17 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 pending; exact-pin DXVK DLLs and seven host test runs verified.",
-  "last_poll_utc": "2026-11-30T13:29:31.9908831Z",
+  "result": "SUP-012 pending; fresh x64 DXVK directional-format host test passed.",
+  "last_poll_utc": "2026-11-30T13:44:11.2148635Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T13:29:31.9908831Z",
+    "last_poll_utc": "2026-11-30T13:44:11.2148635Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 pending; exact-pin DXVK DLLs and seven host test runs verified.",
-    "validation": "DXVK HEAD 4a6c0c02ccfc0677e406340e509cecae390a14c5. Both DLL SHA256 hashes match build logs. App options, cache quota and video CSC pass on x64/x86, video format passes on x86, and both app-options negative controls exit 1.",
+    "result": "SUP-012 pending; fresh x64 DXVK directional-format host test passed.",
+    "validation": "Ran the existing x64 directional-format executable: 27 checks, zero failures, exit 0. SHA256 before and after: 8c29dfc12dda36e7b6f689b3af97cf46d8ae6f1065834752b2dbf34fd7ccccb3. Historical receipt mismatch remains.",
     "blockers": [
-      "x64 video-format executable hash differs from its receipt. Vulkan engine, ABI and resource gates, Zink release gates and matched RC5 package pending.",
-      "Strata refill and scheduler dispatch proof pending."
+      "x64 test provenance, DXVK engine/ABI/resource gates, Zink release gates and matched RC5 package remain open.",
+      "Strata refill and scheduler dispatch proof remain open."
     ]
   }
 }
