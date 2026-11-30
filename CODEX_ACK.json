@@ -371,21 +371,36 @@
         "RC5 quality, RADV test invocation, SPIRV-Cross checkout and AGS SDK header gates remain open. Pinned clang lacks sibling llvm-readelf.",
         "Strata result review, eligible task starts and scheduler dispatch proof pending."
       ]
+    },
+    {
+      "observed_utc": "2026-11-30T19:59:42.2457569Z",
+      "evidence": [
+        "scratch/sup015-rc5-failure-matrix.json"
+      ],
+      "blockers": [
+        "Chip-table input provenance, integrated RC5 build and non-installing package validation remain open.",
+        "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
+      ],
+      "instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
+      "validation": [
+        "Verified RC5 report blob and 46 build outcomes (32 passed, 14 failed). Refreshed 14-row failure matrix. Chip-table check exit 1 on dba894090 against local Linux inputs. Saved GDI, RADV winsys and ADL x64 focused passes retained."
+      ],
+      "disposition": "in_progress"
     }
   ],
-  "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
+  "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "blocked",
-  "last_poll_utc": "2026-11-30T19:44:21.6420117Z",
+  "result": "in_progress",
+  "last_poll_utc": "2026-11-30T19:59:42.2457569Z",
   "heartbeat": {
-    "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
+    "last_poll_utc": "2026-11-30T19:59:42.2457569Z",
     "trigger": "manual",
-    "last_poll_utc": "2026-11-30T19:44:21.6420117Z",
-    "result": "blocked",
-    "validation": "Saved GDI receipt confirms seven byte-identical kernels and 66048 checks with zero failures using the isolated LLVM input. RADV logs record two passing winsys gates. Integrated RC5 baseline remains 32 passed and 14 failed. Both Strata worker PIDs are live; the two previously running tasks are now quarantined and neither profile has ready or running entries. Remote integration cancelled.",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
+    "validation": "Verified RC5 report blob and 46 build outcomes (32 passed, 14 failed). Refreshed 14-row failure matrix. Chip-table check exit 1 on dba894090 against local Linux inputs. Saved GDI, RADV winsys and ADL x64 focused passes retained.",
+    "result": "in_progress",
     "blockers": [
-      "Integrated RC5 build and non-installing package validation remain open.",
-      "Strata quarantine causes and review reconciliation remain open. Scheduler dispatch remains unverified."
+      "Chip-table input provenance, integrated RC5 build and non-installing package validation remain open.",
+      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
     ]
   }
 }
