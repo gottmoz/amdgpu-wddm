@@ -1,15 +1,15 @@
 {
-  "utc": "2026-11-30T15:30:26Z",
+  "utc": "2026-11-30T15:31:28Z",
   "state": "working",
   "current_task_id": "LIVE-NAGI-BUILD-CONTAINMENT",
   "research_area": "NAGI",
   "completed_count": 60,
   "failed_count": 13,
-  "tool_calls": 442,
-  "input_tokens": 2390903,
-  "output_tokens": 405522,
+  "tool_calls": 444,
+  "input_tokens": 2409647,
+  "output_tokens": 408179,
   "last_successful_validation_utc": "2026-11-30T15:29:21Z",
-  "uptime_seconds": 282010,
+  "uptime_seconds": 282072,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 15584.3,
   "idle_seconds": 255176.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 5,
   "published_commits": 16,
   "last_successful_commit": "f350fd5c83953e346ae68ecfb6113e0ce5e58653",
-  "next_task_id": "LIVE-NAGI-BUILD-CONTEXT-MISSING",
+  "next_task_id": "LIVE-NAGI-STATE-CATALOG-TRUNCATION",
   "work_branch": "agent/strata-nagi"
 }
