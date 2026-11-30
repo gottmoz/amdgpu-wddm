@@ -339,18 +339,17 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 in progress; exact Mesa source checked out.",
-  "last_poll_utc": "2026-11-30T07:30:09.6158891Z",
+  "result": "SUP-012 in progress; pinned x64 Zink UMD configured and two host gates passed.",
+  "last_poll_utc": "2026-11-30T07:45:55.9929115Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T07:30:09.6158891Z",
+    "last_poll_utc": "2026-11-30T07:45:55.9929115Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 in progress; exact Mesa source checked out.",
-    "validation": "Official D-Ogi Mesa pin 64c082d37c48de149cd90a1e9e308ee3250ee26f fetched and verified as clean detached HEAD, with no gitlinks. RC5 7994aedcd matches published branch and git show --check passed.",
+    "result": "SUP-012 in progress; pinned x64 Zink UMD configured and two host gates passed.",
+    "validation": "RC5 recipe 7994aedcde0b04f449859332ae329b03acbfe872; Mesa 64c082d37c48de149cd90a1e9e308ee3250ee26f; Meson 1.12.0, Ninja 1.11.1, MSVC x64. Configure exit 0, 1000 compile commands (SHA256 6D1AC2A64AD2A849D500D487674C09B7DF0FCE949253F683C451BED56D0989AF). UMD prototype gate exit 0 (28 C commands); surface gate exit 0 (7 checks).",
     "blockers": [
-      "Meson and Ninja unavailable on the current PATH; matched compile database and UMD gates pending.",
-      "DXVK fixes, matched package and live Strata consume/refill proof pending.",
-      "Local scheduler dispatch unverified."
+      "Full Mesa compilation, remaining UMD gates, DXVK and package validation pending.",
+      "Live Strata consume/refill and local scheduler dispatch unverified."
     ]
   }
 }
