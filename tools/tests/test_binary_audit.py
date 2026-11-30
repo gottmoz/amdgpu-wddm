@@ -31,10 +31,11 @@ class AuditTests(unittest.TestCase):
 
     def test_valid_elf_without_section_headers(self):
         with tempfile.TemporaryDirectory() as d:
-            e = audit.detect(self.fixture(d))["elf"]
+            e = audit.detect(self.fixture(d, entry=0x400040))["elf"]
             self.assertEqual(e["architecture"], "x86-64")
             self.assertEqual(e["section_header_count"], 0)
             self.assertTrue(e["bounds_valid"])
+            self.assertTrue(e["entry_valid"])
 
     def test_invalid_header_entry_sizes(self):
         with tempfile.TemporaryDirectory() as d:
@@ -53,6 +54,22 @@ class AuditTests(unittest.TestCase):
             e = audit.detect(self.fixture(d, poff=1000))["elf"]
             self.assertIn("SEGMENT_FILE_RANGE_INVALID", e["error_codes"])
             e = audit.detect(self.fixture(d, ptype=4))["elf"]
+            self.assertEqual(e["validated_executable_bytes"], 0)
+
+    def test_load_file_size_larger_than_memory_is_not_executable_mapping(self):
+        with tempfile.TemporaryDirectory() as d:
+            e = audit.detect(self.fixture(d, filesz=200, memsz=64))["elf"]
+            self.assertIn("PT_LOAD_FILESZ_GT_MEMSZ", e["error_codes"])
+            self.assertFalse(e["bounds_valid"])
+            self.assertEqual(e["declared_executable_bytes"], 200)
+            self.assertEqual(e["validated_executable_bytes"], 0)
+            self.assertFalse(e["entry_valid"])
+            self.assertEqual(e["program_headers"][0]["zero_initialized_bytes"], 0)
+
+    def test_entry_in_non_executable_load_is_invalid(self):
+        with tempfile.TemporaryDirectory() as d:
+            e = audit.detect(self.fixture(d, pflags=4))["elf"]
+            self.assertFalse(e["entry_valid"])
             self.assertEqual(e["validated_executable_bytes"], 0)
 
     def test_overlapping_loads_and_entry_validation(self):

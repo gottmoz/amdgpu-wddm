@@ -10,7 +10,7 @@ from pathlib import Path
 import struct
 
 CHUNK = 8 * 1024 * 1024
-PARSER_VERSION = 2
+PARSER_VERSION = 3
 SCHEMA = "bc250.firmware-audit/v1"
 MAGICS = ((b"\x7fELF", "ELF"), (b"MZ", "PE/DOS"), (b"SLB2", "SLB2"), (b"\x54\x14\xf5\xee", "PUP"), (b"PK\x03\x04", "ZIP"))
 
@@ -71,17 +71,18 @@ def detect(path):
                     bounded=off <= p.stat().st_size and filesz <= p.stat().st_size-off
                     if typ==1 and filesz>memsz: valid=False; errors.append("PT_LOAD_FILESZ_GT_MEMSZ")
                     if not bounded: valid=False; errors.append("SEGMENT_FILE_RANGE_INVALID")
-                    segments.append({"index":i,"type":typ,"flags":flags,"offset":off,"vaddr":va,"filesz":filesz,"memsz":memsz,"executable":bool(flags&1),"bounded":bounded,"zero_initialized_bytes":max(0,memsz-filesz)})
+                    load_valid = typ == 1 and bounded and filesz <= memsz
+                    segments.append({"index":i,"type":typ,"flags":flags,"offset":off,"vaddr":va,"filesz":filesz,"memsz":memsz,"executable":bool(flags&1),"bounded":bounded,"load_valid":load_valid,"zero_initialized_bytes":max(0,memsz-filesz)})
                 for i in range(shnum):
                     f.seek(shoff+i*shentsize); raw=f.read(shentsize)
                     if len(raw)!=shentsize: valid=False; errors.append("ELF_SHDR_TABLE_TRUNCATED"); break
                     name,typ,flags,addr,off,size=struct.unpack_from("<IIQQQQ",raw)
                     if typ != 8: valid &= off <= p.stat().st_size and size <= p.stat().st_size-off
                     sections.append({"name_offset":name,"type":typ,"flags":flags,"address":addr,"offset":off,"size":size,"executable":bool(flags&4)})
-        execs=[x for x in segments if x["type"]==1 and x["executable"] and x["filesz"] and x["bounded"]]
+        execs=[x for x in segments if x["load_valid"] and x["executable"] and x["filesz"]]
         entry_map=next((x for x in execs if x["vaddr"]<=entry<x["vaddr"]+x["filesz"]),None)
         overlaps=[]
-        loads=[x for x in segments if x["type"]==1]
+        loads=[x for x in segments if x["load_valid"]]
         for i,a in enumerate(loads):
             for b in loads[i+1:]:
                 if max(a["vaddr"],b["vaddr"]) < min(a["vaddr"]+a["memsz"],b["vaddr"]+b["memsz"]): overlaps.append([a["index"],b["index"]])
