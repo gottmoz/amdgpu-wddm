@@ -376,16 +376,16 @@
   "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T17:59:41.5850055Z",
+  "last_poll_utc": "2026-11-30T18:14:11.235701Z",
   "heartbeat": {
+    "last_poll_utc": "2026-11-30T18:14:11.235701Z",
     "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
-    "blockers": [
-      "Integrated RC5 gates remain open. Four RADV rows used a missing winsys runner and returned exit 64.",
-      "Strata review and eligible task starts remain unverified. Scheduler dispatch proof unavailable."
-    ],
     "trigger": "manual",
-    "validation": "Focused ADL x64 release at dba894090 exited 0 with explicit AGS SDK 6.3.0 header directory. Passed 3400 host checks, 26 SDK layouts, 43 exports and import gate. DLL SHA256 782A2B34FE16CD886B3E0D059E15AF7DE7252178800FC7C3921726DAC550A7EC. Earlier GDI gate passed 66048 checks. Latest integrated RC5 baseline 32 passed / 14 failed. Remote integration cancelled.",
-    "last_poll_utc": "2026-11-30T17:59:41.5850055Z",
-    "result": "blocked"
+    "result": "blocked",
+    "validation": "Verified tester.39 manifest at integration HEAD 7994aedcd invokes scratch/bd201-fix/tools/run-winsys-tests.ps1 and the runner is absent locally. RADV system-x64-rel recipe exit 0, two winsys tests exit 64, BO lifetime passed 299 checks. Prior focused ADL x64 passed 3400 checks and GDI passed 66048. Integrated RC5 remains 32 passed / 14 failed. Remote integration cancelled.",
+    "blockers": [
+      "Recover the documented winsys runner and rerun affected RADV gates. Integrated RC5 package remains open.",
+      "Strata review and eligible task starts remain unverified. Scheduler dispatch proof unavailable."
+    ]
   }
 }
