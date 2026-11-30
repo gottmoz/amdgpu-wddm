@@ -345,17 +345,17 @@
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "partial",
-  "last_poll_utc": "2026-11-30T15:59:37.0437806Z",
+  "last_poll_utc": "2026-11-30T16:14:32.9103185Z",
   "heartbeat": {
     "result": "partial",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "blockers": [
-      "GDI device-compiler sibling llvm-readelf.exe missing; third-party provenance and matched package validation open",
+      "AMDGPU-capable sibling LLVM tools required for GDI; third-party provenance and matched RC5 package validation open",
       "Strata review and refill open",
       "Scheduler dispatch unverified"
     ],
-    "validation": "Focused GDI gate with pinned AMDGPU clang 22.1.8 and LLD 23.1.4 on process PATH advanced past linking, then exited 1 at missing sibling llvm-readelf.exe. Local log scratch/sup012-gdi-lld-path-control.log. Nagi and PS5 worker processes present. nagi queue=done=51,quarantined=4 inbox=done=9,pending=7,quarantined=11,running=1 generated=done=1,pending=3,quarantined=1; ps5 queue=done=44 inbox=blocked=14,done=11,quarantined=8 generated=blocked=3,retry_scheduled=1.",
+    "validation": "Isolated GDI host control (AMDGPU clang 22.1.8 with LLVM 23.1.4 tools) reached ELF disassembly. llvm-objdump exited 1 because it lacks the AMDGPU target. Local log scratch/gdi-readelf-control-ba4bf02d/gate-with-objdump.log.",
     "trigger": "manual",
-    "last_poll_utc": "2026-11-30T15:59:37.0437806Z"
+    "last_poll_utc": "2026-11-30T16:14:32.9103185Z"
   }
 }
