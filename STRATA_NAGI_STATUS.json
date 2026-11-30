@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-30T18:21:31Z",
+  "utc": "2026-11-30T18:22:33Z",
   "state": "working",
   "current_task_id": "STEER-NAGI-PKG-EXPORT-BOUNDARY-01",
   "research_area": "NAGI",
@@ -9,7 +9,7 @@
   "input_tokens": 3558351,
   "output_tokens": 502087,
   "last_successful_validation_utc": "2026-11-30T16:35:53Z",
-  "uptime_seconds": 292275,
+  "uptime_seconds": 292337,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 19997.9,
   "idle_seconds": 260756.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 5,
   "published_commits": 17,
   "last_successful_commit": "85fb85c6ef4fa73e39aa69969930c1f7fe0286cc",
-  "next_task_id": "STEER-NAGI-PKG-EXPORT-BOUNDARY-01",
+  "next_task_id": "STEER-NAGI-PKG-SECTION-RVA-01",
   "work_branch": "agent/strata-nagi"
 }
