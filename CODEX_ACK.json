@@ -340,22 +340,37 @@
         "Integrated graphics set is incomplete. KMD rows are blocked by stale generated chip-table provenance, ledger release-gate behavior and missing OpenCL/LLVM inputs; system/desktop release rows fail host tests.",
         "Two integrated build rows are running; 30 remain not started."
       ]
+    },
+    {
+      "disposition": "blocked",
+      "instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
+      "validation": [
+        "RC5 scratch release-report.json blob 0829672b68436f300eae91e1d9d7e59a8693086d: 32 ok, 14 failed, 46 total. No new build run."
+      ],
+      "evidence": [
+        "Unauthenticated HTTP returned 307; direct HTTPS failed certificate validation before application authentication. Codex CLI supports Streamable HTTP and a bearer-token environment variable if the server uses bearer auth.",
+        "Local queue snapshots: Nagi 51 done and 4 quarantined; PS5 44 done. These snapshots do not establish current worker activity."
+      ],
+      "observed_utc": "2026-11-30T16:29:15.6203025Z",
+      "blockers": [
+        "NODE-02 HTTPS certificate chain is untrusted on NODE-01. Provision a trusted certificate chain and confirm the server authentication mechanism before credentialed discovery.",
+        "RC5 has 14 failed rows. Strata execution and scheduler dispatch remain unverified."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
+  "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "partial",
-  "last_poll_utc": "2026-11-30T16:14:32.9103185Z",
+  "result": "blocked",
+  "last_poll_utc": "2026-11-30T16:29:15.6203025Z",
   "heartbeat": {
-    "result": "partial",
-    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
-    "blockers": [
-      "AMDGPU-capable sibling LLVM tools required for GDI; third-party provenance and matched RC5 package validation open",
-      "Strata review and refill open",
-      "Scheduler dispatch unverified"
-    ],
-    "validation": "Isolated GDI host control (AMDGPU clang 22.1.8 with LLVM 23.1.4 tools) reached ELF disassembly. llvm-objdump exited 1 because it lacks the AMDGPU target. Local log scratch/gdi-readelf-control-ba4bf02d/gate-with-objdump.log.",
+    "last_poll_utc": "2026-11-30T16:29:15.6203025Z",
+    "validation": "RC5 scratch release-report.json blob 0829672b68436f300eae91e1d9d7e59a8693086d: 32 ok, 14 failed, 46 total. No new build run.",
+    "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
     "trigger": "manual",
-    "last_poll_utc": "2026-11-30T16:14:32.9103185Z"
+    "result": "blocked",
+    "blockers": [
+      "NODE-02 HTTPS certificate chain is untrusted on NODE-01. Provision a trusted certificate chain and confirm the server authentication mechanism before credentialed discovery.",
+      "RC5 has 14 failed rows. Strata execution and scheduler dispatch remain unverified."
+    ]
   }
 }
