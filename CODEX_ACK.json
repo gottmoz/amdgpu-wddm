@@ -376,16 +376,16 @@
   "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T18:59:13.1908452Z",
+  "last_poll_utc": "2026-11-30T19:14:44.5596891Z",
   "heartbeat": {
-    "blockers": [
-      "Integrated RC5 rerun and package validation remain open.",
-      "Strata review reconciliation and scheduler dispatch proof remain open."
-    ],
     "result": "blocked",
+    "blockers": [
+      "Matching llvm-readelf provenance, GDI rerun and integrated package validation open.",
+      "Strata eligibility, task starts and review reconciliation unverified. Scheduler dispatch unverified."
+    ],
+    "last_poll_utc": "2026-11-30T19:14:44.5596891Z",
+    "validation": "Existing RC5 matrix: 32 passed, 14 failed. AMDGPU clang 22.1.8 lacks sibling llvm-readelf; separate copy reports 23.1.4. Both Strata worker PIDs live; queue snapshots show 4 PS5 and 5 Nagi pending. Remote integration cancelled.",
     "trigger": "manual",
-    "last_poll_utc": "2026-11-30T18:59:13.1908452Z",
-    "validation": "Revalidated pinned RADV source HEAD and all recorded inputs. deferred_destroy 12 cases, 110 passed, 9 skipped. ib2_gather 16 cases, 186 passed, 1 skipped. DLL SHA256 0FE28BE8D23E721655A5F40FDEEFF83173BA7A7B5FF13EC01C79888B26790F26. Last integrated RC5 baseline 32 pass / 14 fail. Remote integration cancelled.",
     "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130"
   }
 }
