@@ -376,16 +376,16 @@
   "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T18:14:11.235701Z",
+  "last_poll_utc": "2026-11-30T18:29:36.8013831Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T18:14:11.235701Z",
-    "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
-    "trigger": "manual",
+    "last_poll_utc": "2026-11-30T18:29:36.8013831Z",
     "result": "blocked",
-    "validation": "Verified tester.39 manifest at integration HEAD 7994aedcd invokes scratch/bd201-fix/tools/run-winsys-tests.ps1 and the runner is absent locally. RADV system-x64-rel recipe exit 0, two winsys tests exit 64, BO lifetime passed 299 checks. Prior focused ADL x64 passed 3400 checks and GDI passed 66048. Integrated RC5 remains 32 passed / 14 failed. Remote integration cancelled.",
+    "trigger": "manual",
+    "validation": "Local winsys PowerShell and Python runners now exist and were hashed. Their parameters match both tester.39 manifest calls. The recorded system-x64-rel build lacks compile_commands.json and its source fixtures are absent. Fresh focused gates remain pending. Integrated RC5 baseline remains 32 pass and 14 fail. Remote integration cancelled.",
+    "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
     "blockers": [
-      "Recover the documented winsys runner and rerun affected RADV gates. Integrated RC5 package remains open.",
-      "Strata review and eligible task starts remain unverified. Scheduler dispatch proof unavailable."
+      "Rebuild pinned RADV system-x64-rel in isolated scratch and rerun both winsys gates. RC5 remains partial.",
+      "Strata review/refill and scheduler dispatch proof remain open."
     ]
   }
 }
