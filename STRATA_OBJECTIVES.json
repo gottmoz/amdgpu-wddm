@@ -3005,6 +3005,407 @@
       "publish": false,
       "enabled": true,
       "origin_note": "bounded source review; generated to replenish scoped worker backlog"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Read the graphics-only build path and source identity note. Record the exact source/build identity evidence needed before interpreting a build result; do not claim an artifact exists unless stated. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/nagi-graphics-only-build-path.md",
+        "docs/research/strata/nagi-graphics-source-identity.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-26-graphics-build-identity.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-26-graphics-build-identity.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-02",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the DXVK source closure note with the D3D11 package gates. Summarize the next missing reproducible input and the gate that would verify it, using only the listed sources.",
+      "sources": [
+        "docs/research/strata/nagi-dxvk-source-closure.md",
+        "docs/research/strata/nagi-d3d11-dxvk-package-gates.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-27-dxvk-next-input.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-27-dxvk-next-input.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-03",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Inspect TPM build provenance and firmware preflight behavior. Identify which checks are static and which require an external build input; do not suggest device changes. Keep under 150 words.",
+      "sources": [
+        "tools/efi/tpm/PROVENANCE.md",
+        "tools/efi/tpm/engine/build.ps1",
+        "tools/release/firmware-preflight.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-28-tpm-preflight.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-28-tpm-preflight.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-04",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare image identity code and its PowerShell test. State what values are compared and whether the test covers invalid or missing identity fields. Cite source paths; keep under 150 words.",
+      "sources": [
+        "tools/release/image_identity.py",
+        "tools/release/test-version-identity.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-29-image-identity-test.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-29-image-identity-test.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-05",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Review command manifest handling and its tests for the exact executable allowlist and rejection behavior. Identify one untested boundary only when evident from the test file. Keep under 150 words.",
+      "sources": [
+        "tools/release/cli-commands.json",
+        "tools/release/test-cli-commands.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-30-cli-boundary.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-30-cli-boundary.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-06",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Inspect the D3D11 version-stamp gate and package gates. Reconcile the version evidence with required package contents and state any blocker not resolved by these sources. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/nagi-d3d11-version-stamp-gate.md",
+        "docs/research/strata/nagi-d3d11-dxvk-package-gates.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-31-d3d11-release-evidence.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-31-d3d11-release-evidence.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-07",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the memory ABI architecture scope note with the shared-record ABI review. Identify the declared ABI boundary and one validation dependency, without inferring runtime compatibility. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/nagi-memory-abi-arch-scope.md",
+        "docs/research/strata/nagi-shared-record-abi-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-32-abi-validation-dependency.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-32-abi-validation-dependency.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-BUF41-08",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Use the build prerequisites and progress state notes to list only currently named external dependencies and the next documented verification step. Do not claim installation or build success. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/nagi-build-prerequisites.md",
+        "docs/research/strata/nagi-progress-state.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-33-dependency-next-check.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-33-dependency-next-check.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Read the version comparison and stable-entry bounds review. State the bounded evidence for the unchanged entry positions and the unresolved limits on payload interpretation. Keep under 150 words.",
+      "sources": [
+        "PS5_VERSION_COMPARISON.md",
+        "docs/research/strata/ps5-pup-stable-entry-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-27-stable-entry-bounds.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-27-stable-entry-bounds.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-02",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Review the six-candidate gap note and KDATA metadata. Summarize which candidates have function evidence and what cannot be concluded from counts alone. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/ps5-six-candidate-gap.md",
+        "PS5_KDATA_METADATA.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-28-function-evidence.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-28-function-evidence.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-03",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare the parser-v2 terms note with the rejection report. Explain the distinction between bounded-candidate rejection and proof that the original container is truncated. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/ps5-parser-rejection-terms.md",
+        "PS5_ELF_REJECTION_REPORT.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-29-truncation-evidence.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-29-truncation-evidence.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-04",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Inspect the Ghidra bounds review and status report. State which bounds are validated before analysis and any remaining coverage limitation. Do not recommend reimporting candidates without a concrete cause. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/ps5-ghidra-bounds-review.md",
+        "GHIDRA_ANALYSIS_STATUS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-30-ghidra-bounds-summary.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-30-ghidra-bounds-summary.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-05",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare the PSP and SMU evidence-boundary notes. List the metadata that supports component discussion and the missing evidence that prevents identification. Keep under 150 words.",
+      "sources": [
+        "docs/research/strata/ps5-psp-interface-boundary.md",
+        "docs/research/strata/ps5-smu-evidence-boundary.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-31-psp-smu-evidence.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-31-psp-smu-evidence.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-06",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Inspect the PS5 component matrix and memory-init evidence note. Summarize verified observations versus source-derived hypotheses and name one static-analysis limitation. Keep under 150 words.",
+      "sources": [
+        "PS5_COMPONENT_MATRIX.md",
+        "docs/research/strata/ps5-memory-init-evidence-boundary.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-32-memory-init-evidence.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-32-memory-init-evidence.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-07",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Review the existing entry-point test and type-mapping review. Identify whether both ELF type and entry mapping are covered by explicit assertions. Report a narrow test gap only if demonstrated. Keep under 150 words.",
+      "sources": [
+        "tools/tests/test_binary_audit.py",
+        "docs/research/strata/ps5-elf-type-mapping-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-33-elf-test-coverage.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-33-elf-test-coverage.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-PS5-BUF41-08",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Compare the dump provenance note with the dump inventory. State the verified file metadata and distinguish it from unverified chain of custody. Do not read binary inputs. Keep under 150 words.",
+      "sources": [
+        "FINDINGS.md",
+        "PS5_DUMP_INVENTORY.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-34-provenance-boundary.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-34-provenance-boundary.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true,
+      "origin_note": "scoped engineering review; backlog continuation"
     }
   ]
 }
