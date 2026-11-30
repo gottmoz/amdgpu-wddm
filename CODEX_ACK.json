@@ -339,17 +339,17 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 pending; exact-pin DXVK engine configuration passed for x64 and x86.",
-  "last_poll_utc": "2026-11-30T13:00:02.6406555Z",
+  "result": "SUP-012 pending; local x64 Zink development DLL verified.",
+  "last_poll_utc": "2026-11-30T13:13:56.3872411Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T13:00:02.6406555Z",
-    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
-    "trigger": "manual",
-    "result": "SUP-012 pending; exact-pin DXVK engine configuration passed for x64 and x86.",
-    "validation": "Isolated DXVK 4a6c0c02 checkout with five matching clean submodule revisions. Meson ddi-engine configure exit 0 on x64 and x86; all 10 recipe options matched on each. Observed Nagi AUTO-NAGI-SUP012-DXVK-01 and PS5 AUTO-PS5-SUP012-CACHE-01 running in durable queues.",
     "blockers": [
-      "Exact-pin compilation and host gates, Zink release gates and matched RC5 package pending.",
-      "Sustained Strata refill and local scheduler dispatch proof pending."
-    ]
+      "DXVK compilation and host gates, Zink release gates and matched RC5 package pending.",
+      "Sustained refill and local scheduler dispatch proof pending."
+    ],
+    "last_poll_utc": "2026-11-30T13:13:56.3872411Z",
+    "validation": "x64 Zink build log records 20 matching configure options and DLL SHA256 4125CAB0297A724A247E0DFE425DEAF99944D2650999DE684F1EFEC3D558B26D verified from disk. Previous exact-pin DXVK x64/x86 configure passed. Durable queues: nagi 50 done, 4 quarantined, 1 running / ps5 43 done, 1 running. DXVK-01 and CACHE-01 marked done, review pending.",
+    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
+    "result": "SUP-012 pending; local x64 Zink development DLL verified.",
+    "trigger": "manual"
   }
 }
