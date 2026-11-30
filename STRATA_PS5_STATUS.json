@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-30T17:29:00Z",
+  "utc": "2026-11-30T17:30:03Z",
   "state": "idle",
   "current_task_id": null,
   "research_area": null,
@@ -9,15 +9,15 @@
   "input_tokens": 2662062,
   "output_tokens": 519331,
   "last_successful_validation_utc": "2026-11-30T17:26:52Z",
-  "uptime_seconds": 299658,
+  "uptime_seconds": 299721,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 16565.5,
-  "idle_seconds": 270754.2,
+  "idle_seconds": 270814.2,
   "idle_reason": "no eligible ready task (queue empty or waiting for retry)",
   "automatic_recoveries": 6,
   "pending_reviews": 7,
-  "published_commits": 26,
-  "last_successful_commit": "6daaa2fab4e8c038b77cce1d44dfee7ffd44ab5d",
+  "published_commits": 27,
+  "last_successful_commit": "b953fd2957de4a4f106ba10051744f7d9c62091c",
   "next_task_id": null,
   "work_branch": "research/ps5-firmware"
 }
