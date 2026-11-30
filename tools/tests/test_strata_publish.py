@@ -72,6 +72,29 @@ class PublishPolicyTests(unittest.TestCase):
         reviewed = __import__('json').loads((self.root / 'STRATA_REVIEWED.json').read_text(encoding='utf-8'))
         self.assertEqual(reviewed['reviewed_task_ids'], ['PUBLISH-TEST-01'])
 
+    def test_external_review_log_is_not_added_to_repository(self):
+        outside = tempfile.TemporaryDirectory()
+        self.addCleanup(outside.cleanup)
+        review_log = Path(outside.name) / 'review.json'
+
+        def git_result(argv, timeout=120):
+            if argv[1] == 'ls-files':
+                return {'exit_code': 1, 'stdout': '', 'stderr': 'not tracked'}
+            if argv[1] == 'rev-parse':
+                return {'exit_code': 0, 'stdout': 'abc123', 'stderr': ''}
+            return {'exit_code': 0, 'stdout': '', 'stderr': ''}
+
+        with patch.dict(worker.os.environ, {'STRATA_REVIEW_LOG_PATH': str(review_log)}), \
+                patch.object(worker, 'ROOT', self.root), \
+                patch.object(worker, 'current_branch', return_value='agent/strata-v2'), \
+                patch.object(worker, 'run', side_effect=git_result) as run:
+            self.assertEqual(worker.publish(self.task()), 'abc123')
+
+        add_calls = [call.args[0] for call in run.call_args_list if call.args[0][1] == 'add']
+        self.assertEqual(add_calls, [['git', 'add', '--', *self.task()['allowed_writes']]])
+        reviewed = __import__('json').loads(review_log.read_text(encoding='utf-8'))
+        self.assertEqual(reviewed['reviewed_task_ids'], ['PUBLISH-TEST-01'])
+
     def test_doc_only_and_unvalidated_publish_are_rejected(self):
         with patch.object(worker, 'ROOT', self.root), patch.object(worker, 'current_branch', return_value='agent/strata-v2'):
             with self.assertRaisesRegex(RuntimeError, 'limited'):

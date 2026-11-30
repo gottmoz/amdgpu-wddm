@@ -404,7 +404,12 @@ def publish(task):
     review_data["reviewed_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     review_data["review_basis"] = "Automatically published after declared deterministic unittest validation and restricted-path/credential checks."
     atomic_json(review_log, review_data)
-    paths.append("STRATA_REVIEWED.json")
+    try:
+        review_path = review_log.relative_to(ROOT).as_posix()
+    except ValueError:
+        review_path = None
+    if review_path and review_path not in paths:
+        paths.append(review_path)
     for argv in (["git", "add", "--", *paths], ["git", "commit", "-m", task["commit_message"]], ["git", "push", "origin", branch]):
         result = run(argv, 120)
         if result["exit_code"]:
