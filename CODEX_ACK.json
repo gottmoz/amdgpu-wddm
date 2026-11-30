@@ -344,23 +344,37 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "Strata work resumed; UMD and DXVK tests pass; integrated graphics build in progress",
-  "last_poll_utc": "2026-11-30T13:56:29Z",
+  "result": "partial",
+  "last_poll_utc": "2026-11-30T13:59:34.4684101Z",
   "heartbeat": {
-    "trigger": "manual",
-    "result": "Strata work resumed; UMD and DXVK tests pass; integrated graphics build in progress",
-    "last_poll_utc": "2026-11-30T13:56:29Z",
-    "ready_counts": {
-      "nagi": 19,
-      "ps5": 19
+    "validation": "RC5 report captured from the active build. system-x64-rel linked and stamped vulkan_radeon.dll; winsys-destroy and winsys-ib2-gather emit PowerShell CLI usage. KMD recipe stopped at Fast quality gates. Worker checkpoints advanced beyond the previous ACK task IDs.",
+    "build_counts": {
+      "failed": 6,
+      "not-started": 25,
+      "ok": 13,
+      "running": 2
     },
-    "current_tasks": [
-      "LIVE-NAGI-LEDGER-RELEASE",
-      "LIVE-PS5-CACHE-STALE"
-    ],
-    "validation": "x64/x86 UMD entry and DXVK video-format host tests passed; both Strata workers are executing; graphics build report is 10 pass, 4 fail, 2 running, 30 not started.",
+    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
+    "build_status": "running",
+    "trigger": "manual",
     "blockers": [
-      "Integrated graphics build has unresolved KMD and host-test failures; build continues."
-    ]
+      "KMD fast quality gates failed",
+      "RADV winsys host test invocation failed",
+      "Integrated package validation and scheduled-dispatch proof pending"
+    ],
+    "result": "partial",
+    "workers": {
+      "nagi": {
+        "pending": 18,
+        "current_task": "LIVE-NAGI-DXVK-SUBMODULE",
+        "delayed_retry": 1
+      },
+      "ps5": {
+        "pending": 17,
+        "current_task": "LIVE-PS5-DYNAMIC-METADATA",
+        "delayed_retry": 1
+      }
+    },
+    "last_poll_utc": "2026-11-30T13:59:34.4684101Z"
   }
 }
