@@ -1,15 +1,15 @@
 {
-  "utc": "2026-11-30T13:09:52Z",
-  "state": "idle",
-  "current_task_id": null,
-  "research_area": null,
+  "utc": "2026-11-30T13:10:54Z",
+  "state": "working",
+  "current_task_id": "AUTO-NAGI-SUP012-VERSION-01",
+  "research_area": "NAGI",
   "completed_count": 59,
   "failed_count": 5,
   "tool_calls": 262,
   "input_tokens": 1369026,
   "output_tokens": 287964,
   "last_successful_validation_utc": "2026-11-30T13:09:50Z",
-  "uptime_seconds": 273576,
+  "uptime_seconds": 273638,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 9284.3,
   "idle_seconds": 253256.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 4,
   "published_commits": 15,
   "last_successful_commit": "23c3b14869ee8f62cf1dfc675a5a12b8a4d91b7a",
-  "next_task_id": "AUTO-NAGI-SUP012-VERSION-01",
+  "next_task_id": null,
   "work_branch": "agent/strata-nagi"
 }
