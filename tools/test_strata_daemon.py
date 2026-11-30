@@ -201,6 +201,18 @@ class CoordinatorTests(unittest.TestCase):
         self.assertEqual(path, root_queue)
         self.assertEqual(task["id"], "T-0")
 
+    def test_configured_backlog_floor_defaults_to_twenty_and_can_be_scoped(self):
+        with patch.dict(os.environ, {}, clear=True):
+            self.assertEqual(daemon.configured_backlog_floor(), 20)
+        with patch.dict(os.environ, {"STRATA_BACKLOG_FLOOR": "7"}):
+            self.assertEqual(daemon.configured_backlog_floor(), 7)
+
+    def test_configured_backlog_floor_rejects_invalid_values(self):
+        for value in ("0", "101", "many"):
+            with self.subTest(value=value), patch.dict(os.environ, {"STRATA_BACKLOG_FLOOR": value}):
+                with self.assertRaisesRegex(ValueError, "1 to 100"):
+                    daemon.configured_backlog_floor()
+
     def test_replenishment_counts_only_immediately_runnable_tasks(self):
         base = Path(self.temp.name)
         queue = base / "TASK_QUEUE.json"

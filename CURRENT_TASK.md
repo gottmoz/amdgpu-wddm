@@ -1,16 +1,18 @@
 # Current task
 
-Branch: `research/ps5-firmware`.
+Branch: `agent/strata-v3`.
 
-1. Trace PS5 Linux memory reservation at pinned source revision and compare it with the BC-250 source map.
-2. Identify a lawful complete firmware image before any PS5 and BC-250 binary comparison. Task S005 needs such an input.
-3. Keep new Strata tasks small even though the supervisor now permits 100 tool rounds. Review and validate generated notes before GitHub publication.
+Keep the Nagi and PS5 Strata workers supplied with useful, branch-scoped work. Do not publish task outputs without Codex review.
 
-The local and GitHub KMD `CompileOnly` runs passed. Ghidra headless was verified on our own KMD. See `PROGRESS.md` for exact results. The hardware is unavailable, so only build, host tests, and static analysis are in scope.
+## Verified checkpoint
 
-## Active priority
+- Added 20 Nagi and 21 PS5 bounded tasks to `STRATA_OBJECTIVES.json`. Each task reads declared text sources and writes one scoped note. Binary firmware is out of scope.
+- Changed the default useful backlog target to 20 tasks per worker. `STRATA_BACKLOG_FLOOR` can set a value from 1 to 100.
+- At 2026-11-30 08:39 UTC, Nagi had 18 pending tasks and one running task. PS5 had four pending tasks and one running task. Both workers were processing the new tasks.
+- The focused coordinator suite passed 47 tests.
 
-1. Continue PS5 dump analysis from `docs/research/ps5-dump-static-analysis.md`; preserve originals and keep all binaries under local scratch.
-2. Review Strata's PS5 metadata audit before publication.
-3. Resume Nagi release build after obtaining the exact missing inputs in `D:\BC250-Development\scratch\release-set\build-context.json`.
-4. Keep Xbox research queued on `research/xbox-firmware`; do not mix branches.
+## Next action
+
+Monitor both workers. Check that queue replenishment maintains the target and that each completed output passes its declared validation before review or publication.
+
+No firmware binaries were added or changed. No driver installation or hardware write was performed.

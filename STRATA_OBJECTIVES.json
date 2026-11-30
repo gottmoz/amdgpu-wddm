@@ -1648,6 +1648,1113 @@
       "allowed_writes": [
         "docs/research/strata/ps5-memory-init-evidence-boundary.md"
       ]
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the current Nagi progress note with the reference-closure note. Record only exact unresolved build inputs and one next check. Do not claim a build passed. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-progress-state.md",
+        "docs/research/strata/nagi-reference-closure.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-01-build-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-01-build-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-02",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the manifest-gap note with the reference-closure note. Identify any missing path or count mismatch with direct evidence. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-release-manifest-gaps.md",
+        "docs/research/strata/nagi-reference-closure.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-02-manifest-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-02-manifest-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-03",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the static package-gate note with the compiled-artifact audit. List fields verified by both and fields not evidenced. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-package-static-gates.md",
+        "docs/research/strata/nagi-compiled-artifact-audit.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-03-static-package.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-03-static-package.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-04",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the graphics source-identity note with RADV provenance. Separate exact source revisions from artifact identity evidence. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-graphics-source-identity.md",
+        "docs/research/strata/nagi-radv-provenance-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-04-radv-identity.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-04-radv-identity.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-05",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the DXVK source-closure note with graphics-only build-path note. State the exact unresolved input needed before a reproducible build. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-dxvk-source-closure.md",
+        "docs/research/strata/nagi-graphics-only-build-path.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-05-dxvk-closure.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-05-dxvk-closure.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-06",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the UMD entry-gate note with the release manifest schema. Extract exact source/build gate requirements and any schema limitation. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-umd-entry-gate.md",
+        "tools/release/release-manifest.schema.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-06-umd-gate.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-06-umd-gate.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-07",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the D3D11 version-stamp gate with package gate coverage. Keep version stamping distinct from PE metadata validation. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-d3d11-version-stamp-gate.md",
+        "docs/research/strata/nagi-d3d11-dxvk-package-gates.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-07-d3d11-version.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-07-d3d11-version.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-08",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the KMD package-gate note with the compiled-artifact audit. Identify the next non-installing metadata check that remains unsupported. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-kmd-package-gates.md",
+        "docs/research/strata/nagi-compiled-artifact-audit.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-08-kmd-package.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-08-kmd-package.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-09",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare memory ABI architecture and shared-record ABI notes. Separate compile-time declarations from runtime guarantees. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/nagi-memory-abi-arch-scope.md",
+        "docs/research/strata/nagi-shared-record-abi-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-09-abi-boundary.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-09-abi-boundary.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-10",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Review the TPM provenance file and the pinned build script. Record the exact commit/hash checks and one remaining reproducibility limit. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/efi/tpm/PROVENANCE.md",
+        "tools/efi/tpm/engine/build.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-10-tpm-provenance.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-10-tpm-provenance.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-11",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Inspect build-context summary code and its tests. Identify one concrete boundary not covered by a named test. Do not add duplicate coverage. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/build_context_summary.py",
+        "tools/tests/test_build_context_summary.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-11-context-test-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-11-context-test-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-12",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Inspect context path handling and path tests. Report one uncovered path boundary only if supported by code. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/build_context_summary.py",
+        "tools/tests/test_nagi_context_paths.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-12-context-path-test-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-12-context-path-test-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-13",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare Python dependency verifier behavior with its tests. Identify a specific untested pin-mismatch case. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/verify_python_build_deps.py",
+        "tools/tests/test_verify_python_build_deps.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-13-pydeps-test-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-13-pydeps-test-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-14",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare JSON dependency report fields with the JSON regression tests. Identify one concrete privacy or schema gap, if present. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/verify_python_build_deps.py",
+        "tools/tests/test_nagi_verifier_json.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-14-pydeps-json-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-14-pydeps-json-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-15",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare source-version parser with its tests. State exact accepted formats and one missing negative control. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/check_source_versions.py",
+        "tools/release/test_source_versions.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-15-source-versions.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-15-source-versions.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-16",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare release-flavour parser with its tests. Record supported values and one untested malformed value. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/release_flavour.py",
+        "tools/release/test_release_flavour.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-16-flavour-boundary.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-16-flavour-boundary.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-17",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare state-catalog byte calculation with its tests. Verify the hash scope and identify one untested serialization edge. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/state_catalog_bytes.py",
+        "tools/release/test_state_catalog_bytes.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-17-state-catalog.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-17-state-catalog.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-18",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare image-identity parsing with version-identity tests. Distinguish file identity from version metadata. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/image_identity.py",
+        "tools/release/test-version-identity.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-18-image-identity.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-18-image-identity.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-19",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the release CLI command catalog with its PowerShell validator. Report missing or extra command entries only. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/cli-commands.json",
+        "tools/release/test-cli-commands.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-19-cli-commands.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-19-cli-commands.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-NAGI-BUF30-20",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "objective": "Compare the firmware preflight script with its test. State exactly which local metadata is checked and which payload bytes are not inspected. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/release/firmware-preflight.ps1",
+        "tools/release/test-firmware-preflight.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-20-firmware-preflight.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-20-firmware-preflight.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "agent/strata-nagi"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Reconcile the segment-hash audit counts with the version comparison. List exact shared indices and state the hash scope. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_SEGMENT_HASH_AUDIT.json",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-01-segment-hash.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-01-segment-hash.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-02",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Reconcile the stable-entry list with the dump inventory. Verify the count and explain what position equality does not identify. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json",
+        "PS5_DUMP_INVENTORY.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-02-stable-entry.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-02-stable-entry.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-03",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the six KData metadata rows with Ghidra status. Report architecture, function counts and unique full-file hashes only. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_KDATA_METADATA.json",
+        "GHIDRA_ANALYSIS_STATUS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-03-kdata-ghidra.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-03-kdata-ghidra.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-04",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the rejection report with parser status. Separate parser rejection, candidate acceptance and zero-function imports. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_ELF_REJECTION_REPORT.md",
+        "GHIDRA_ANALYSIS_STATUS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-04-rejection-terms.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-04-rejection-terms.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-05",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the ELF type mapping review with the binary audit parser documentation. Separate source labels from observed loader behavior. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-elf-type-mapping-review.md",
+        "tools/firmware/binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-05-type-mapping.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-05-type-mapping.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-06",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the extended-numbering review with parser implementation. Report exact supported and rejected ELF numbering cases. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-extended-numbering-review.md",
+        "tools/firmware/binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-06-extended-numbering.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-06-extended-numbering.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-07",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare entry-zero semantics review with the parser’s entry-point checks. State whether entry zero maps to executable file-backed bytes. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-entry-zero-semantics.md",
+        "tools/firmware/binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-07-entry-zero.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-07-entry-zero.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-08",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the PT_NOTE review with the Ghidra analysis status. Separate parser warnings from Ghidra warnings. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-pt-note-warning-review.md",
+        "GHIDRA_ANALYSIS_STATUS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-08-ptnote-warnings.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-08-ptnote-warnings.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-09",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the single-control candidate with Ghidra status. State what a positive control can validate and what it cannot establish. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-ghidra-single-control-candidate.md",
+        "GHIDRA_ANALYSIS_STATUS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-09-ghidra-control.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-09-ghidra-control.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-10",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare PSP interface boundary with ELF type mapping. Record one supported format observation and one PS5-specific unknown. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-psp-interface-boundary.md",
+        "docs/research/strata/ps5-elf-type-mapping-review.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-10-psp-boundary.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-10-psp-boundary.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-11",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the memory-init evidence boundary with component matrix. Separate public AMD references from local dump evidence. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-memory-init-evidence-boundary.md",
+        "PS5_COMPONENT_MATRIX.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-11-memory-init.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-11-memory-init.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-12",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the SMU evidence boundary with component matrix. List confirmed metadata and unresolved component identity. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-smu-evidence-boundary.md",
+        "PS5_COMPONENT_MATRIX.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-12-smu-boundary.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-12-smu-boundary.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-13",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the segment comparison review with segment-hash audit. Identify arithmetic or hash-scope inconsistencies only. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-segment-comparison-review.md",
+        "PS5_SEGMENT_HASH_AUDIT.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-13-segment-compare.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-13-segment-compare.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-14",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the stable-entry review with stable-entry JSON. Verify exact index list and note any source-container ambiguity. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-pup-stable-entry-review.md",
+        "PS5_PUP_STABLE_ENTRIES.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-14-pup-stable-review.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-14-pup-stable-review.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-15",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the six-candidate gap note with KData metadata. List only distinct hashes and known function counts. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-six-candidate-gap.md",
+        "PS5_KDATA_METADATA.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-15-six-candidate-gap.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-15-six-candidate-gap.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-16",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the Ghidra bounds review with the rejection report. State the exact extraction-boundary limitation and avoid component guesses. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-ghidra-bounds-review.md",
+        "PS5_ELF_REJECTION_REPORT.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-16-bounds-review.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-16-bounds-review.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-17",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare parser rejection terms with version comparison. Reconcile counts and label confidence. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "docs/research/strata/ps5-parser-rejection-terms.md",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-17-parser-terms.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-17-parser-terms.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-18",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Review dump inventory and findings. Separate file metadata provenance from firmware provenance. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_DUMP_INVENTORY.json",
+        "FINDINGS.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-18-dump-provenance.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-18-dump-provenance.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-19",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Review PUP entry comparison and stable-entry list. Report only counts verifiable from the stable list and state truncation limits. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-19-pup-entry-limits.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-19-pup-entry-limits.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-20",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Inspect binary-audit regression tests and parser. Identify one missing synthetic ELF edge case with an exact function or test reference. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-20-binary-regression.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-20-binary-regression.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
+    },
+    {
+      "id": "AUTO-PS5-BUF30-21",
+      "area": "RE03",
+      "task_type": "PS5",
+      "objective": "Compare the PS5 component matrix with the version report. Separate component hypotheses from verified byte-level observations. Cite exact source paths. Keep output under 180 words. Do not read firmware binaries or infer component identity.",
+      "sources": [
+        "PS5_COMPONENT_MATRIX.md",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-21-compatibility-boundary.md"
+      ],
+      "tools": [
+        "read_file",
+        "write_file"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-21-compatibility-boundary.md"
+        ]
+      ],
+      "enabled": true,
+      "branch": "research/ps5-firmware"
     }
   ]
 }

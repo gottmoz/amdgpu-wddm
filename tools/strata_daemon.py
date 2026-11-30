@@ -414,6 +414,18 @@ def generate_followup_reviews(branch, floor=5):
     return 0
 
 
+def configured_backlog_floor():
+    """Keep a useful ready-task buffer for each scoped worker."""
+    raw = os.getenv("STRATA_BACKLOG_FLOOR", "20")
+    try:
+        floor = int(raw)
+    except (TypeError, ValueError) as error:
+        raise ValueError("STRATA_BACKLOG_FLOOR must be an integer from 1 to 100") from error
+    if not 1 <= floor <= 100:
+        raise ValueError("STRATA_BACKLOG_FLOOR must be an integer from 1 to 100")
+    return floor
+
+
 def next_task(branch):
     now = time.time()
     paths = (INBOX_QUEUE, GENERATED_QUEUE, XBOX_QUEUE, task_queue_path())
@@ -666,7 +678,7 @@ def main():
                 import_inbox(args.repo, branch)
                 generate_task(branch)
                 generate_followup_reviews(branch)
-                replenish_backlog(branch, floor=5 if worker_profile_active() else 20)
+                replenish_backlog(branch, floor=configured_backlog_floor())
                 path, task = next_task(branch)
                 state = "working" if task else "idle"
                 if time.time() - last_heartbeat >= args.heartbeat_seconds:
