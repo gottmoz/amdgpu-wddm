@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T20:14:48.5352094Z",
+  "last_poll_utc": "2026-11-30T20:29:23.5524302Z",
   "heartbeat": {
-    "trigger": "manual",
-    "validation": "Generated 308 IDs across 35 families with the dba894090 generator. Normalized diff changes only the source revision, from 7d0a66e4bb90 to unknown. Local Linux snapshot has no Git metadata. Integrated RC5 remains 32 passed / 14 failed. Both Strata worker PIDs alive; neither profile has ready or running work.",
     "result": "in_progress",
+    "last_poll_utc": "2026-11-30T20:29:23.5524302Z",
+    "validation": "Exact RC5 KMD recipe pin 5d19d16d: ledger checker is now present, gate exits 1 on open-release-work negative control. Third-party-doc exits 1 with 7 DXVK provenance errors across 36 file rows. Integrated RC5 baseline remains 32 passed / 14 failed.",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "blockers": [
-      "Verify Linux input provenance and rerun RC5 integration and package validation.",
+      "Resolve ledger negative control, DXVK provenance and Linux chip-table source identity before integrated RC5 and package validation.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
     ],
-    "last_poll_utc": "2026-11-30T20:14:48.5352094Z",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130"
+    "trigger": "manual"
   }
 }
