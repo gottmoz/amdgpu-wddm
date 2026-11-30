@@ -745,6 +745,27 @@
           "docs/research/strata/ps5-ptload-mapping-review.md"
         ]
       ]
+    },
+    {
+      "id": "IN-RE03-PS5-ENTRY-MAP-CODE-REVIEW-01",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "objective": "Inspect the virtual_to_file_offset helper and its entry-point use in binary_audit.py. Verify that it maps only bounded file-backed PT_LOAD bytes and state which synthetic tests cover the behavior. Report one uncovered boundary case, if any, in under 100 words. Read no other source and do not read firmware binaries.",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/ps5-entry-map-code-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/ps5-entry-map-code-review.md"
+        ]
+      ]
     }
   ]
 }
