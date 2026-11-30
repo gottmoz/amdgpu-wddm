@@ -345,16 +345,15 @@
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "partial",
-  "last_poll_utc": "2026-11-30T15:29:02.9841406Z",
+  "last_poll_utc": "2026-11-30T15:43:44.3962222Z",
   "heartbeat": {
-    "validation": "GitHub compare verified published integration diverges 4 ahead and 4 behind upstream d58af2be9, merge base ca95cf88. Both Strata Python worker PIDs are live. Nagi has 51 done and 4 quarantined, PS5 has 44 done, both zero pending.",
-    "last_poll_utc": "2026-11-30T15:29:02.9841406Z",
+    "validation": "Reviewed four upstream commit subjects since ca95cf88. They cover EFI flash option handling, relocation of EFI signature verification, lab-emerg timing, and physical flash evidence. No RC5 build or package fix identified in those subjects. Prior local DXVK x86 host test passed 1/1.",
+    "last_poll_utc": "2026-11-30T15:43:44.3962222Z",
     "result": "partial",
     "trigger": "manual",
     "blockers": [
       "RC5 GDI linker invocation, third-party provenance and matched package validation remain open",
       "Strata output review and queue refill remain open",
-      "Four upstream commits require review before integration",
       "Scheduler dispatch unverified"
     ],
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130"
