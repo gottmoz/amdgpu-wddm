@@ -382,9 +382,9 @@
     "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "blocked",
-    "validation": "Verified tester.39 RADV source a55f1b50aaab900bea8c509997192ce506002db1 and both winsys fixtures. Started isolated system x64 rebuild in scratch/sup014-radv-e1f8905a with Clang/LLD 23.1.4. Strata snapshot: Nagi 54 done, 14 pending, 1 running, 4 quarantined, 8 done IDs absent from review index. PS5 46 done, 13 pending, 1 running, 2 quarantined, 7 review gaps. RC5 baseline 32 pass / 14 fail. Remote integration cancelled.",
+    "validation": "Verified tester.39 RADV source a55f1b50aaab900bea8c509997192ce506002db1 and both winsys fixtures. Started isolated system x64 rebuild in scratch/sup014-radv-e1f8905a with Clang/LLD 23.1.4. Strata snapshot: Nagi 54 done, 14 pending, 1 running, 4 quarantined, 8 done IDs absent from review index. PS5 46 done, 13 pending, 1 running, 2 quarantined, 7 review gaps. RC5 baseline 32 pass / 14 fail. Remote integration cancelled. Follow-up: RADV rebuild, winsys-destroy and winsys-ib2-gather all exited 0. RADV DLL SHA256 0FE28BE8D23E721655A5F40FDEEFF83173BA7A7B5FF13EC01C79888B26790F26. Both focused records are local.",
     "blockers": [
-      "RADV rebuild and both focused gates pending at poll. Integrated RC5 remains partial.",
+      "Integrated RC5 rerun and package validation remain open.",
       "Strata reviews and scheduler dispatch proof remain open."
     ]
   }
