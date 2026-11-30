@@ -339,14 +339,14 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 open; packagecheck unit suite completed.",
-  "last_poll_utc": "2026-11-30T09:59:16.1929406Z",
+  "result": "SUP-012 open; upstream ancestry verified.",
+  "last_poll_utc": "2026-11-30T10:14:17.0966323Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T09:59:16.1929406Z",
+    "last_poll_utc": "2026-11-30T10:14:17.0966323Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 open; packagecheck unit suite completed.",
-    "validation": "Packagecheck unit suite: 44 tests, 38 passed, 6 skipped, exit 0. Prior exact Mesa Zink x64 build completed 625/625. Historical DXVK receipts match their artifact hashes but their source tree differs from the RC5 pin.",
+    "result": "SUP-012 open; upstream ancestry verified.",
+    "validation": "Upstream main d58af2be9 is not an ancestor of RC5 integration 7994aedc (exit 1); trees differ across 31 files. Prior packagecheck: 38 passed, 6 skipped. Exact Mesa Zink x64 build: 625/625.",
     "blockers": [
       "DXVK host ABI/resource tests and recipe provenance checks still pending. Mesa UMD MSVC analysis remains red (C6235); matched package pending.",
       "Pending queue eligibility, consume/refill cycles and scheduler dispatch proof remain unverified."
