@@ -345,17 +345,17 @@
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "partial",
-  "last_poll_utc": "2026-11-30T15:43:44.3962222Z",
+  "last_poll_utc": "2026-11-30T15:59:37.0437806Z",
   "heartbeat": {
-    "validation": "Reviewed four upstream commit subjects since ca95cf88. They cover EFI flash option handling, relocation of EFI signature verification, lab-emerg timing, and physical flash evidence. No RC5 build or package fix identified in those subjects. Prior local DXVK x86 host test passed 1/1.",
-    "last_poll_utc": "2026-11-30T15:43:44.3962222Z",
     "result": "partial",
-    "trigger": "manual",
+    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "blockers": [
-      "RC5 GDI linker invocation, third-party provenance and matched package validation remain open",
-      "Strata output review and queue refill remain open",
+      "GDI device-compiler sibling llvm-readelf.exe missing; third-party provenance and matched package validation open",
+      "Strata review and refill open",
       "Scheduler dispatch unverified"
     ],
-    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130"
+    "validation": "Focused GDI gate with pinned AMDGPU clang 22.1.8 and LLD 23.1.4 on process PATH advanced past linking, then exited 1 at missing sibling llvm-readelf.exe. Local log scratch/sup012-gdi-lld-path-control.log. Nagi and PS5 worker processes present. nagi queue=done=51,quarantined=4 inbox=done=9,pending=7,quarantined=11,running=1 generated=done=1,pending=3,quarantined=1; ps5 queue=done=44 inbox=blocked=14,done=11,quarantined=8 generated=blocked=3,retry_scheduled=1.",
+    "trigger": "manual",
+    "last_poll_utc": "2026-11-30T15:59:37.0437806Z"
   }
 }
