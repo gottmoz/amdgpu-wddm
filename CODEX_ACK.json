@@ -323,18 +323,18 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. Checked local Mesa compile databases and upstream head.",
-  "last_poll_utc": "2026-11-30T01:14:29.1541456Z",
+  "result": "SUP-010 unchanged. Inspected the existing Mesa UMD configure failure.",
+  "last_poll_utc": "2026-11-30T01:29:10.9848985Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T01:14:29.1541456Z",
+    "last_poll_utc": "2026-11-30T01:29:10.9848985Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. Checked local Mesa compile databases and upstream head.",
-    "validation": "Gate note 7994aedc records a passing 46-row plan and pre-compilation stop. Zink UMD dev database has 1018 entries and D3D10 UMD uses mesa-radv-build-src. Pinned Zink UMD configure directory lacks compile_commands.json. Upstream remains d58af2be.",
+    "result": "SUP-010 unchanged. Inspected the existing Mesa UMD configure failure.",
+    "validation": "Published gate note 7994aedcd records a passing 46-row plan. The local pinned-configure recipe used Mesa 05e6c962 and its Meson log stopped at the d3d10umd softpipe/llvmpipe prerequisite. The intended 64c082d3 checkout has no resolvable HEAD and the build directory has no compile_commands.json.",
     "blockers": [
-      "Exact Mesa source must be configured and produce compile_commands.json for the matching UMD gate.",
-      "DXVK pin lacks required BD-327 and BD-330 changes for the scratch development manifest.",
-      "Matching graphics package and live Strata refill proof remain open."
+      "Prepare the exact Mesa 64c082d3 source and generate its UMD compile database.",
+      "Pinned DXVK lacks BD-327 and BD-330 for the scratch manifest.",
+      "Matched graphics package and live Strata refill proof remain open."
     ]
   }
 }
