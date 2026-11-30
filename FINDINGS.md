@@ -27,3 +27,13 @@ No new hardware fact is asserted here. Use `docs/facts/data/*.yaml` for measured
 - Ghidra 12.1.4 imported 40 bounded ELF64 x86-64 files. It reported one function in each of six ELF candidates from `kdata1001.bin`, and zero functions in the 34 PUP-contained ELF candidates. This is a tool result, not a full component inventory.
 - No full PUP entry SHA-256 matches public Cyan Skillfish microcode. Nested component identity remains unknown. No PSP, SMU, GPU microcode, memory-init or platform-init component is confirmed.
 - Full report: `docs/research/ps5-dump-static-analysis.md`. Scratch inputs, hashes, projects and logs remain under `D:\BC250-Development\scratch\ps5-ghidra`.
+
+## ELF parser refresh (2026-11-30)
+
+- Parser version 5 audited the 40 existing bounded ELF extracts. It found no parser bounds errors.
+- Every candidate is x86-64 and has one file-backed executable `PT_LOAD` segment. Every entry point maps to a file offset inside that segment.
+- The audit found 22 raw `e_type` values of `0xfe18`, 12 of `0xfe10`, and six values of `ET_EXEC`.
+- All 40 file hashes and executable segment hashes are distinct. The refreshed report preserves prior Ghidra function counts.
+- The test suite passes 35 synthetic regressions. It does not establish Sony loader behavior or component identity.
+- Strata's ident and entry-mapping reviews passed doclint. A broader follow-up exceeded its input-token limit and was quarantined.
+- Codex cross-checked the entry-mapping note against the tests and revised its unsupported coverage claim.

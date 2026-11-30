@@ -7,7 +7,13 @@
     "sha256": "51caf5bc2d12b83e51746e1dedbf72a8bab391ca65191ce340c4d60af121f39d",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -15,11 +21,11 @@
     "validated_executable_bytes": 2830590,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -34,7 +40,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_7564a95.elf",
@@ -44,7 +50,13 @@
     "sha256": "ecbf96cdf4aac0722b0cc59f5d6d1e87a5132e38218fe8785a61abc30a1fbef1",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -52,11 +64,11 @@
     "validated_executable_bytes": 1339614,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -71,7 +83,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_11cc1895.elf",
@@ -81,7 +93,13 @@
     "sha256": "06d86935de1e5e013aee9769efbaa3844155f1a265634e262fb325bf1ec70ecc",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -89,11 +107,11 @@
     "validated_executable_bytes": 2280638,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -108,7 +126,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_13b11295.elf",
@@ -118,7 +136,13 @@
     "sha256": "84e76cb5415093eb61212d621f7144e376dc3539c4131fa7dc2987677210f5f3",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -126,11 +150,11 @@
     "validated_executable_bytes": 985772,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -145,7 +169,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_14ba9895.elf",
@@ -155,7 +179,13 @@
     "sha256": "113857df436f6ef88d15685dbe28d3fe39888572627014a460bb77450af2d723",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 128,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -163,11 +193,11 @@
     "validated_executable_bytes": 25593244,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -182,7 +212,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_1978385d.elf",
@@ -192,7 +222,13 @@
     "sha256": "954786fb311d0c9aaa2a9599c8f55fb20181ab74091f5bc8ffb353cfc4a73b2d",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -200,11 +236,11 @@
     "validated_executable_bytes": 3759468,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -219,7 +255,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_281f765d.elf",
@@ -229,7 +265,13 @@
     "sha256": "9047647a0bf1e821139ce5725458ba3163de23402356f26a646eb0b10bfa09db",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -237,11 +279,11 @@
     "validated_executable_bytes": 3717278,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -256,7 +298,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_2855da5d.elf",
@@ -266,7 +308,13 @@
     "sha256": "c409094d338d4ac124a0fbf24ab480d85012b7b4d4b922b4f8b5969c074c1cbd",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -274,11 +322,11 @@
     "validated_executable_bytes": 1237484,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -293,7 +341,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_28cac85d.elf",
@@ -303,7 +351,13 @@
     "sha256": "6cf100ae612b7e1ffd3cb02c4afd9d3b7b1bef6cb7201ead31c326b6c4449bfc",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -311,11 +365,11 @@
     "validated_executable_bytes": 2493134,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -330,7 +384,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1100_PS5UPDATE1.PUP_offset_2bb7d65d.elf",
@@ -340,7 +394,13 @@
     "sha256": "2ea278bec548827c79d243cf63f09e9b2366e7e3ea0ea447ce68b1f97d5c3da2",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -348,11 +408,11 @@
     "validated_executable_bytes": 1976270,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -367,7 +427,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_5fa1315.elf",
@@ -377,7 +437,13 @@
     "sha256": "a2b05ccf9d46dd42d1f6d1327f805bfe027ca6212041ea7a8b47f887ddbc054b",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -385,11 +451,11 @@
     "validated_executable_bytes": 2830590,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -404,7 +470,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_7564d15.elf",
@@ -414,7 +480,13 @@
     "sha256": "80d3a9152c14dae86380bd96f4874ca3af59aeed7b275a519ec69a3e7b80c5e9",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -422,11 +494,11 @@
     "validated_executable_bytes": 1339614,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -441,7 +513,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_11cc1b15.elf",
@@ -451,7 +523,13 @@
     "sha256": "063895743c907365231d275cefc6faa52a5d4409ab102f5e1bffce5519d46a33",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -459,11 +537,11 @@
     "validated_executable_bytes": 2280638,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -478,7 +556,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_13b11515.elf",
@@ -488,7 +566,13 @@
     "sha256": "61a34b8514aeee149a85c66f3356d8ab4f54993fa417a57105797fb41590950a",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -496,11 +580,11 @@
     "validated_executable_bytes": 986060,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -515,7 +599,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_14ba7915.elf",
@@ -525,7 +609,13 @@
     "sha256": "4a4bebc9eb44685ce2660bb12053c05e2baf802fbfbcb29a67059d5c11d7d34b",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 128,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -533,11 +623,11 @@
     "validated_executable_bytes": 25594268,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -552,7 +642,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_19227d4d.elf",
@@ -562,7 +652,13 @@
     "sha256": "e59f6b9ccc5809d0114a6f7985b29bafb496abac0cfcdb128a8895e8a1cdfd45",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -570,11 +666,11 @@
     "validated_executable_bytes": 3759468,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -589,7 +685,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_1e82cb4d.elf",
@@ -599,7 +695,13 @@
     "sha256": "80142441c6a7fff3c0bd64cb0d49827ed65cbdeb4a19d4e418efc3489b0bba7f",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -607,11 +709,11 @@
     "validated_executable_bytes": 1772972,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -626,7 +728,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_24ff094d.elf",
@@ -636,7 +738,13 @@
     "sha256": "6b734dafdb7e9698db9f159a0ad450780cb054d8540238461352fb3f3108a689",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -644,11 +752,11 @@
     "validated_executable_bytes": 2795966,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -663,7 +771,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_2b86ab4d.elf",
@@ -673,7 +781,13 @@
     "sha256": "7f27c4e2d826b3acc4e7fa588c1279c3864e9fac9b53804957582c16c40b9a69",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -681,11 +795,11 @@
     "validated_executable_bytes": 2437086,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -700,7 +814,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1120_PS5UPDATE1.PUP_offset_2c1b634d.elf",
@@ -710,7 +824,13 @@
     "sha256": "943cedaeac7dfd41b842929ba7e4d08169bba42c5ff59826022e5a678b18e387",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -718,11 +838,11 @@
     "validated_executable_bytes": 974846,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -737,7 +857,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_5fa1335.elf",
@@ -747,7 +867,13 @@
     "sha256": "86c970a7cba1e937ae862e132cb2d49c7aaf50a95f4911e1d0fa05dc04735ccf",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -755,11 +881,11 @@
     "validated_executable_bytes": 2830590,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -774,7 +900,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_7565135.elf",
@@ -784,7 +910,13 @@
     "sha256": "80cb774917358a850886e7d0dcc3743377de698b5406da442849af821e2292b7",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -792,11 +924,11 @@
     "validated_executable_bytes": 1339614,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -811,7 +943,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_11cc2535.elf",
@@ -821,7 +953,13 @@
     "sha256": "64cb6f22bf20e8285c3c97dbf3d28009ea68df0a309a4e9aa16d4213a92470b5",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -829,11 +967,11 @@
     "validated_executable_bytes": 2280638,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -848,7 +986,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_13b11f35.elf",
@@ -858,7 +996,13 @@
     "sha256": "9fc5d20a49774658e0183fa854cc0233da06b967019e05cb10ca294731354246",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -866,11 +1010,11 @@
     "validated_executable_bytes": 986060,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -885,7 +1029,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_14baa735.elf",
@@ -895,7 +1039,13 @@
     "sha256": "8cf7e6b5705e2fae0e89a0ffa3cf3cff6f1af1b1bea9742853e2219ea8886686",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 128,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -903,11 +1053,11 @@
     "validated_executable_bytes": 25603292,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -922,7 +1072,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_1922c995.elf",
@@ -932,7 +1082,13 @@
     "sha256": "a9b9935953037ce66be7ea89a4cff30f840fc5af7b851b8bfe79c29062bee562",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -940,11 +1096,11 @@
     "validated_executable_bytes": 3759468,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -959,7 +1115,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_1e835f95.elf",
@@ -969,7 +1125,13 @@
     "sha256": "812735b0c8b1bba3ee4a763619ad9928771c9995132f887ac6868823c898b453",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65040,
+    "e_type_hex": "0xfe10",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 112,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16496,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -977,11 +1139,11 @@
     "validated_executable_bytes": 1777212,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65040"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65040,
-    "e_type_hex": "0xfe10",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -996,7 +1158,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_24ffdd95.elf",
@@ -1006,7 +1168,13 @@
     "sha256": "3357ea89f4b901e4ef7b0e04f357a7ca452895e55ffd9ad846fb2f148ba19e0d",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1014,11 +1182,11 @@
     "validated_executable_bytes": 2796078,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1033,7 +1201,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_25687395.elf",
@@ -1043,7 +1211,13 @@
     "sha256": "43940692bed4bedb050ad7d587226abcafdd550358cab68b8dbe3bec80a6339d",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1051,11 +1225,11 @@
     "validated_executable_bytes": 8650734,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1070,7 +1244,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_275c3b95.elf",
@@ -1080,7 +1254,13 @@
     "sha256": "2b87ee730f1be43662683bb96213e6d943a5d5c290539ae868083e9ce193d187",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1088,11 +1268,11 @@
     "validated_executable_bytes": 3129678,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1107,7 +1287,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_27975d95.elf",
@@ -1117,7 +1297,13 @@
     "sha256": "ece51da113e69f2681afbc624fc160a5c336d7c307797a394bb80ce0c259ed1a",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1125,11 +1311,11 @@
     "validated_executable_bytes": 589790,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1144,7 +1330,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_29d2b795.elf",
@@ -1154,7 +1340,13 @@
     "sha256": "800b935d43bac3a904413acf1dcb937bd0646641cca54522d9e27807d6c2a862",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1162,11 +1354,11 @@
     "validated_executable_bytes": 46643774,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1181,7 +1373,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_2c2a4395.elf",
@@ -1191,7 +1383,13 @@
     "sha256": "41aba6a39c805151677134e9810ced918e583aad2bd220be67c3540e747a8a0f",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1199,11 +1397,11 @@
     "validated_executable_bytes": 3984830,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1218,7 +1416,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "1140_PS5UPDATE1.PUP_offset_2c522f95.elf",
@@ -1228,7 +1426,13 @@
     "sha256": "0bf8a0cbaf237264f7567bfd3bfcf7cac550c241800d61575d761acf0e2275e9",
     "architecture": "x86-64",
     "elf_type": "other",
+    "e_type": 65048,
+    "e_type_hex": "0xfe18",
+    "e_type_name": "unknown",
+    "elf_version": 1,
     "entry_point": 0,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16384,
     "program_header_count": 14,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1236,11 +1440,11 @@
     "validated_executable_bytes": 13825838,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [
+      "ELF_E_TYPE_UNKNOWN:65048"
+    ],
     "ghidra_functions": 0,
     "confidence": "medium",
-    "e_type": 65048,
-    "e_type_hex": "0xfe18",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1255,7 +1459,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "kdata1001_offset_e0d7b8.elf",
@@ -1265,7 +1469,13 @@
     "sha256": "e8d86372736ef190fc0290e643c1cc631f1c32791682b28d9998430f52c471fc",
     "architecture": "x86-64",
     "elf_type": "EXEC",
+    "e_type": 2,
+    "e_type_hex": "0x0002",
+    "e_type_name": "EXEC",
+    "elf_version": 1,
     "entry_point": 4194432,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 6,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1273,11 +1483,9 @@
     "validated_executable_bytes": 186412,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [],
     "ghidra_functions": 1,
     "confidence": "medium",
-    "e_type": 2,
-    "e_type_hex": "0x0002",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1292,7 +1500,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "kdata1001_offset_e337b8.elf",
@@ -1302,7 +1510,13 @@
     "sha256": "fdc688c1a1c2737b5201789f7172964789638037e63a06230acd38b6c285b751",
     "architecture": "x86-64",
     "elf_type": "EXEC",
+    "e_type": 2,
+    "e_type_hex": "0x0002",
+    "e_type_name": "EXEC",
+    "elf_version": 1,
     "entry_point": 4194432,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 6,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1310,11 +1524,9 @@
     "validated_executable_bytes": 479612,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [],
     "ghidra_functions": 1,
     "confidence": "medium",
-    "e_type": 2,
-    "e_type_hex": "0x0002",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1329,7 +1541,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "kdata1001_offset_e897b8.elf",
@@ -1339,7 +1551,13 @@
     "sha256": "4de1f2b41781c0acd5a2fc3eab5809bab58b79584cc7642e2f771e1345d1e506",
     "architecture": "x86-64",
     "elf_type": "EXEC",
+    "e_type": 2,
+    "e_type_hex": "0x0002",
+    "e_type_name": "EXEC",
+    "elf_version": 1,
     "entry_point": 4194432,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 6,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1347,11 +1565,9 @@
     "validated_executable_bytes": 571452,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [],
     "ghidra_functions": 1,
     "confidence": "medium",
-    "e_type": 2,
-    "e_type_hex": "0x0002",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1366,7 +1582,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "kdata1001_offset_efb7b8.elf",
@@ -1376,7 +1592,13 @@
     "sha256": "916e53b9380f97f2b1b6e351a3274413b93adb0e2c8cee99a891d2be8c020709",
     "architecture": "x86-64",
     "elf_type": "EXEC",
+    "e_type": 2,
+    "e_type_hex": "0x0002",
+    "e_type_name": "EXEC",
+    "elf_version": 1,
     "entry_point": 4194432,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 6,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1384,11 +1606,9 @@
     "validated_executable_bytes": 2470524,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [],
     "ghidra_functions": 1,
     "confidence": "medium",
-    "e_type": 2,
-    "e_type_hex": "0x0002",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1403,7 +1623,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "kdata1001_offset_11b47b8.elf",
@@ -1413,7 +1633,13 @@
     "sha256": "9e612bbea569eb374428888e07efdf1c8f5b96fe7df6603798abd4a582be8629",
     "architecture": "x86-64",
     "elf_type": "EXEC",
+    "e_type": 2,
+    "e_type_hex": "0x0002",
+    "e_type_name": "EXEC",
+    "elf_version": 1,
     "entry_point": 4194432,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 6,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1421,11 +1647,9 @@
     "validated_executable_bytes": 685564,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [],
     "ghidra_functions": 1,
     "confidence": "medium",
-    "e_type": 2,
-    "e_type_hex": "0x0002",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1440,7 +1664,7 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   },
   {
     "candidate": "kdata1001_offset_12267b8.elf",
@@ -1450,7 +1674,13 @@
     "sha256": "9aef15e9b2dcbc325f40616228c7a6478b37b72fe9317e63541a989052427e10",
     "architecture": "x86-64",
     "elf_type": "EXEC",
+    "e_type": 2,
+    "e_type_hex": "0x0002",
+    "e_type_name": "EXEC",
+    "elf_version": 1,
     "entry_point": 4194432,
+    "entry_point_mapped": true,
+    "entry_file_offset": 16512,
     "program_header_count": 6,
     "section_header_count": 0,
     "executable_segment_count": 1,
@@ -1458,11 +1688,9 @@
     "validated_executable_bytes": 142700,
     "bounds_valid": true,
     "error_codes": [],
+    "warnings": [],
     "ghidra_functions": 1,
     "confidence": "medium",
-    "e_type": 2,
-    "e_type_hex": "0x0002",
-    "entry_point_mapped": true,
     "executable_segments": [
       {
         "index": 0,
@@ -1477,6 +1705,6 @@
       }
     ],
     "binary_audit_schema": "bc250.firmware-audit/v1",
-    "binary_audit_parser_version": 2
+    "binary_audit_parser_version": 5
   }
 ]

@@ -1,6 +1,6 @@
 # Project progress
 
-Updated 2026-11-25. This is an operational handoff, not the hardware facts graph. Hardware claims belong in `docs/facts/data/*.yaml` with evidence links.
+Updated 2026-11-30. This is an operational handoff, not the hardware facts graph. Hardware claims belong in `docs/facts/data/*.yaml` with evidence links.
 
 ## Verified in this session
 
@@ -19,11 +19,22 @@ Updated 2026-11-25. This is an operational handoff, not the hardware facts graph
 - Task S004 produced a historical SMU source map. Its first validation failed on writing style. The reviewed note now passes doclint and directs current limits to `docs/hardware.md`.
 - The Strata supervisor now permits 100 tool rounds per task and compacts older tool actions. A mocked 18-round run completed with at most 15 context messages.
 - GitHub Actions run [45678032319](https://github.com/gottmoz/amdgpu-wddm/actions/runs/45678032319) passed on `dev/build-ci` after the 100-round change. It completed the KMD build and host-test steps on Windows.
+- Parser version 5 reports 40 of 40 existing ELF candidates as bounded. Each has one mapped, file-backed executable segment. Ghidra was not rerun.
+- The refreshed inventory preserves all 40 file hashes, prior Ghidra counts, and executable segment hashes. It records an entry file offset for every mapped entry.
+- `python -m unittest tools.tests.test_binary_audit` passed 45 tests. `py_compile`, `git diff --check`, and doclint on the changed notes passed.
+- Strata completed two focused PS5 reviews. One broader review exceeded its input-token budget and was quarantined.
 
 ## In progress
 
 - Compare PS5 Linux memory-map source with the BC-250 source map at pinned revisions.
 - Identify a lawful complete firmware image before attempting a PS5 and BC-250 binary comparison. No such image has been identified in this workspace.
+
+## Parser correction (2026-11-30)
+
+- The refreshed audit covers 34 PUP candidates and six `kdata1001.bin` candidates. It records 22 `0xfe18`, 12 `0xfe10`, and six `ET_EXEC` values.
+- All 40 entry points map to bounded executable `PT_LOAD` bytes. The parser reports 213,718,860 file-backed executable bytes across these candidates.
+- All 40 full-file hashes and executable-segment hashes are unique. The Ghidra counts remain six functions for kdata and zero for PUP candidates.
+- Candidate files remain outside Git. The acquisition provenance remains unverified. These metadata results do not identify components.
 
 ## Constraints
 
