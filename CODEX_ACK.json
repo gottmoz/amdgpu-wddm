@@ -339,17 +339,17 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 pending; quality input resolver passed 34 checks.",
-  "last_poll_utc": "2026-11-30T12:14:18.6344856Z",
+  "result": "SUP-012 pending; both requested DXVK fixes are ancestors of the published source pin.",
+  "last_poll_utc": "2026-11-30T12:29:17.2301472Z",
   "heartbeat": {
+    "last_poll_utc": "2026-11-30T12:29:17.2301472Z",
+    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 pending; quality input resolver passed 34 checks.",
-    "validation": "tools/quality/test-quality-env.ps1 exited 0 with 34 checks. Local Mesa source HEAD verified as 64c082d37c48de149cd90a1e9e308ee3250ee26f.",
-    "last_poll_utc": "2026-11-30T12:14:18.6344856Z",
+    "result": "SUP-012 pending; both requested DXVK fixes are ancestors of the published source pin.",
+    "validation": "GitHub compares each exact fix (744e178a BD-327 and b4604c27 YUY2) to 4a6c0c02 as ahead 22, behind 0, with the fix itself as merge base. This establishes ancestry; pinned-tree behavior and host gates remain to be verified. Previous poll ran 34 resolver checks successfully.",
     "blockers": [
-      "Matched Zink and DXVK release gates and RC5 package remain open.",
-      "Strata refill and scheduler dispatch remain unverified."
-    ],
-    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130"
+      "Pinned-tree behavior, matched Zink/DXVK host gates and RC5 package pending.",
+      "Durable queues show 39 PS5 and 46 Nagi done, plus four Nagi quarantined; refill and scheduler dispatch unverified."
+    ]
   }
 }
