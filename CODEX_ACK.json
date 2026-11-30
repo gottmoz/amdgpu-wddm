@@ -345,16 +345,16 @@
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "partial",
-  "last_poll_utc": "2026-11-30T15:14:06.0177217Z",
+  "last_poll_utc": "2026-11-30T15:29:02.9841406Z",
   "heartbeat": {
-    "validation": "Upstream main d58af2be9 was verified via ls-remote. Local integration HEAD 7994aedc did not pass the ancestry check (exit 1). RC5 report finalized failed. Strata queues show Nagi 51 done and 4 quarantined, PS5 44 done, both zero pending.",
-    "last_poll_utc": "2026-11-30T15:14:06.0177217Z",
+    "validation": "GitHub compare verified published integration diverges 4 ahead and 4 behind upstream d58af2be9, merge base ca95cf88. Both Strata Python worker PIDs are live. Nagi has 51 done and 4 quarantined, PS5 has 44 done, both zero pending.",
+    "last_poll_utc": "2026-11-30T15:29:02.9841406Z",
     "result": "partial",
     "trigger": "manual",
     "blockers": [
       "RC5 GDI linker invocation, third-party provenance and matched package validation remain open",
-      "Strata review and refill remain open",
-      "Upstream ancestry requires verification against published integration history",
+      "Strata output review and queue refill remain open",
+      "Four upstream commits require review before integration",
       "Scheduler dispatch unverified"
     ],
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130"
