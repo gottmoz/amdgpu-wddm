@@ -339,17 +339,18 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 pending; validated x64 Zink PE imports and build hash.",
-  "last_poll_utc": "2026-11-30T11:44:23.6415623Z",
+  "result": "SUP-012 pending; both live Strata workers have exhausted their durable queues.",
+  "last_poll_utc": "2026-11-30T11:59:45.264462Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T11:44:23.6415623Z",
+    "last_poll_utc": "2026-11-30T11:59:45.264462Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 pending; validated x64 Zink PE imports and build hash.",
-    "validation": "Exact clean Mesa pin 64c082d37c48de149cd90a1e9e308ee3250ee26f. Zink PE machine 0x8664. Static imports KERNEL32.dll and api-ms-win-core-synch-l1-2-0.dll; no delay imports. SHA256 4125CAB0297A724A247E0DFE425DEAF99944D2650999DE684F1EFEC3D558B26D matches build log.",
+    "result": "SUP-012 pending; both live Strata workers have exhausted their durable queues.",
+    "validation": "Live PS5 PID 41364: 39 done, last AUTO-PS5-BUF41-06. Live Nagi PID 42676: 46 done, 4 quarantined, last AUTO-NAGI-BUF41-08. Neither durable queue has waiting or running entries. Rechecked exact Mesa 64c082d3 and x64 Zink SHA256 against the build log.",
     "blockers": [
+      "No eligible Strata tasks in either durable queue; refill remains open.",
       "Zink MSVC analysis, exact x86 build, release resources, DXVK gates and matched RC5 package remain open.",
-      "Strata refill and scheduler dispatch remain unverified."
+      "Scheduler dispatch unverified."
     ]
   }
 }
