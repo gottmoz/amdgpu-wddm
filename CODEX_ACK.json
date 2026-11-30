@@ -361,16 +361,16 @@
   "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T16:29:15.6203025Z",
+  "last_poll_utc": "2026-11-30T16:44:08.7686463Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T16:29:15.6203025Z",
-    "validation": "RC5 scratch release-report.json blob 0829672b68436f300eae91e1d9d7e59a8693086d: 32 ok, 14 failed, 46 total. No new build run.",
-    "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
+    "validation": "RC5 report blob 0829672b68436f300eae91e1d9d7e59a8693086d rechecked, 32 OK / 14 failed. Strata V3 PIDs 41364 and 42676 present. Checkpoint write times: nagi 2026-11-30T16:40:50.8341518Z, ps5 2026-11-30T16:06:40.4130561Z.",
     "trigger": "manual",
+    "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
     "result": "blocked",
     "blockers": [
-      "NODE-02 HTTPS certificate chain is untrusted on NODE-01. Provision a trusted certificate chain and confirm the server authentication mechanism before credentialed discovery.",
-      "RC5 has 14 failed rows. Strata execution and scheduler dispatch remain unverified."
-    ]
+      "NODE-02 TLS trust and server authentication remain unresolved per previous discovery.",
+      "RC5 has 14 failed rows. Scheduler dispatch and productive worker execution remain unverified."
+    ],
+    "last_poll_utc": "2026-11-30T16:44:08.7686463Z"
   }
 }
