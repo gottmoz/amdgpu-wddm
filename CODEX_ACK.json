@@ -323,13 +323,13 @@
   ],
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. Exact Mesa checkout still lacks a HEAD.",
-  "last_poll_utc": "2026-11-30T02:14:00.9671756Z",
+  "result": "SUP-010 unchanged. Prior validated engineering evidence carried forward.",
+  "last_poll_utc": "2026-11-30T02:28:53.8719294Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T02:14:00.9671756Z",
+    "last_poll_utc": "2026-11-30T02:28:53.8719294Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. Exact Mesa checkout still lacks a HEAD.",
+    "result": "SUP-010 unchanged. Prior validated engineering evidence carried forward.",
     "validation": "Local Git could not resolve HEAD in scratch/mesa-zink-source-64c082d3. No compile_commands.json at checkout root. Prior validated RC5: clean worktree matched published 7994aedcd and git show --check passed.",
     "blockers": [
       "Prepare pinned Mesa 64c082d3 and generate the UMD compile database.",
