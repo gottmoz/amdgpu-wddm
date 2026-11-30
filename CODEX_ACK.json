@@ -376,16 +376,16 @@
   "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T17:46:25.3000113Z",
+  "last_poll_utc": "2026-11-30T17:59:41.5850055Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T17:46:25.3000113Z",
     "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
-    "trigger": "manual",
-    "result": "blocked",
-    "validation": "Focused GDI gate on 7994aedcd exited 0 with MSYS2 22.1.8-3 Clang/LLD/LLVM tools. Both new package SHA256s agreed across official endpoints. Seven gfx1013 kernels rebuilt byte-for-byte; 66048 host checks passed and kernel-flags compile passed. RC5 baseline 32 OK / 14 failed. Both Strata worker processes present; no pending/running/retry entries in the sampled queues. Remote integration cancelled.",
     "blockers": [
-      "Re-run remaining RC5 gates and validate integrated package.",
-      "Strata review and eligible task starts remain unverified; scheduler dispatch proof unavailable."
-    ]
+      "Integrated RC5 gates remain open. Four RADV rows used a missing winsys runner and returned exit 64.",
+      "Strata review and eligible task starts remain unverified. Scheduler dispatch proof unavailable."
+    ],
+    "trigger": "manual",
+    "validation": "Focused ADL x64 release at dba894090 exited 0 with explicit AGS SDK 6.3.0 header directory. Passed 3400 host checks, 26 SDK layouts, 43 exports and import gate. DLL SHA256 782A2B34FE16CD886B3E0D059E15AF7DE7252178800FC7C3921726DAC550A7EC. Earlier GDI gate passed 66048 checks. Latest integrated RC5 baseline 32 passed / 14 failed. Remote integration cancelled.",
+    "last_poll_utc": "2026-11-30T17:59:41.5850055Z",
+    "result": "blocked"
   }
 }
