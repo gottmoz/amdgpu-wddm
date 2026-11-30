@@ -3406,6 +3406,252 @@
       "publish": false,
       "enabled": true,
       "origin_note": "scoped engineering review; backlog continuation"
+    },
+    {
+      "id": "AUTO-NAGI-SUP012-UMD-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Cross-check the documented UMD entry gate against its host test source for x64 and x86. Report the exact gate invocation, what is compiled and run, and which result remains unverified in the current reports. Do not claim the integrated build passed.",
+      "sources": [
+        "docs/research/strata/nagi-umd-entry-gate.md",
+        "tools/release/test-driverstore-umd.ps1"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-34-umd-test-coverage.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-34-umd-test-coverage.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-SUP012-DXVK-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the DXVK source-closure note with the D3D11 package-gate tests. Identify the precise artifact identity and architecture evidence the tests can validate, and one requirement they do not cover. Keep claims source-bound.",
+      "sources": [
+        "docs/research/strata/nagi-dxvk-source-closure.md",
+        "docs/research/strata/nagi-d3d11-dxvk-package-gates.md",
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-35-dxvk-test-coverage.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-35-dxvk-test-coverage.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-SUP012-PKG-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Inspect packagecheck's negative fixtures for missing files and wrong PE machine type. Name the tests and assertions that exercise each case, then state any unsupported conclusion. Do not modify test sources.",
+      "sources": [
+        "tools/packagecheck/README.md",
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-36-package-negative-controls.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-36-package-negative-controls.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-SUP012-EXPORT-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Compare the DXVK UMD export definition with the router adapter entry points and packagecheck export contract. State whether OpenAdapter10 is required by the documented role or remains unresolved; do not propose a blind export addition.",
+      "sources": [
+        "driver/umd/dxvk/amdgpu_wddm_d3d11.def",
+        "driver/umd/router/router.cpp",
+        "tools/packagecheck/README.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-37-openadapter-contract.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-37-openadapter-contract.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-NAGI-SUP012-VERSION-01",
+      "area": "NAGI",
+      "task_type": "NAGI",
+      "branch": "agent/strata-nagi",
+      "objective": "Review the D3D11 version-resource gate and current package gate note. Determine which exact source/output identity the gate consumes and the first missing reproducible test input. Avoid claiming a resource was generated.",
+      "sources": [
+        "docs/research/strata/nagi-d3d11-version-stamp-gate.md",
+        "docs/research/strata/nagi-d3d11-dxvk-package-gates.md",
+        "tools/release/test_source_versions.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/nagi-38-version-resource-inputs.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/nagi-38-version-resource-inputs.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-SUP012-LOAD-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Review the updated binary_audit PT_LOAD validity predicate and its synthetic test. Check that malformed p_filesz > p_memsz data is excluded from executable-byte and entry-point claims while declared bytes remain visible. Report any discrepancy with exact fields.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-35-load-validity-code-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-35-load-validity-code-review.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-SUP012-CACHE-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Review the parser-version increment and cache invalidation test after the PT_LOAD semantics change. State whether old cached records are recomputed and what the test does not prove about cache contents.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-36-cache-invalidation-review.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-36-cache-invalidation-review.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-SUP012-ELFTYPE-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Cross-check the parser's raw ELF e_type handling against the public-source review. Distinguish a stored raw type value from a supported loader interpretation; name the evidence still missing for PS5 loader compatibility.",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "docs/research/strata/ps5-elf-type-mapping-review.md",
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-37-elftype-loader-boundary.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-37-elftype-loader-boundary.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-SUP012-GHIDRA-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Review the existing Ghidra status report and current ELF inventory. Reconcile function counts with import counts and separate validated static metadata from unverified disassembly interpretation. Do not repeat any Ghidra imports.",
+      "sources": [
+        "GHIDRA_ANALYSIS_STATUS.md",
+        "PS5_ELF_INVENTORY.json",
+        "PS5_KDATA_METADATA.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-38-ghidra-status-reconcile.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-38-ghidra-status-reconcile.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
+    },
+    {
+      "id": "AUTO-PS5-SUP012-SEGMENTS-01",
+      "area": "RE03",
+      "task_type": "PS5",
+      "branch": "research/ps5-firmware",
+      "objective": "Independently verify the cross-version executable-segment totals and exact-hash comparison fields from the structured JSON, then state what hashes can and cannot establish about component identity. Do not read firmware binaries.",
+      "sources": [
+        "PS5_SEGMENT_COMPARISON.json",
+        "PS5_VERSION_COMPARISON.md",
+        "PS5_SEGMENT_HASH_AUDIT.json"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/queue-20261130/ps5-39-segment-scope-audit.md"
+      ],
+      "verify": [
+        [
+          "python",
+          "tools/quality/doclint.py",
+          "--files",
+          "docs/research/strata/queue-20261130/ps5-39-segment-scope-audit.md"
+        ]
+      ],
+      "publish": false,
+      "enabled": true
     }
   ]
 }
