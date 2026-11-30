@@ -356,22 +356,36 @@
         "NODE-02 HTTPS certificate chain is untrusted on NODE-01. Provision a trusted certificate chain and confirm the server authentication mechanism before credentialed discovery.",
         "RC5 has 14 failed rows. Strata execution and scheduler dispatch remain unverified."
       ]
+    },
+    {
+      "instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
+      "observed_utc": "2026-11-30T17:14:54.0882717Z",
+      "disposition": "blocked",
+      "evidence": [
+        "Remote integration cancelled. Local RC5 failure matrix records four failure groups."
+      ],
+      "validation": [
+        "RC5 report blob 0829672b68436f300eae91e1d9d7e59a8693086d: 32 ok, 14 failed. Local 14-row matrix verified. Five completed tasks per profile lack review records; task outputs pending review."
+      ],
+      "blockers": [
+        "RC5 quality, RADV test invocation, SPIRV-Cross checkout and AGS SDK header gates remain open. Pinned clang lacks sibling llvm-readelf.",
+        "Strata result review, eligible task starts and scheduler dispatch proof pending."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
+  "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "blocked",
-  "last_poll_utc": "2026-11-30T16:59:30.5641837Z",
+  "last_poll_utc": "2026-11-30T17:14:54.0882717Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T16:59:30.5641837Z",
-    "observed_instruction_id": "SUP-013-DISTRIBUTED-ENGINEERING-20261130",
+    "last_poll_utc": "2026-11-30T17:14:54.0882717Z",
+    "observed_instruction_id": "SUP-014-LOCAL-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "blocked",
-    "validation": "Local RC5 report blob 0829672b68436f300eae91e1d9d7e59a8693086d revalidated (32 succeeded, 14 failed across 46 build entries). Strata V3 PIDs 42676 and 41364 live; no pending/running/delayed entries in queue, inbox or generated records. Five done queue IDs per profile lack review-index entries and queue review status.",
+    "validation": "RC5 report blob 0829672b68436f300eae91e1d9d7e59a8693086d: 32 ok, 14 failed. Local 14-row matrix verified. Five completed tasks per profile lack review records; task outputs pending review.",
     "blockers": [
-      "NODE-02 TLS trust and authenticated capability discovery pending.",
-      "RC5 graphics gates remain failed. Pinned AMDGPU bin lacks sibling llvm-readelf.",
-      "Strata review/refill and scheduler dispatch proof pending."
+      "RC5 quality, RADV test invocation, SPIRV-Cross checkout and AGS SDK header gates remain open. Pinned clang lacks sibling llvm-readelf.",
+      "Strata result review, eligible task starts and scheduler dispatch proof pending."
     ]
   }
 }
