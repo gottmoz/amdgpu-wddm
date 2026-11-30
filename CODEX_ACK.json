@@ -324,9 +324,9 @@
   "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
   "trigger": "manual",
   "result": "SUP-010 unchanged. Prior validated engineering evidence carried forward.",
-  "last_poll_utc": "2026-11-29T23:43:58.632451Z",
+  "last_poll_utc": "2026-11-29T23:58:57.5792339Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-29T23:43:58.632451Z",
+    "last_poll_utc": "2026-11-29T23:58:57.5792339Z",
     "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
     "trigger": "manual",
     "result": "SUP-010 unchanged. Prior validated engineering evidence carried forward.",
