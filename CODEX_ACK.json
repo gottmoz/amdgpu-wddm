@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T21:59:04.6922736Z",
+  "last_poll_utc": "2026-11-30T22:14:16.3008654Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T21:59:04.6922736Z",
+    "last_poll_utc": "2026-11-30T22:14:16.3008654Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 integration 7994aedcd calls the workspace ledger checker with --release-sources from build-release.ps1. Direct invocation with the RC5 manifest exited 2 before validation: unrecognized arguments. This affects the packaging caller as well as the fork-pin fixture. Saved integrated baseline: 32 passed, 14 failed.",
+    "validation": "At RC5 integration 7994aedcd, the 94-file, 18-component release manifest is passed to the ledger by build-release.ps1. Static inspection confirmed a second contract mismatch beyond the unsupported CLI flag: fork landings only test remote branch containment, without testing ancestry against the active release pin. Saved integrated baseline: 32 passed, 14 failed.",
     "blockers": [
-      "Restore a compatible ledger CLI and validate both fork-pin fixture and package caller. DXVK provenance and Linux chip-table identity remain open.",
+      "Implement and verify manifest-aware fork-pin ancestry while retaining remote publication checks. DXVK provenance and Linux chip-table identity remain open.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
     ]
   }
