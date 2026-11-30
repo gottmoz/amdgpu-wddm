@@ -339,14 +339,14 @@
   ],
   "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-012 remains open. Checked historical DXVK build receipt provenance and local artifact hashes.",
-  "last_poll_utc": "2026-11-30T09:29:28.9060659Z",
+  "result": "SUP-012 open; historical DXVK receipt source differs in build-relevant files from RC5 pin.",
+  "last_poll_utc": "2026-11-30T09:44:14.5687520Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T09:29:28.9060659Z",
+    "last_poll_utc": "2026-11-30T09:44:14.5687520Z",
     "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-012 remains open. Checked historical DXVK build receipt provenance and local artifact hashes.",
-    "validation": "x64 receipt source 4cf4e386ffda0cd32a5360004607bee56f293653, DLL hash matches receipt: True. x86 receipt source 4cf4e386ffda0cd32a5360004607bee56f293653, DLL hash matches receipt: True. Current RC5 DXVK pin 4a6c0c02 differs from both receipt commits. Prior poll verified both fix merges preserve the current pin tree. Prior pinned Mesa x64 Zink build finished 625/625.",
+    "result": "SUP-012 open; historical DXVK receipt source differs in build-relevant files from RC5 pin.",
+    "validation": "Local git diff 4cf4e386..4a6c0c02 confirms distinct trees and 10 changed files (437 insertions, 74 deletions), including engine_test.cpp, D3D11 buffer code, DDI memory reporting and DXVK memory code. Historical x64/x86 hashes matched their own receipts in prior poll. Prior exact Mesa Zink x64 build completed 625/625.",
     "blockers": [
       "DXVK host ABI/resource tests and recipe provenance checks still pending. Mesa UMD MSVC analysis remains red (C6235); matched package pending.",
       "Pending queue eligibility, consume/refill cycles and scheduler dispatch proof remain unverified."
