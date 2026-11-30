@@ -94,7 +94,9 @@ class JsonReportTests(unittest.TestCase):
         report = verify(target)
         parsed = json.loads(to_json(report))
 
+        self.assertEqual(set(report), set(REPORT_FIELDS))
         self.assertEqual(parsed["schema"], SCHEMA)
+        self.assertEqual(set(parsed), set(REPORT_FIELDS))
         self.assertEqual(parsed["records"], report["records"])
         self.assertEqual(parsed["summary"], report["summary"])
         self.assertFalse(parsed["ok"])
