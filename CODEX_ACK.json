@@ -319,22 +319,38 @@
         "Meson is absent from the active Python environment. CMake 4.1.2 and Ninja 1.12.1 are present. The TPM recipe does not use these tools."
       ],
       "run_status": "manual Codex execution; PS5 and Nagi workers accepted new tasks"
+    },
+    {
+      "instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
+      "observed_utc": "2026-11-30T07:14:40.7502794Z",
+      "disposition": "in progress",
+      "evidence": [
+        "RC5 7994aedcde0b04f449859332ae329b03acbfe872 matches the published branch and git show --check passed. Live Python child/parent pairs verified: PS5 31196/5712 and Nagi 37252/31704."
+      ],
+      "validation": [
+        "Remote RC5 branch SHA, local commit check, Mesa Git object checks and live process parent IDs verified."
+      ],
+      "blockers": [
+        "Exact Mesa checkout has no HEAD and the pinned object is absent from both inspected local Mesa trees.",
+        "Matched Mesa compile database, DXVK fixes and RC5 package gates remain open.",
+        "Live consume/refill cycles and scheduler dispatch for this poll remain unverified."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
+  "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "SUP-010 unchanged. No new instruction.",
-  "last_poll_utc": "2026-11-30T06:59:07.7938984Z",
+  "result": "SUP-012 observed; engineering validation in progress.",
+  "last_poll_utc": "2026-11-30T07:14:40.7502794Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T06:59:07.7938984Z",
-    "observed_instruction_id": "SUP-010-OVERNIGHT-ENGINEERING-20261129",
+    "last_poll_utc": "2026-11-30T07:14:40.7502794Z",
+    "observed_instruction_id": "SUP-012-DAYTIME-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "SUP-010 unchanged. No new instruction.",
-    "validation": "RC5 HEAD 7994aedcde0b04f449859332ae329b03acbfe872, published head match True, clean True, git show --check exit 0. Pinned Mesa checkout HEAD present False.",
+    "result": "SUP-012 observed; engineering validation in progress.",
+    "validation": "RC5 7994aedcde0b04f449859332ae329b03acbfe872 matches the published branch and git show --check passed. Live Python child/parent pairs verified: PS5 31196/5712 and Nagi 37252/31704.",
     "blockers": [
-      "Prepare pinned Mesa 64c082d3 and generate the UMD compile database.",
-      "Pinned DXVK lacks BD-327 and BD-330 for the scratch manifest.",
-      "Matched graphics package and live Strata refill proof remain open."
+      "Exact Mesa checkout has no HEAD and the pinned object is absent from both inspected local Mesa trees.",
+      "Matched Mesa compile database, DXVK fixes and RC5 package gates remain open.",
+      "Live consume/refill cycles and scheduler dispatch for this poll remain unverified."
     ]
   }
 }
