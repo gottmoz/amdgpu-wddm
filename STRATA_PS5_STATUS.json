@@ -1,15 +1,15 @@
 {
-  "utc": "2026-11-30T19:26:56Z",
-  "state": "idle",
-  "current_task_id": null,
-  "research_area": null,
+  "utc": "2026-11-30T19:27:59Z",
+  "state": "working",
+  "current_task_id": "STEER-PS5-AUDIT-ELF-ALIGN-01",
+  "research_area": "RE03",
   "completed_count": 59,
   "failed_count": 41,
   "tool_calls": 652,
   "input_tokens": 3079562,
   "output_tokens": 662995,
   "last_successful_validation_utc": "2026-11-30T18:25:37Z",
-  "uptime_seconds": 306734,
+  "uptime_seconds": 306797,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 19984.7,
   "idle_seconds": 273964.2,
@@ -18,6 +18,6 @@
   "pending_reviews": 9,
   "published_commits": 28,
   "last_successful_commit": "96523488fd0c4d3a42fe9c946c67022d981e9846",
-  "next_task_id": "STEER-PS5-AUDIT-ELF-ALIGN-01",
+  "next_task_id": "STEER-PS5-COMPARE-HASH-CASE-01",
   "work_branch": "research/ps5-firmware"
 }
