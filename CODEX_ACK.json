@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T22:59:22.9749486Z",
+  "last_poll_utc": "2026-11-30T23:14:29.7841205Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T22:59:22.9749486Z",
+    "last_poll_utc": "2026-11-30T23:14:29.7841205Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd: ledger manifest call wiring passed (exit 0). Gate fixture with the in-tree checker failed (exit 1): open release work without a reason returned PASS. Saved integrated baseline 32 passed, 14 failed. Both Strata worker PIDs present.",
+    "validation": "RC5 7994aedcd: all 62 ledger unit tests passed (exit 0). Source inspection confirms check_release only evaluates done-unlanded, skipping the release gate fixture in-progress entry. Saved integrated baseline: 32 passed, 14 failed.",
     "blockers": [
-      "Ledger eligibility and manifest-pin ancestry, integrated RC5 validation, DXVK provenance and Linux chip-table identity remain open.",
-      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
+      "RC5 open-entry eligibility and manifest-pin ancestry remain unresolved. Integrated build and package validation pending.",
+      "Strata review and pilot validation pending. Local scheduler dispatch proof unavailable."
     ]
   }
 }
