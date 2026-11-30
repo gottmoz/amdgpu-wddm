@@ -51,6 +51,41 @@ class PublishPolicyTests(unittest.TestCase):
             'automatic publication rejects large deletion from an existing file'))
         self.assertIsNone(worker.publication_review_reason({'status': 'done'}, 'git push failed'))
 
+    def test_publication_hold_preserves_done_state_without_unbound_status(self):
+        task = {'id': 'held', 'status': 'done', 'attempts': 0}
+        worker.handle_task_exception(
+            task, RuntimeError('automatic publication rejects large deletion from an existing file'))
+        self.assertEqual(task['status'], 'done')
+        self.assertEqual(task['review_status'], 'pending')
+        self.assertEqual(task['attempts'], 1)
+        self.assertIn('manual publication review', task['error'])
+
+    def test_ordinary_task_errors_get_bounded_retry_state(self):
+        task = {'id': 'retry', 'status': 'running', 'attempts': 0}
+        worker.handle_task_exception(task, RuntimeError('API connection reset'))
+        self.assertEqual(task['status'], 'retry_scheduled')
+        self.assertEqual(task['attempts'], 1)
+        self.assertGreater(task['retry_at'], 0)
+
+    def test_second_ordinary_failure_is_quarantined(self):
+        task = {'id': 'retry-twice', 'status': 'running', 'attempts': 1}
+        worker.handle_task_exception(task, RuntimeError('validation failed again'))
+        self.assertEqual(task['status'], 'quarantined')
+        self.assertNotIn('retry_at', task)
+
+    def test_exhausted_token_or_step_budget_is_not_retried(self):
+        for error in ('TASK_INPUT_TOKEN_BUDGET_EXCEEDED', 'TASK_STEP_BUDGET_EXCEEDED: split task'):
+            with self.subTest(error=error):
+                task = {'id': 'bounded', 'status': 'running', 'attempts': 0}
+                worker.handle_task_exception(task, RuntimeError(error))
+                self.assertEqual(task['status'], 'quarantined')
+                self.assertNotIn('retry_at', task)
+
+    def test_ordinary_task_budgets_are_small(self):
+        limits = worker.task_limits({})
+        self.assertEqual(limits['max_input_tokens'], 40000)
+        self.assertEqual(limits['max_steps'], 8)
+
     def test_policy_requires_explicit_allowlist(self):
         with patch.object(worker, 'ROOT', self.root), patch.object(worker, 'current_branch', return_value='agent/strata-v2'), patch.object(worker, 'run') as run:
             with self.assertRaisesRegex(RuntimeError, 'policy'):

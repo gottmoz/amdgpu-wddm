@@ -43,6 +43,8 @@ SAFE_COMMANDS = {
 DEFAULT_TASK_LIMITS = {
     "max_response_tokens": ("STRATA_MAX_RESPONSE_TOKENS", 8192),
     "max_output_tokens": ("STRATA_MAX_TASK_OUTPUT_TOKENS", 20000),
+    "max_input_tokens": ("STRATA_MAX_TASK_INPUT_TOKENS", 40000),
+    "max_steps": ("STRATA_MAX_TASK_STEPS", 8),
     "max_execution_seconds": ("STRATA_TASK_TIMEOUT_SECONDS", 900),
     "max_progress_stall_seconds": ("STRATA_PROGRESS_TIMEOUT_SECONDS", 900),
     "max_identical_tool_calls": ("STRATA_MAX_IDENTICAL_TOOL_CALLS", 2),
@@ -161,6 +163,30 @@ def mark_publication_held(task, error):
     return True
 
 
+def handle_task_exception(task, error):
+    """Persist task failures as retryable, quarantined, or review-held states."""
+    attempts = int(task.get("attempts", 0)) + 1
+    detail = str(error)
+    if mark_publication_held(task, detail):
+        task["attempts"] = attempts
+        return
+    if detail.startswith("TASK_LOOP_DETECTED"):
+        loops = int(task.get("loop_retries", 0)) + 1
+        task["loop_retries"] = loops
+        status = "retry_scheduled" if loops == 1 else "quarantined"
+    elif detail.startswith(("TASK_OUTPUT_TOKEN_BUDGET_EXCEEDED",
+                            "TASK_INPUT_TOKEN_BUDGET_EXCEEDED",
+                            "TASK_STEP_BUDGET_EXCEEDED")):
+        status = "quarantined"
+    else:
+        status = "retry_scheduled" if attempts <= 1 else "quarantined"
+    task.update(status=status, attempts=attempts, error=detail[:1000])
+    if status == "retry_scheduled":
+        task["retry_at"] = time.time() + min(60 * 2 ** (attempts - 1), 900)
+    else:
+        task.pop("retry_at", None)
+
+
 def persist_metrics():
     """Merge counters monotonically so an older worker cannot roll metrics back."""
     latest = {}
@@ -189,6 +215,38 @@ def confined(relative, *, writable=False):
     if writable and (path.suffix.lower() not in TEXT_SUFFIXES or (path.exists() and path.stat().st_size > 1_000_000)):
         raise ValueError("only small text files may be written")
     return path
+
+
+def apply_patch_file(relative, patch_text, task):
+    """Apply one unified diff to one exact task-declared file."""
+    if relative not in task.get("allowed_writes", []):
+        raise ValueError("patch target is not declared in task")
+    if not isinstance(patch_text, str) or len(patch_text.encode("utf-8")) > 20_000:
+        raise ValueError("patch must be text no larger than 20 KB")
+    path = confined(relative, writable=True)
+    if not path.is_file():
+        raise ValueError("apply_patch requires an existing declared file")
+    normalized = relative.replace("\\", "/")
+    lines = patch_text.splitlines()
+    expected = f"diff --git a/{normalized} b/{normalized}"
+    if (sum(line.startswith("diff --git ") for line in lines) != 1
+            or lines.count(expected) != 1
+            or lines.count(f"--- a/{normalized}") != 1
+            or lines.count(f"+++ b/{normalized}") != 1):
+        raise ValueError("patch must change only one declared file")
+    for check in (True, False):
+        argv = ["git", "apply"]
+        if check:
+            argv.append("--check")
+        argv.extend(("--whitespace=nowarn", "-"))
+        env = {key: value for key, value in os.environ.items()
+               if key != "GIT_CONFIG_COUNT" and not key.startswith(("GIT_CONFIG_KEY_", "GIT_CONFIG_VALUE_"))}
+        result = subprocess.run(argv, cwd=ROOT, input=patch_text, capture_output=True,
+                                text=True, timeout=30, check=False, env=env)
+        if result.returncode:
+            message = (result.stderr or result.stdout).strip()[:1000]
+            raise ValueError(f"patch {'check' if check else 'application'} failed: {message}")
+    return {"changed": normalized, "patch_bytes": len(patch_text.encode("utf-8"))}
 
 
 def run(argv, timeout=120):
@@ -220,7 +278,7 @@ def tool(name, args, task):
             raise ValueError("read path is not a declared task source")
         if name == "fetch_url" and args["url"] not in sources:
             raise ValueError("URL is not a declared task source")
-        if name not in ("read_file", "fetch_url", "write_file") and not (name == "terminal" and task.get("allow_tests")):
+        if name not in ("read_file", "fetch_url", "write_file", "apply_patch") and not (name == "terminal" and task.get("allow_tests")):
             raise ValueError("source-scoped task permits only source reads and declared writes")
     if name == "list_files":
         if Path(args["glob"]).is_absolute() or ".." in Path(args["glob"]).parts:
@@ -268,6 +326,8 @@ def tool(name, args, task):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
         return {"written": args["path"], "bytes": len(content.encode("utf-8"))}
+    if name == "apply_patch":
+        return apply_patch_file(args["path"], args["patch"], task)
     if name in ("terminal", "git"):
         return command(args)
     if name == "compile":
@@ -300,6 +360,8 @@ def definitions(task):
             "max_lines": {"type": "integer", "minimum": 1, "maximum": 400}}, ["path"]),
         spec("fetch_url", "Read at most 12k bytes of an approved public source", {"url": string}, ["url"]),
         spec("write_file", "Write only a task-declared text file", {"path": string, "content": string}, ["path", "content"]),
+        spec("apply_patch", "Apply one small unified diff to one task-declared existing file", {
+            "path": string, "patch": string}, ["path", "patch"]),
         spec("terminal", "Read-only search or approved host test", {"argv": argv}, ["argv"]),
         spec("git", "Read-only Git inspection", {"argv": argv}, ["argv"]),
         spec("compile", "Build KMD CompileOnly without installation", {}, []),
@@ -314,6 +376,9 @@ def definitions(task):
         if task.get("allow_public_fetch") and any(source.startswith("https://") for source in sources):
             allowed.add("fetch_url")
         if task.get("allow_tests"): allowed.add("terminal")
+        if any(path.replace("\\", "/").startswith(("tools/tests/", "tools/firmware/", "tools/release/"))
+               for path in task.get("allowed_writes", [])):
+            allowed.add("apply_patch")
     if not allowed: allowed.update(("read_file", "list_files", "write_file"))
     return [item for item in all_tools if item["function"]["name"] in allowed]
 
@@ -458,21 +523,28 @@ def work(task, model):
         examples["list_files"] = {"glob": task.get("list_glob", "docs/research/ps5-dump-strata-review.md")}
     if "write_file" in available_tools:
         examples["write_file"] = {"path": task["allowed_writes"][0] if task.get("allowed_writes") else "", "content": "..."}
+    if "apply_patch" in available_tools:
+        examples["apply_patch"] = {"path": task["allowed_writes"][0] if task.get("allowed_writes") else "",
+                                   "patch": "diff --git a/<path> b/<path>\\n--- a/<path>\\n+++ b/<path>\\n@@ -1 +1 @@\\n-old\\n+new\\n"}
     if "terminal" in available_tools:
         examples["terminal"] = {"argv": task.get("test_command", ["python", "-m", "unittest", "tools.test_strata_daemon"])}
     base = [
-        {"role": "system", "content": "You are a local BC-250 engineering agent. Use only the exposed task-scoped tools. File access is not implicit: read_file may read only exact paths in sources, and write_file may write only exact paths in allowed_writes. Never read user-profile, Strata application, environment, secret or undeclared paths. Do not touch hardware or firmware bytes. read_file returns a bounded prefix; use start_line and max_lines for a later window, and never repeat an identical read. For terminal, run only the supplied test_command. After a test failure, make one correction and rerun once; if it still fails, stop and report the exact error. For Markdown output, keep sentences to 25 words or fewer. Avoid semicolons, en or em dashes, and synonym rotation. If a source is insufficient, continue with a bounded implementation from the declared source and document the limitation in the output. Complete the declared artifact and keep the final summary concise."},
-        {"role": "user", "content": json.dumps({"objective": task["objective"], "sources": fixed_sources, "allowed_writes": task["allowed_writes"], "available_tools": available_tools, "tool_limits": {"read_file": "exact local source paths only; optional bounded start_line/max_lines window", "fetch_url": "exact public URLs listed in sources only", "write_file": "exact paths listed in allowed_writes only", "terminal": "only test_command"}, "execution_limits": limits, "examples": examples, "test_command": task.get("test_command"), "previous_validation_error": task.get("validation_error"), "prior_tool_errors": [{"tool": item.get("tool"), "reason": "A prior call was rejected by task-scoped permissions."} for item in task.get("invalid_tool_history", [])[-3:] if isinstance(item, dict)], "prior_memory": memory}, ensure_ascii=False)},
+        {"role": "system", "content": "You are a local BC-250 engineering agent. Use only the exposed task-scoped tools. File access is not implicit: read_file may read only exact paths in sources, and write_file or apply_patch may change only exact paths in allowed_writes. Never read user-profile, Strata application, environment, secret or undeclared paths. Do not touch hardware or firmware bytes. Read only the minimum source window needed, once. Never reread a file or repeat a tool call. For code tasks, prefer apply_patch with one small unified diff to an existing file. Do not replace an existing source or test file with a full-file write. For terminal, run only the supplied test_command, once; after failure make one bounded correction and rerun once. If it still fails, stop and report the exact error. For Markdown output, keep sentences to 25 words or fewer. Avoid semicolons, en or em dashes, and synonym rotation. If a source is insufficient, stop and state the blocker. Complete only the declared artifact and keep the final summary concise."},
+        {"role": "user", "content": json.dumps({"objective": task["objective"], "sources": fixed_sources, "allowed_writes": task["allowed_writes"], "available_tools": available_tools, "tool_limits": {"read_file": "exact local source paths only; optional bounded start_line/max_lines window", "fetch_url": "exact public URLs listed in sources only", "write_file": "exact paths listed in allowed_writes only", "apply_patch": "one unified diff under 20 KB for one exact declared existing file", "terminal": "only test_command"}, "execution_limits": limits, "examples": examples, "test_command": task.get("test_command"), "previous_validation_error": task.get("validation_error"), "prior_tool_errors": [{"tool": item.get("tool"), "reason": "A prior call was rejected by task-scoped permissions."} for item in task.get("invalid_tool_history", [])[-3:] if isinstance(item, dict)], "prior_memory": memory}, ensure_ascii=False)},
     ]
     recent = []
     compact = []
-    for step in range(100):
+    for step in range(limits["max_steps"]):
         elapsed = time.monotonic() - started
         if elapsed >= limits["max_execution_seconds"]:
             atomic_json(CHECKPOINT, {"task": task["id"], "step": step, "status": "task_timeout",
                                      "elapsed_seconds": round(elapsed, 1),
                                      "output_tokens_total": task.get("output_tokens_total", 0)})
             raise RuntimeError("TASK_EXECUTION_TIMEOUT")
+        if int(task.get("input_tokens_total", 0)) >= limits["max_input_tokens"]:
+            if all(confined(path).is_file() for path in task.get("allowed_writes", [])):
+                return "Declared artifact exists at the input-token limit. It will be validated."
+            raise RuntimeError("TASK_INPUT_TOKEN_BUDGET_EXCEEDED")
         if int(task.get("output_tokens_total", 0)) >= limits["max_output_tokens"]:
             if all(confined(path).is_file() for path in task.get("allowed_writes", [])):
                 return "Output artifact exists at the task output-token limit. It will be validated."
@@ -482,6 +554,14 @@ def work(task, model):
         summary = [{"role": "user", "content": "Earlier tool actions, compacted:\n" + "\n".join(compact[-20:])}] if compact else []
         messages = base + summary + [message for group in recent for message in group]
         choice = api(messages, model, task, step=step)
+        if int(task.get("input_tokens_total", 0)) > limits["max_input_tokens"]:
+            atomic_json(CHECKPOINT, {"task": task["id"], "step": step,
+                                     "status": "input_token_budget_exceeded",
+                                     "input_tokens_total": task.get("input_tokens_total", 0),
+                                     "output_tokens_total": task.get("output_tokens_total", 0)})
+            if all(confined(path).is_file() for path in task.get("allowed_writes", [])):
+                return "Declared artifact exists at the input-token limit. It will be validated."
+            raise RuntimeError("TASK_INPUT_TOKEN_BUDGET_EXCEEDED")
         message = choice["message"]
         group = [{k: v for k, v in message.items() if k in ("role", "content", "tool_calls")}]
         calls = message.get("tool_calls") or []
@@ -544,7 +624,7 @@ def work(task, model):
                 persist_metrics()
         recent.append(group)
         compact = compact_history(recent, compact, step, limits["max_history_groups"])
-    raise RuntimeError("tool round limit reached; split the task")
+    raise RuntimeError("TASK_STEP_BUDGET_EXCEEDED: split the task")
 
 
 def main():
@@ -591,20 +671,7 @@ def main():
             if commit:
                 task["commit"] = commit
         except Exception as error:
-            attempts=int(task.get("attempts",0))+1
-            detail = str(error)
-            if mark_publication_held(task, detail):
-                pass
-            elif detail.startswith("TASK_LOOP_DETECTED"):
-                loops = int(task.get("loop_retries", 0)) + 1
-                task["loop_retries"] = loops
-                status = "retry_scheduled" if loops == 1 else "quarantined"
-            elif detail.startswith("TASK_OUTPUT_TOKEN_BUDGET_EXCEEDED"):
-                status = "quarantined"
-            else:
-                status = "retry_scheduled" if attempts <= 3 else "quarantined"
-            task.update(status=status, attempts=attempts, error=detail[:1000],
-                        retry_at=time.time()+min(60*2**(attempts-1),900))
+            handle_task_exception(task, error)
         finally:
             try:
                 atomic_json(QUEUE, queue)
