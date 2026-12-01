@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T13:44:57.300954+00:00",
+  "last_poll_utc": "2026-12-01T14:00:14.272217+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T13:44:57.300954+00:00",
+    "last_poll_utc": "2026-12-01T14:00:14.272217+00:00",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd matches the GitHub commit, clean worktree and git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed. SQLite: Nagi 0 ready, 1 recorded running with no fresh activity confirmed; PS5 0 ready, 0 running. 78 of 93 GitHub IDs present in SQLite; prior rejection export counted 21 IDs. No confirmed new import, start or publication.",
+    "validation": "RC5 integration HEAD 7994aedcd clean; git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed. SQLite: PS5 and Nagi both 0 ready/retry, 1 running each, versus 0 and 1 recorded running respectively last poll. Fresh worker events observed for both profiles. All 93 GitHub task IDs reconciled: 78 in SQLite, 15 in current rejection exports. No new imports, refill or engineering publication confirmed.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,11 +411,11 @@
       }
     ],
     "blockers": [
-      "Neither profile has an eligible ready job. C: had less than 1 MiB free and queue/rejection JSON exports disappeared during the poll. Refill and fresh start unverified.",
+      "Both ready queues are empty. C: reported zero free bytes. No additional pilot dispatched this poll.",
       "Matched RC5 package pending.",
       "Local scheduler dispatch unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd matches the GitHub commit, clean worktree and git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed."
+    "latest_validated_engineering_evidence": "RC5 integration HEAD 7994aedcd clean; git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
