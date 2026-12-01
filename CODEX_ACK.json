@@ -389,7 +389,7 @@
     },
     {
       "instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
-      "observed_utc": "2026-12-01T14:29:52.838814+00:00",
+      "observed_utc": "2026-12-01T15:29:52.838814+01:00",
       "disposition": "blocked",
       "evidence": [
         "C: 6795264 free bytes at publication (8048640 at initial check); D: 830342103040 free bytes. Approved PS5 and Nagi worktrees under C:/Users/jimmy/.codex/worktrees; TEMP/TMP under C:/Users/jimmy/AppData/Local/Temp; SQLite and worker logs under D:/BC250-Development/scratch/strata-v3. No cache override identified; compiler cache backing path unverified."
@@ -405,14 +405,14 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 preflight measured; C:-backed work blocked",
-  "last_poll_utc": "2026-12-01T14:29:52.838814+00:00",
+  "result": "Disk preflight remains blocked on C:",
+  "last_poll_utc": "2026-12-01T14:44:39.2575553Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T14:29:52.838814+00:00",
+    "last_poll_utc": "2026-12-01T14:44:39.2575553Z",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 preflight measured; C:-backed work blocked",
-    "validation": "D-only per-process TEMP/TMP smoke test wrote and verified 1048576 bytes, exit 0. RC5 7994aedcd git show --check clean. Previous pilots IN-RC5-DEC01-50 and IN-RC5-DEC01-01 are done with recorded validation passed. PS5 IN-RE03-PS5-PTLOAD-MAPPING-REVIEW-01 and Nagi IN-RC5-DEC01-11 running with fresh events, each profile zero ready, one running (counts unchanged). 93/93 inbox IDs reconciled (78 SQLite, 15 rejections); no new imports or engineering publications confirmed.",
+    "result": "Disk preflight remains blocked on C:",
+    "validation": "Both workers live. PS5 0 ready/retry, 0 running, down from 1 running; IN-RC5-DEC01-42 and IN-DEC01-kdata-entry-geometry have recorded pass results. Nagi 0 ready/retry, 1 running (IN-RC5-DEC01-23); IN-RC5-DEC01-21 and IN-RC5-DEC01-22 have recorded pass results. Intake: 78 in SQLite, 15 rejection-only, 93 total. No refill or new reviewed publication by this poll. RC5 7994aedcd git show --check exit 0.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -426,10 +426,10 @@
       }
     ],
     "blockers": [
-      "C:-backed dispatch and builds deferred. Next bounded C:-backed worker job planning estimate is 64 MiB free (estimate, not a measured build peak); D: temp test does not move worker worktrees or establish compiler cache placement. Free C: space before refill and recheck actual job footprint.",
-      "Matched RC5 package, output review and local scheduler dispatch proof pending."
+      "C: remains below the 64 MiB planning estimate for one bounded worker task. Free space and remeasure before C:-backed dispatch or build.",
+      "Matched RC5 package, fresh output review and local scheduler dispatch proof remain open."
     ],
-    "latest_validated_engineering_evidence": "C: 6795264 free bytes at publication (8048640 at initial check); D: 830342103040 free bytes. Approved PS5 and Nagi worktrees under C:/Users/jimmy/.codex/worktrees; TEMP/TMP under C:/Users/jimmy/AppData/Local/Temp; SQLite and worker logs under D:/BC250-Development/scratch/strata-v3. No cache override identified; compiler cache backing path unverified. Local x64 Zink release DLL: pinned Mesa 64c082d37c48, recipe 472904a4e48b, clang-cl 23.1.4; hash F93EBCA80AA41B6691DEEA0096575F4328E34E6006F113042CA7AA3A815CFB4B matches build log. Fresh PE readback: AMD64, OpenAdapter10 and OpenAdapter10_2, version 40.7.216.113 / 0.7.216.113-tester.39. RC5 integration 7994aedcd git show --check clean. Prior integrated matrix 32 passed/14 failed."
+    "latest_validated_engineering_evidence": "C: 7151616 free bytes; D: 830342438912 free bytes. Worker worktrees and TEMP/TMP are on C:. Runtime SQLite and logs are on D:. No CCACHE_DIR or SCCACHE_DIR override. Prior D-only 1 MiB temp probe passed; worker worktrees still use C:."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
