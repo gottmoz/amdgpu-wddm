@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "Instruction unchanged; RC5 packagecheck passed; both workers idle",
-  "last_poll_utc": "2026-12-01T18:15:04.0211947+00:00",
+  "result": "SUP-017 unchanged; four published RC5 PE regression tests pass",
+  "last_poll_utc": "2026-12-01T18:30:50.5006921Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T18:15:04.0211947+00:00",
+    "last_poll_utc": "2026-12-01T18:30:50.5006921Z",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "Instruction unchanged; RC5 packagecheck passed; both workers idle",
-    "validation": "PS5 PID 48336 and Nagi PID 43624 live; both remain 0 ready/retry and 0 running. All 93 remote intake IDs reconciled: 78 SQLite, 15 rejection-only. No new imports, starts or engineering publications confirmed.",
-    "latest_validated_engineering_evidence": "RC5 integration 7994aedcd git show --check clean. Fresh unittest packagecheck: 38 passed, 6 skipped, exit 0. Free bytes C: 9128316928; D: 808936890368.",
+    "result": "SUP-017 unchanged; four published RC5 PE regression tests pass",
+    "validation": "6bcdc1663: 4 PE identity regression tests passed; git show --check passed. Both V3 workers alive, each 0 ready/retry and 0 running, unchanged. No imports or starts observed.",
+    "latest_validated_engineering_evidence": "Published RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb validated. Free bytes C: 8830631936; D: 808929599488.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -427,8 +427,9 @@
       }
     ],
     "blockers": [
-      "Both queues empty; no fresh eligible GitHub intake or validated refill in this poll.",
-      "Matched RC5 package and local scheduler launch evidence remain open."
+      "Both queues empty; no validated refill submitted.",
+      "Matched RC5 package pending.",
+      "Local TaskScheduler Operational log disabled; launch unverified."
     ]
   },
   "engineering_review": {
