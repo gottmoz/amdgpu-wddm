@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new Strata imports or starts observed",
-  "last_poll_utc": "2026-12-01T22:29:08.219022+00:00",
+  "result": "SUP-017 unchanged; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-01T22:44:16.076371+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T22:29:08.219022+00:00",
+    "last_poll_utc": "2026-12-01T22:44:16.076371+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new Strata imports or starts observed",
+    "result": "SUP-017 unchanged; zero new imports or starts observed",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed git show --check. Fresh local packagecheck: 38 passed, 6 skipped. PE identity: 4 passed. Both worker processes alive. Free bytes C: 9252044800, D: 806642671616.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed fresh git show --check. Tests from archived commit: packagecheck 38 passed and 6 skipped, PE identity 4 passed. Both worker PIDs alive. Free bytes C: 9249812480, D: 806634921984.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,10 +431,9 @@
       }
     ],
     "blockers": [
-      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
-      "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Both previous package-gate jobs remain quarantined after HTTP 503 on both attempts. Inference recovery remains unverified and refill was deferred."
+      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for release and lab ROCm rows.",
+      "TaskScheduler Operational log disabled; local dispatch proof unavailable.",
+      "Both ready queues remain empty. Prior package-gate jobs remain quarantined after HTTP 503; worker inference recovery remains unverified and refill was deferred."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
