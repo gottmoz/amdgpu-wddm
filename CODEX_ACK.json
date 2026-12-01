@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T09:59:31.0464341Z",
+  "last_poll_utc": "2026-12-01T10:14:29.9174000Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T09:59:31.0464341Z",
+    "last_poll_utc": "2026-12-01T10:14:29.9174000Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Fresh RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check passed. Saved integrated matrix: 32 passed, 14 failed. ps5 PID 40256, live=True, pending/retry=0, running=0. nagi PID 51384, live=True, pending/retry=0, running=0. 91/91 IDs reconciled with local intake, queue and rejection records. Zero imports, starts or new engineering publications.",
+    "validation": "Fresh RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check passed. Saved integrated matrix: 32 passed, 14 failed. ps5 PID 40256 live=True ready/retry=0 running=0; nagi PID 51384 live=True ready/retry=0 running=0. 91/91 task IDs reconciled. Zero imports, starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,7 +411,7 @@
       }
     ],
     "blockers": [
-      "Queue target 50 unmet. 21/91 inbox IDs reconciled. Recent PS5 token limits and Nagi step limits remain unresolved.",
+      "Queue target 50 unmet. All inbox tasks already recorded. Recent PS5 token limits and Nagi step or source-preflight failures remain.",
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
       "Local scheduler dispatch unverified."
     ]
