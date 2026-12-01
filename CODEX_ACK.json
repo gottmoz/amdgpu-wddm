@@ -416,4 +416,4 @@
       "Local scheduler dispatch unverified. Worker processes predate this poll and no matching Windows scheduled task was found."
     ]
   }
-}\n
+}
