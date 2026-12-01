@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T03:15:52.9885507Z",
+  "last_poll_utc": "2026-12-01T03:29:07.6927625Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T03:15:52.9885507Z",
+    "last_poll_utc": "2026-12-01T03:29:07.6927625Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Engine12 x64 ddi-engine-lto host build passed for 6e3e7afa with clang-cl 23.1.4, Meson 1.12.0 and Ninja 1.11.1. Build ID gate passed; cache policy and compile admission tests exited 0. Unstamped DLL SHA256 FD606FB9DB2CD390998040CB368AF5AB23D7CEAB378AF17C4F57F9634F19BC32. Receipts: scratch/sup015-engine12-configure-20261201041427. Saved integrated RC5 baseline: 32 passed, 14 failed.",
+    "validation": "Rehashed Engine12 x64 DLL at pinned 6e3e7afa build. SHA256 FD606FB9DB2CD390998040CB368AF5AB23D7CEAB378AF17C4F57F9634F19BC32 matches receipt, Windows file metadata has no FileVersion, and saved cache policy and compile admission logs report PASSED. The package version checker requires package top, version, sources and INF. Saved integrated RC5 baseline remains 32 passed and 14 failed.",
     "blockers": [
       "Matched versioned RC5 build and non-installing package validation remain open.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
