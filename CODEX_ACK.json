@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "RC5 packagecheck passed; Nagi worker running",
-  "last_poll_utc": "2026-12-01T16:29:49.7911022Z",
+  "result": "Disk preflight cleared for bounded jobs; RC5 packagecheck passed",
+  "last_poll_utc": "2026-12-01T16:44:59.885390+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T16:29:49.7911022Z",
+    "last_poll_utc": "2026-12-01T16:44:59.885390+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "RC5 packagecheck passed; Nagi worker running",
-    "validation": "Both Strata V3 workers live. PS5 0 running, Nagi 1 running (STEER-NAGI-SUP016-DDI-REORDER), both 0 ready/retry. All 93 GitHub tasks reconciled: 78 SQLite, 15 rejection-only. No refill, import or engineering publication by this poll.",
-    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check clean; packagecheck 38 passed, 6 skipped. C: 9158070272 bytes free; D: 824805236736 bytes free. Default TEMP/TMP and Nagi worktree on C:; PS5 worktree, runtime databases and logs on D:. Both exceed prior 64 MiB provisional scope estimate.",
+    "result": "Disk preflight cleared for bounded jobs; RC5 packagecheck passed",
+    "validation": "PS5 and Nagi both 0 ready/retry and 0 running, versus 0/0 and 0/1 last poll. PS5 lower-bound parity and Nagi DDI reorder reached done; outputs await independent review. 93/93 inbox IDs reconciled (78 SQLite, 15 rejection-only); no new GitHub imports or refill confirmed.",
+    "latest_validated_engineering_evidence": "RC5 7994aedcd show --check clean; packagecheck 38 passed, 6 skipped. RADV desktop x64 build log at 16:36 UTC records stamped output 268082FE\u202694C2; Meson lists direct clang-cl. Strict caps log reports 175 matched, 2 device-only and 1 local-only. C: 9155383296 bytes free; D: 821722763264. Nagi worktree and default temp on C:, PS5 worktree, runtime databases and logs on D:. Both exceed the prior 64 MiB bounded job estimate. Earlier D: temp probe passed.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -427,8 +427,8 @@
       }
     ],
     "blockers": [
-      "Both ready queues are empty; PS5 and Nagi inbox pilots remain quarantined. No fresh eligible GitHub intake.",
-      "Matched RC5 package, compiler cache verification, outstanding reviews and scheduler dispatch proof remain open."
+      "Both ready queues are empty; all existing GitHub intake IDs are accounted for.",
+      "Matched RC5 package, strict caps differences, independent output review, global compiler cache location and scheduler dispatch proof remain open."
     ]
   },
   "engineering_review": {
