@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts observed; both prior package-gate jobs remain quarantined",
-  "last_poll_utc": "2026-12-01T21:44:10.366609+00:00",
+  "result": "SUP-017 unchanged; zero new imports or starts observed; both existing workers alive",
+  "last_poll_utc": "2026-12-01T21:59:38.109590+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T21:44:10.366609+00:00",
+    "last_poll_utc": "2026-12-01T21:59:38.109590+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts observed; both prior package-gate jobs remain quarantined",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed fresh git show --check. Prior packagecheck: 38 passed, 6 skipped. No engineering publication. Free bytes C: 9262649344, D: 806657384448.",
+    "result": "SUP-017 unchanged; zero new imports or starts observed; both existing workers alive",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved. Ready and running counts unchanged from prior poll.",
+    "latest_validated_engineering_evidence": "Verified remote RC5 tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb, git show --check exit 0 and four PE identity regression tests from that commit passed. Free bytes C: 9254932480, D: 806650028032. TEMP/TMP, Strata SQLite and logs on D:.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -433,8 +433,7 @@
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Both profiles exhausted two attempts with HTTP 503 on the prior package-gate jobs. No refill submitted while worker inference recovery remains unverified."
+      "Both profiles have zero ready jobs. The existing package jobs each received HTTP 503 twice and are quarantined. No refill while worker inference recovery remains unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
