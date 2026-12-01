@@ -1606,6 +1606,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec01-rc5-nagi-context-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-package-gate",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_a_source_row_that_is_absent_fails. Identify the exact failed gate for an absent source row and whether the fixture removes a workspace source or a staged payload. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-package-gate.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-package-gate",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_changed_image_bytes_fail. Identify which image bytes the fixture changes, what pin is retained, and which failure assertion proves the gate. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-package-gate.md"
+      ]
     }
   ]
 }
