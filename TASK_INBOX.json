@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -1533,6 +1533,30 @@
       "objective": "Read the pinned Mesa build note. Extract the exact failing and succeeding Gallium option values and specify the configure-only pass condition for a paired RC5 control. Cite the source lines. Write at most six short ASCII sentences.",
       "allowed_writes": [
         "docs/research/strata/in-dec01-nagi-zink-driver-gate-01.md"
+      ]
+    },
+    {
+      "id": "IN-DEC01-RC5-ps5-receipt-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/README.md"
+      ],
+      "objective": "For the RC5 RADV mismatch, extract the packagecheck CLI exit-status contract in the first 60 lines. Specify one host-only smoke assertion for a failing package receipt. Cite lines and keep the note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-rc5-ps5-receipt-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC01-RC5-nagi-receipt-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "docs/testing/mesa-zink-umd-dev-build-2026-11-27.md"
+      ],
+      "objective": "From the Mesa Zink build receipt, extract the documented PE identity and list the fields that can serve as a local pre-packaging positive control. Cite lines and keep the note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-rc5-nagi-receipt-control.md"
       ]
     }
   ]
