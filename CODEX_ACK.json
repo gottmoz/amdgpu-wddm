@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T08:14:35.052107Z",
+  "last_poll_utc": "2026-12-01T08:29:27.4475006Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T08:14:35.052107Z",
+    "last_poll_utc": "2026-12-01T08:29:27.4475006Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "ps5 PID 40256: 0 running, 0 ready; nagi PID 51384: 0 running, 0 ready. 41/41 inbox IDs reconciled. RC5 7994aedcd whitespace check passed; saved integrated matrix 32 passed, 14 failed. No imports, launches or engineering publications.",
+    "validation": "RC5 7994aedcd packagecheck unittest: 38 passed, 6 skipped (44 total), exit 0. Saved integrated matrix: 32 passed, 14 failed. PS5 PID 40256 and Nagi PID 51384 each had zero running or ready jobs. All 41 inbox IDs matched local records. No imports, launches or engineering publications.",
     "blockers": [
       "No eligible new inbox jobs.",
       "Matched versioned RC5 package, non-installing validation and remaining Strata output reviews are pending.",
