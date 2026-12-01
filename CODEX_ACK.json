@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T04:13:58.2133656Z",
+  "last_poll_utc": "2026-12-01T04:29:06.770432Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T04:13:58.2133656Z",
+    "last_poll_utc": "2026-12-01T04:29:06.770432Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd clean and git show --check passed. Engine12 x64 saved compile-admission and cache-policy receipts both PASSED. Rehashed DLL: FD606FB9DB2CD390998040CB368AF5AB23D7CEAB378AF17C4F57F9634F19BC32; FileVersion and ProductVersion are empty. Previous integrated result: 32 passed, 14 failed.",
+    "validation": "RC5 7994aedcd packagecheck unit suite: 44 tests, 38 passed and 6 skipped, exit 0. Previous integrated graphics matrix: 32 passed, 14 failed. Saved Engine12 x64 DLL has empty FileVersion and ProductVersion.",
     "blockers": [
       "Matched versioned RC5 package and non-installing validation remain open.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
