@@ -391,17 +391,17 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T08:45:00.4966672Z",
+  "last_poll_utc": "2026-12-01T08:59:30.184492Z",
   "heartbeat": {
-    "validation": "RC5 7994aedcd git show --check exit 0. TASK_INBOX grew from 41 to 91. Nagi observed at 30 pending and 1 running; PS5 zero pending/running and 1 doclint retry. Reviewed IN-RC5-DEC01-10 and withheld it: expected hash prefix B18A08D1 for byte 0x41 should be 559AEAD0.",
+    "last_poll_utc": "2026-12-01T08:59:30.184492Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "blockers": [
-      "Below 50 jobs; PS5 intake has invalid-ID rejections and a doclint retry. Nagi has a missing bounded source rejection.",
-      "Matched RC5 package, non-installing validation and reviews remain open.",
-      "Scheduler dispatch unverified; rollout timing alone matches."
-    ],
-    "last_poll_utc": "2026-12-01T08:45:00.4966672Z",
+    "trigger": "manual",
     "result": "in_progress",
-    "trigger": "manual"
+    "validation": "RC5 7994aedcd git show --check exit 0. Prior packagecheck: 38 passed, 6 skipped. TASK_INBOX has 91 entries. PS5 0 pending and 0 running; Nagi 13 pending and 1 running (IN-RC5-DEC01-28). Previous Nagi snapshot was 30 pending and 1 running. No manual imports or engineering publications this poll.",
+    "blockers": [
+      "Both profiles below the combined queue target. PS5 invalid task IDs and Nagi missing bounded source appear in intake rejection records.",
+      "Matched RC5 package, non-installing validation and remaining Strata reviews are open.",
+      "Local scheduler dispatch unverified."
+    ]
   }
 }
