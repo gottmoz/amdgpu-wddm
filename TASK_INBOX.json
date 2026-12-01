@@ -1582,6 +1582,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec01-rc5-nagi-buildinfo-commit.md"
       ]
+    },
+    {
+      "id": "IN-DEC01-RC5-ps5-context-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_absent_explicit_mapping_or_helper_disables_reuse. Identify whether both missing-input cases independently exercise the refusal and whether this fixture covers missing package payloads. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-rc5-ps5-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC01-RC5-nagi-context-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_same_size_same_mtime_content_replacement_changes_identity. Identify the unchanged attributes and the changed assertion, and say whether it checks package artifact identity. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-rc5-nagi-context-control.md"
+      ]
     }
   ]
 }
