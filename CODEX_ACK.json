@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T00:30:10.1594022Z",
+  "last_poll_utc": "2026-12-01T00:44:06.8897183Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T00:30:10.1594022Z",
-    "validation": "ADL x86 release tester.39 at 0b80967d2: explicit AGS and ADL include paths enabled exit 0. 3447 checks, zero failures, 43 exports, cdecl and dependency gates passed. DLL SHA256 E28581645CDB99A5BA3F07E71B19862F904DADC5F85B76E7BA8AC7FF509EE71A. Saved integrated baseline: 32 passed, 14 failed.",
-    "result": "in_progress",
-    "trigger": "manual",
+    "last_poll_utc": "2026-12-01T00:44:06.8897183Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
+    "trigger": "manual",
+    "result": "in_progress",
+    "validation": "Revalidated ADL x86 artifact SHA256, exact source 0b80967d2 and saved 3447 checks / 43 exports. Failure matrix confirms four ADL variants originally failed to locate amd_ags.h. The x86 release receipt uses explicit SDK paths. Latest integrated result remains 32 passed / 14 failed.",
     "blockers": [
       "Integrated RC5 rerun and package validation pending. Ledger manifest CLI and ancestry, RADV invocation, and SPIRV-Cross checkout remain open.",
       "Strata reviews and pilots pending. No local scheduler dispatch proof."
