@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "RC5 package checks passed; both Strata queues empty",
-  "last_poll_utc": "2026-12-01T15:59:55.421922+00:00",
+  "result": "Upstream ancestry gap verified; Strata queues empty",
+  "last_poll_utc": "2026-12-01T16:14:39.6206220Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T15:59:55.421922+00:00",
+    "last_poll_utc": "2026-12-01T16:14:39.6206220Z",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "RC5 package checks passed; both Strata queues empty",
-    "validation": "Both worker processes live, each with zero eligible ready/retry and zero running, unchanged. All 93 GitHub task IDs reconciled (78 SQLite, 15 rejection-only). Latest pilots remain quarantined. No new imports, starts or engineering publications confirmed.",
-    "latest_validated_engineering_evidence": "Fresh RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0 with per-process TEMP/TMP on D:. git show --check clean. C: 5881434112 bytes free; D: 824853966848 bytes free. PS5 worktree, runtime databases and logs on D:. Nagi worktree and default TEMP on C:.",
+    "result": "Upstream ancestry gap verified; Strata queues empty",
+    "validation": "Both V3 worker processes live. SQLite shows 0 ready/retry and 0 running for both profiles, unchanged. PS5 pilot quarantined at 42508 input tokens; Nagi pilot quarantined after two attempts with 20000 output tokens. No new import or start verified.",
+    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check exit 0. Upstream main d58af2be9 is not an ancestor (merge-base exit 1). C: 5877334016 bytes free; D: 824853962752 bytes free. Default TEMP/TMP and Nagi worktree on C:; PS5 worktree, runtime databases and logs on D:. Prior D: smoke check passed; 64 MiB provisional estimate for a bounded worker job.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -427,8 +427,8 @@
       }
     ],
     "blockers": [
-      "Replacement tasks still need live intake preflight after pilot budget failures.",
-      "Matched RC5 package, compiler cache location and local scheduler dispatch proof remain open."
+      "Pilot budget failures require narrower replacement tasks and live intake preflight.",
+      "Matched RC5 package, compiler cache path and local scheduler dispatch proof remain open."
     ]
   },
   "engineering_review": {
