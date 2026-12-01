@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T03:29:07.6927625Z",
+  "last_poll_utc": "2026-12-01T03:44:05.9758129Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T03:29:07.6927625Z",
+    "last_poll_utc": "2026-12-01T03:44:05.9758129Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Rehashed Engine12 x64 DLL at pinned 6e3e7afa build. SHA256 FD606FB9DB2CD390998040CB368AF5AB23D7CEAB378AF17C4F57F9634F19BC32 matches receipt, Windows file metadata has no FileVersion, and saved cache policy and compile admission logs report PASSED. The package version checker requires package top, version, sources and INF. Saved integrated RC5 baseline remains 32 passed and 14 failed.",
+    "validation": "Engine12 pin 6e3e7af has all eight recursive submodules checked out at their recorded commits. Prior x64 DLL hash matched its receipt; FileVersion was missing. RC5 integration HEAD is 7994aedcd. Saved integrated baseline was 32 passed and 14 failed.",
     "blockers": [
-      "Matched versioned RC5 build and non-installing package validation remain open.",
+      "Matched versioned RC5 package and non-installing validation remain open.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
     ]
   }
