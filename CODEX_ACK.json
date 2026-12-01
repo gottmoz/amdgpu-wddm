@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "Disk headroom restored; Strata pilots quarantined",
-  "last_poll_utc": "2026-12-01T15:30:09.3652267+00:00",
+  "result": "Disk headroom verified; both Strata queues empty",
+  "last_poll_utc": "2026-12-01T15:44:48.3906603Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T15:30:09.3652267+00:00",
+    "last_poll_utc": "2026-12-01T15:44:48.3906603Z",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "Disk headroom restored; Strata pilots quarantined",
-    "validation": "Both Strata V3 workers alive, each unchanged at 0 eligible ready/retry and 0 running. 93/93 inbox IDs reconciled: 78 SQLite, 15 rejection-only. No imports, starts or engineering publications confirmed in this poll. Latest PS5 pilot quarantined at 42508 input tokens; Nagi verifier pilot quarantined at 20000 output tokens.",
-    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check clean; fresh packagecheck 38 passed, 6 skipped, exit 0 with isolated D: TEMP/TMP. C: 5881909248 free bytes; D: 824854016000. PS5 worktree moved to D:; Nagi worktree on C:. Default TEMP on C:, TMP empty in poll shell; SQLite and logs on D:. C: exceeds prior 64 MiB estimate for a bounded worker job.",
+    "result": "Disk headroom verified; both Strata queues empty",
+    "validation": "Both Strata V3 workers alive. PS5 and Nagi both 0 eligible ready/retry and 0 running, unchanged. 93/93 intake IDs reconciled (78 SQLite and 15 rejection-only). Latest PS5 and Nagi pilots remain quarantined after input and output budget exhaustion respectively. No imports, starts or engineering publications confirmed.",
+    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check clean. Previous isolated D: packagecheck 38 passed, 6 skipped. C: 5883420672 free bytes, D: 824854020096 free bytes. PS5 worktree, runtime SQLite and logs on D:. Nagi worktree and default TEMP on C:.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -427,8 +427,8 @@
       }
     ],
     "blockers": [
-      "Compiler-cache backing and full package build space need verification. Matched RC5 package remains open.",
-      "Refill deferred after quarantined pilots; need narrower preflighted tasks. Local scheduler dispatch proof remains open."
+      "No refill confirmed. Narrow replacement tasks still need preflight following the pilot budget failures.",
+      "Compiler cache location, matched RC5 package, remaining output review, and local scheduler dispatch proof remain open."
     ]
   },
   "engineering_review": {
