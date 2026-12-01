@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T07:29:31.127273Z",
+  "last_poll_utc": "2026-12-01T07:45:01.8602793Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T07:29:31.127273Z",
+    "last_poll_utc": "2026-12-01T07:45:01.8602793Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Saved integrated RC5 baseline: 32 passed, 14 failed. ps5 live=True, running=0, ready=0; nagi live=True, running=0, ready=0. 41/41 inbox IDs reconciled. Zero imports, runs initiated or engineering publications.",
+    "validation": "Both V3 workers live, each ready=0 and running=0. All 41 GitHub task IDs reconcile to local records. Six Dec01 inbox tasks report done. Nagi ledger fixture note at 7b669ea274e824a96f41317d58fc3801b82b6cbb checked against pinned source: caller AST assertions do not run the ledger CLI. RC5 7994aedcd clean, git show --check exit 0. No imports, launches or engineering publishes initiated this poll.",
     "blockers": [
-      "No fresh eligible inbox jobs.",
-      "Matched versioned RC5 package, non-installing validation and pending Strata reviews remain open.",
+      "No fresh eligible GitHub task IDs. Five Dec01 output paths have no commit on their approved branches and require review.",
+      "Matched RC5 package and ledger CLI integration remain open.",
       "Local scheduler dispatch unverified."
     ]
   }
