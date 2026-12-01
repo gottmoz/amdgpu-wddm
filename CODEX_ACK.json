@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T10:14:29.9174000Z",
+  "last_poll_utc": "2026-12-01T10:29:20.4101900Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T10:14:29.9174000Z",
+    "last_poll_utc": "2026-12-01T10:29:20.4101900Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Fresh RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check passed. Saved integrated matrix: 32 passed, 14 failed. ps5 PID 40256 live=True ready/retry=0 running=0; nagi PID 51384 live=True ready/retry=0 running=0. 91/91 task IDs reconciled. Zero imports, starts or engineering publications.",
+    "validation": "Fresh RC5 packagecheck 38 passed, 6 skipped. Git show --check passed at 7994aedcd. Saved integrated matrix 32 passed, 14 failed. Both workers live, zero eligible ready or running. 91/91 inbox IDs reconciled. Zero imports, starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
