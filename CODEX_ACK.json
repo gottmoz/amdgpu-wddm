@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T13:29:38.002917+00:00",
+  "last_poll_utc": "2026-12-01T13:44:57.300954+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T13:29:38.002917+00:00",
+    "last_poll_utc": "2026-12-01T13:44:57.300954+00:00",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped with TEMP/TMP on D:. git show --check clean. Prior integrated matrix: 32 passed, 14 failed. Both live profiles remain at 0 ready and 0 running. 93/93 inbox IDs reconciled, 21 with rejection records. Zero confirmed new imports, starts or engineering publications.",
+    "validation": "RC5 7994aedcd matches the GitHub commit, clean worktree and git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed. SQLite: Nagi 0 ready, 1 recorded running with no fresh activity confirmed; PS5 0 ready, 0 running. 78 of 93 GitHub IDs present in SQLite; prior rejection export counted 21 IDs. No confirmed new import, start or publication.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,12 +411,11 @@
       }
     ],
     "blockers": [
-      "Both queues empty. No refill validated this poll.",
-      "Matched RC5 package and outstanding reviews remain open.",
-      "Local scheduler dispatch unverified.",
-      "C: has no free space."
+      "Neither profile has an eligible ready job. C: had less than 1 MiB free and queue/rejection JSON exports disappeared during the poll. Refill and fresh start unverified.",
+      "Matched RC5 package pending.",
+      "Local scheduler dispatch unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped with TEMP/TMP on D:. git show --check clean. Prior integrated matrix: 32 passed, 14 failed."
+    "latest_validated_engineering_evidence": "RC5 7994aedcd matches the GitHub commit, clean worktree and git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
