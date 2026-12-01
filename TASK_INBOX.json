@@ -1558,6 +1558,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec01-rc5-nagi-receipt-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC01-RC5-ps5-buildinfo-hash",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "RC5 BUILDINFO hash negative control for release provenance. Read only lines 462-489 of the listed source. From tools/packagecheck run python -B -m unittest -q test_packagecheck.BuildInfoTests.test_sidecar_hash_mismatch, if supported by the worker. Write up to four sentences citing the exact fixture mutation and expected error, with the exit code if run or exact execution blocker. Only write the designated note.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-rc5-ps5-buildinfo-hash.md"
+      ]
+    },
+    {
+      "id": "IN-DEC01-RC5-nagi-buildinfo-commit",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "RC5 BUILDINFO commit negative control for release provenance. Read only lines 462-489 of the listed source. From tools/packagecheck run python -B -m unittest -q test_packagecheck.BuildInfoTests.test_sidecar_commit_mismatch, if supported by the worker. Write up to four sentences citing the exact fixture mutation and expected error, with the exit code if run or exact execution blocker. Only write the designated note.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-rc5-nagi-buildinfo-commit.md"
+      ]
     }
   ]
 }
