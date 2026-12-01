@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; RC5 published commit verified; both queues idle",
-  "last_poll_utc": "2026-12-01T18:44:56.978156+00:00",
+  "result": "SUP-017 unchanged; RC5 packagecheck suite passed; both queues idle",
+  "last_poll_utc": "2026-12-01T18:59:51.163751+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T18:44:56.978156+00:00",
+    "last_poll_utc": "2026-12-01T18:59:51.163751+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; RC5 published commit verified; both queues idle",
-    "validation": "git show --check passed for published RC5 tip; prior poll recorded four passing PE tests. Queue states {'ps5': {'pending': 0, 'retry': 0, 'running': 0}, 'nagi': {'pending': 0, 'retry': 0, 'running': 0}}. 93/93 intake IDs reconciled (78 SQLite, 15 rejection-only). No new imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb verified at GitHub branch tip. C: 8830296064 free bytes; D: 808929464320 free bytes.",
+    "result": "SUP-017 unchanged; RC5 packagecheck suite passed; both queues idle",
+    "validation": "Packagecheck unit suite: 38 passed, 6 skipped. PS5 and Nagi both 0 ready/retry and 0 running, unchanged. All 93 intake IDs reconciled: 78 in SQLite, 15 rejection-only. No pending review_queue rows, new imports or starts observed.",
+    "latest_validated_engineering_evidence": "Remote RC5 tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb; git show --check passed. Free bytes C: 8828096512, D: 808922103808.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,8 +431,8 @@
       }
     ],
     "blockers": [
-      "Both queues empty; no preflighted refill submitted this poll.",
-      "Matched RC5 package pending.",
+      "Both queues empty; no preflighted refill submitted.",
+      "Matched RC5 package pending. Saved hosted RADV receipt differs from the release manifest in size and SHA256.",
       "Local TaskScheduler Operational log disabled; dispatch unverified."
     ]
   },
