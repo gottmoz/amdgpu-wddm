@@ -103,7 +103,8 @@ param(
     [string[]]$Variant = @(),
     # Build and run the named meson test suites after the build. The script adds -Dbuild-tests=true to the
     # option set and runs meson test for each suite. A test failure fails the build.
-    [string[]]$BuildTests = @()
+    [string[]]$BuildTests = @(),
+    [switch]$CanonicalDebugPaths
 )
 # One flavour, two names: -Lab is BD-167's and -Flavour is BD-166's, and the release passes the one it knows.
 # Without this line a caller that passes one knob alone ships a release-flavour binary stamped lab, or the reverse.
@@ -150,7 +151,8 @@ $options = Add-MesonVariants $options $configsFile $Compiler $Variant
 # host machine; common.ps1 then adds the clang-cl form of the x86 calling-convention policy.
 $clangTarget = if ($Compiler -eq 'clang-cl' -and $Arch -eq 'x86') { 'i686-pc-windows-msvc' } else { '' }
 $targetSwitch = if ($clangTarget) { "/clang:--target=$clangTarget" } else { '' }
-$options = Add-ReproducibleMesonOptions $options $Source $Build -Arch $Arch -Compiler $Compiler -ClangTarget $clangTarget
+if ($CanonicalDebugPaths -and $Compiler -ne 'clang-cl') { throw '-CanonicalDebugPaths requires clang-cl' }
+$options = Add-ReproducibleMesonOptions $options $Source $Build -Arch $Arch -Compiler $Compiler -ClangTarget $clangTarget -CanonicalDebugPaths:$CanonicalDebugPaths
 
 if (-not (Test-Path -LiteralPath (Join-Path $Source 'meson.build'))) { throw "$Source is not a Mesa source tree (no meson.build)" }
 $llvmConfig = $null

@@ -436,7 +436,7 @@ function Add-MesonVariants([string[]]$Options, $ConfigsFile, [string]$Compiler, 
 # system include directory, would remove: the recipe checks the compile commands after configure
 # (Test-ClangX86Policy, used by build-vkd3d.ps1, build-mesa.ps1 and build-dxvk.ps1).
 function Add-ReproducibleMesonOptions([string[]]$Options, [string]$Source, [string]$Build, [ValidateSet('x64', 'x86')][string]$Arch = 'x64',
-                                      [ValidateSet('msvc', 'clang-cl')][string]$Compiler = 'msvc', [string]$ClangTarget = '') {
+                                      [ValidateSet('msvc', 'clang-cl')][string]$Compiler = 'msvc', [string]$ClangTarget = '', [switch]$CanonicalDebugPaths) {
     $token = 'X:\mesa-build'
     foreach ($dir in $Source, $Build) {
         if ($dir -match '\s') { throw "$dir contains white space: meson splits c_args at white space, so /d1trimfile cannot name it" }
@@ -449,7 +449,16 @@ function Add-ReproducibleMesonOptions([string[]]$Options, [string]$Source, [stri
         $prefixes = @($Source, $Build, $relative) | Select-Object -Unique
         $compile = '/Brepro' + (($prefixes | ForEach-Object { " /clang:-fmacro-prefix-map=$_=" }) -join '')
         $compile += " /clang:-fdebug-prefix-map=$Build=$token"
-        if ($relative -ne $Source) { $compile += " /clang:-fdebug-prefix-map=$relative=$Source" }
+        if ($CanonicalDebugPaths) {
+            $sourceToken = 'X:\mesa-source'
+            foreach ($prefix in @($Source, $relative) | Select-Object -Unique) {
+                $compile += " /clang:-fdebug-prefix-map=$prefix=$sourceToken"
+            }
+            # CodeView otherwise records the physical object path and full compiler command.
+            $compile += " /clang:-fdebug-compilation-dir=$token /clang:-gno-codeview-command-line /clang:-Xclang /clang:-object-file-name="
+        } elseif ($relative -ne $Source) {
+            $compile += " /clang:-fdebug-prefix-map=$relative=$Source"
+        }
     } else {
         $compile = "/Brepro /FC /d1trimfile:$Source /d1trimfile:$Build"
     }
