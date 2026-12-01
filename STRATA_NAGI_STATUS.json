@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-01T13:59:04Z",
-  "state": "idle",
-  "current_task_id": null,
-  "research_area": null,
+  "utc": "2026-12-01T14:00:07Z",
+  "state": "working",
+  "current_task_id": "IN-NAGI-SHARED-RECORD-ABI-REVIEW-SUP10",
+  "research_area": "NAGI",
   "completed_count": 5,
   "failed_count": 5,
   "tool_calls": 885,
   "input_tokens": 4846190,
   "output_tokens": 674880,
   "last_successful_validation_utc": "2026-12-01T13:57:01Z",
-  "uptime_seconds": 362928,
+  "uptime_seconds": 362991,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 27712.2,
   "idle_seconds": 320756.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 5,
   "published_commits": 17,
   "last_successful_commit": "85fb85c6ef4fa73e39aa69969930c1f7fe0286cc",
-  "next_task_id": "IN-NAGI-SHARED-RECORD-ABI-REVIEW-SUP10",
+  "next_task_id": "IN-NAGI-UMD-EXPORT-DECL-SUP11",
   "work_branch": "agent/strata-nagi"
 }
