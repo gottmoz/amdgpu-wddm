@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T03:44:05.9758129Z",
+  "last_poll_utc": "2026-12-01T03:59:14.5477908Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T03:44:05.9758129Z",
+    "last_poll_utc": "2026-12-01T03:59:14.5477908Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Engine12 pin 6e3e7af has all eight recursive submodules checked out at their recorded commits. Prior x64 DLL hash matched its receipt; FileVersion was missing. RC5 integration HEAD is 7994aedcd. Saved integrated baseline was 32 passed and 14 failed.",
+    "validation": "Rechecked RC5 7994aedcd with git show --check. Engine12 x64 compile-admission receipt says PASSED. The DLL hash remains FD606FB9DB2CD390998040CB368AF5AB23D7CEAB378AF17C4F57F9634F19BC32 and FileVersion is empty. Saved integrated matrix remains 32 passed and 14 failed.",
     "blockers": [
       "Matched versioned RC5 package and non-installing validation remain open.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
