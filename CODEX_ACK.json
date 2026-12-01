@@ -391,17 +391,17 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T06:45:00.3043759Z",
+  "last_poll_utc": "2026-12-01T06:59:21.9485603Z",
   "heartbeat": {
-    "validation": "PS5 PID 40256 and Nagi PID 51384 live. 41/41 inbox IDs reconciled with local records. No imports or engineering publications. Engine12 x64 DLL SHA256 matches prior receipt. Cache policy and compile admission receipts PASSED. Saved integrated RC5 matrix 32 passed, 14 failed.",
+    "last_poll_utc": "2026-12-01T06:59:21.9485603Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "last_poll_utc": "2026-12-01T06:45:00.3043759Z",
-    "result": "in_progress",
     "trigger": "manual",
+    "result": "in_progress",
+    "validation": "RC5 7994aedcd clean; git show --check exit 0. Both Strata V3 Python processes live. Nagi queue: 54 done, 11 quarantined; PS5: 46 done, 8 quarantined. Zero ready or running in either queue. All 41 inbox IDs reconciled. Zero imports, runs initiated or engineering publications in this poll.",
     "blockers": [
-      "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are pending.",
-      "Local scheduler dispatch proof unavailable.",
-      "No fresh eligible inbox tasks. Existing rejections include invalid IDs and missing bounded source paths."
+      "No fresh eligible inbox jobs; recorded rejections include invalid task IDs and a missing bounded source path.",
+      "Matched versioned RC5 package, non-installing validation and pending Strata reviews remain open.",
+      "Local scheduler dispatch unverified."
     ]
   }
 }
