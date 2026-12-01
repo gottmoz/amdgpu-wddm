@@ -20,7 +20,8 @@ param(
     [string]$Mesa = "$Root\ref\mesa",
     [string]$Kits = "$Root\toolchain\nuget",
     [string]$KitVersion = '10.0.26100.0',
-    [switch]$Regenerate
+    [switch]$Regenerate,
+    [switch]$RequireDeviceParity
 )
 
 $ErrorActionPreference = 'Stop'
@@ -187,12 +188,10 @@ Write-Host "bc250_caps_test.exe exit code $code"
 # through our Windows ICD needs a lab-flavour build, because a release ICD has no lookup of RADV_DEBUG
 # (BD-167).
 #
-# Its result is reported but does NOT change this script's exit code. It passes today; keeping it
-# advisory means a Mesa bump in ref\mesa, which changes which fields exist, cannot break the build
-# for everyone working on the driver. Read the summary - it is the only check here that compares
-# against the device.
+# The device comparison is advisory by default. RequireDeviceParity makes it a gate.
 $radv = Join-Path $repo 'evidence\linux\2026-09-21-E14-vulkan-compute-reference\radv-info.txt'
 $compare = Join-Path $here 'compare_radv_info.py'
+$comparisonExit = $null
 if ((Test-Path $radv) -and (Test-Path $compare) -and (Get-Command python -ErrorAction SilentlyContinue)) {
     Write-Host ''
     Write-Host 'compare against unit A (RADV_DEBUG=info)'
@@ -200,6 +199,7 @@ if ((Test-Path $radv) -and (Test-Path $compare) -and (Get-Command python -ErrorA
     & python $compare --reference $radv --exe "$Out\bc250_caps_test.exe" |
         Select-String -Pattern '^ \d+ matched|^OK:|^FAIL:|^OPEN:|^ MISMATCH|^ ONLY' |
         ForEach-Object { Write-Host "  $($_.Line)" }
+    $comparisonExit = $LASTEXITCODE
     Write-Host ''
     Write-Host "  full report: python $compare"
 } elseif (-not (Test-Path $radv)) {
@@ -207,4 +207,9 @@ if ((Test-Path $radv) -and (Test-Path $compare) -and (Get-Command python -ErrorA
     Write-Host "  (no device comparison: $radv not found)"
 }
 
-exit $code
+if ($code -ne 0) { exit $code }
+if ($RequireDeviceParity) {
+    if ($null -eq $comparisonExit) { throw "Required device comparison could not run" }
+    exit $comparisonExit
+}
+exit 0
