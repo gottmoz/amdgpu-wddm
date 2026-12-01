@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; four published RC5 PE regression tests pass",
-  "last_poll_utc": "2026-12-01T18:30:50.5006921Z",
+  "result": "SUP-017 unchanged; RC5 published commit verified; both queues idle",
+  "last_poll_utc": "2026-12-01T18:44:56.978156+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T18:30:50.5006921Z",
+    "last_poll_utc": "2026-12-01T18:44:56.978156+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; four published RC5 PE regression tests pass",
-    "validation": "6bcdc1663: 4 PE identity regression tests passed; git show --check passed. Both V3 workers alive, each 0 ready/retry and 0 running, unchanged. No imports or starts observed.",
-    "latest_validated_engineering_evidence": "Published RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb validated. Free bytes C: 8830631936; D: 808929599488.",
+    "result": "SUP-017 unchanged; RC5 published commit verified; both queues idle",
+    "validation": "git show --check passed for published RC5 tip; prior poll recorded four passing PE tests. Queue states {'ps5': {'pending': 0, 'retry': 0, 'running': 0}, 'nagi': {'pending': 0, 'retry': 0, 'running': 0}}. 93/93 intake IDs reconciled (78 SQLite, 15 rejection-only). No new imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb verified at GitHub branch tip. C: 8830296064 free bytes; D: 808929464320 free bytes.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -424,12 +424,16 @@
         "commit": "8fb8fde90714644d1c99ef6f50e6117e7b5c5036",
         "branch": "research/ps5-firmware",
         "task": "IN-RC5-DEC01-50"
+      },
+      {
+        "commit": "6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb",
+        "branch": "dev/upstream-nagi-rc5-integration"
       }
     ],
     "blockers": [
-      "Both queues empty; no validated refill submitted.",
+      "Both queues empty; no preflighted refill submitted this poll.",
       "Matched RC5 package pending.",
-      "Local TaskScheduler Operational log disabled; launch unverified."
+      "Local TaskScheduler Operational log disabled; dispatch unverified."
     ]
   },
   "engineering_review": {
