@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T09:15:06.069766Z",
+  "last_poll_utc": "2026-12-01T09:29:24.6409386Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T09:15:06.069766Z",
+    "last_poll_utc": "2026-12-01T09:29:24.6409386Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd git show --check passed. Fresh packagecheck: 38 passed, 6 skipped. Prior integrated RC5 32 passed, 14 failed. Both workers live, zero ready/running versus previous Nagi 13 pending and 1 running. All 91 inbox IDs reconciled. Checkpoints confirm RC5-41 and RC5-50 completed. Both reviewed against source and doclint clean; RC5-41 fixture executed.",
+    "validation": "Fresh RC5 7994aedcd git show --check passed. Packagecheck: 38 passed, 6 skipped. Saved integrated RC5 matrix: 32 passed, 14 failed. PS5 and Nagi processes alive, each 0 ready and 0 running, unchanged from prior poll. All 91 inbox IDs matched local intake, queue or rejection records. Previously validated engineering commits carried forward.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,8 +411,8 @@
       }
     ],
     "blockers": [
-      "Combined queue target 50 unmet. All 91 tasks already accounted for; no imports or post-refill starts. Intake records include invalid IDs and missing bounded sources.",
-      "Matched RC5 package, non-installing validation and remaining reviews are open.",
+      "Queue target 50 unmet. No unmatched inbox IDs, imports, or post-refill starts. Intake rejections include invalid IDs and missing bounded source files.",
+      "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
       "Local scheduler dispatch unverified."
     ]
   }
