@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; 2 prior Strata imports and 2 prior starts confirmed; zero new imports or starts",
-  "last_poll_utc": "2026-12-01T23:14:14.368043+00:00",
+  "result": "SUP-017 unchanged; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-01T23:29:03.967071+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T23:14:14.368043+00:00",
+    "last_poll_utc": "2026-12-01T23:29:03.967071+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; 2 prior Strata imports and 2 prior starts confirmed; zero new imports or starts",
+    "result": "SUP-017 unchanged; zero new imports or starts observed",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Verified four canonical artifact hashes: RADV pair identical, Zink pair differs; existing PE comparison reports 20 differing linker-identity bytes and zero outside that scope. Both prior context tests passed independently and both package gate preflights passed. Prior worker notes checked against fixtures; no code publication this poll. Free bytes C: 12419764224, D: 806620209152.",
+    "latest_validated_engineering_evidence": "RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Prior validation recorded four canonical artifact hashes: RADV pair identical, Zink pair differs; existing PE comparison reports 20 differing linker-identity bytes and zero outside that scope. Both prior context tests passed independently and both package gate preflights passed. Prior worker notes checked against fixtures; no code publication. Free bytes C: 12416204800, D: 806620209152.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -434,7 +434,7 @@
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling.",
-      "Both RC5 package jobs quarantined after two HTTP 503 attempts each. Refill deferred pending backend recovery."
+      "Both previous package-gate jobs remain quarantined after HTTP 503. Refill deferred pending inference recovery."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
