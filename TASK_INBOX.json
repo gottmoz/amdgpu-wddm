@@ -766,6 +766,84 @@
           "docs/research/strata/ps5-entry-map-code-review.md"
         ]
       ]
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-elf-file-bounds.md"
+      ],
+      "objective": "Identify one stated file-range rule that deserves a synthetic boundary fixture. Name the exact boundary values and expected dispositions. Use only the listed report. Write at most six short sentences. Use plain ASCII punctuation.",
+      "area": "RE04",
+      "sources": [
+        "PS5_ELF_REJECTION_REPORT.md"
+      ],
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "id": "IN-DEC01-elf-file-bounds"
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-stable-entry-scope.md"
+      ],
+      "objective": "Identify the join fields a metadata test should use to compare stable rows. State one observable ambiguity if any. Cite exact JSON fields. Write at most six short sentences. Use plain ASCII punctuation.",
+      "area": "RE02",
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json"
+      ],
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "id": "IN-DEC01-stable-entry-scope"
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-kdata-entry-geometry.md"
+      ],
+      "objective": "Identify one recorded numeric relationship suitable for a synthetic metadata consistency check. Give one concrete matching example and an expected failing fixture. Write at most six short sentences. Use plain ASCII punctuation.",
+      "area": "RE03",
+      "sources": [
+        "PS5_KDATA_METADATA.json"
+      ],
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "id": "IN-DEC01-kdata-entry-geometry"
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-ledger-argv.md"
+      ],
+      "objective": "Trace the exact argument order in the ledger wrapper. Identify the smallest wrapper-side fixture that would catch loss of the manifest argument. Write at most six short sentences. Use plain ASCII punctuation.",
+      "area": "NAGI",
+      "sources": [
+        "tools/release/LedgerGate.psm1"
+      ],
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "id": "IN-DEC01-ledger-argv"
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-ledger-fixture-coverage.md"
+      ],
+      "objective": "List the manifest forwarding cases actually asserted by the fixture. Identify one missing assertion if supported by the source. Write at most six short sentences. Use plain ASCII punctuation.",
+      "area": "NAGI",
+      "sources": [
+        "tools/release/test-ledger-call.ps1"
+      ],
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "id": "IN-DEC01-ledger-fixture-coverage"
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-version-empty-admission.md"
+      ],
+      "objective": "Trace how an empty version value is classified. Identify the function and one focused host-test case for the RC5 version admission gate. Write at most six short sentences. Use plain ASCII punctuation.",
+      "area": "NAGI",
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ],
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "id": "IN-DEC01-version-empty-admission"
     }
   ]
 }
