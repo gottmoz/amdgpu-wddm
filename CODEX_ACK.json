@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; reviewed two completed Strata notes",
-  "last_poll_utc": "2026-12-01T20:00:05.857293+00:00",
+  "result": "SUP-017 unchanged; 2 Strata imports and 2 starts confirmed",
+  "last_poll_utc": "2026-12-01T20:15:05.205598+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T20:00:05.857293+00:00",
+    "last_poll_utc": "2026-12-01T20:15:05.205598+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; reviewed two completed Strata notes",
-    "validation": "{'ps5': {'ready': 0, 'running': 0, 'review': 0}, 'nagi': {'ready': 0, 'running': 0, 'review': 0}}; 80 SQLite, 15 rejection-only, 0 unresolved. Prior two pilots done, both notes source-checked; zero new imports or starts.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663: git show --check clean; packagecheck 38 passed, 6 skipped; PE comparator 4 passed. Canonical local receipt: separated Zink differs in four linker identity fields; sibling-layout pairs match.",
+    "result": "SUP-017 unchanged; 2 Strata imports and 2 starts confirmed",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-ps5-buildinfo-hash done, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC01-RC5-nagi-buildinfo-commit running, start log=True. Intake: 82 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Both exact-worker BUILDINFO unittest negative controls passed (one hash and one commit). TEMP and TMP resolve to D:/Temp. Free bytes C: 9243672576, D: 806694133760.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,11 +431,10 @@
       }
     ],
     "blockers": [
-      "Both ready queues empty; no preflighted refill published this poll.",
-      "Matched RC5 package pending; full plan lacks pinned TheRock and history workspace inputs.",
-      "TaskScheduler Operational log disabled; dispatch unverified."
+      "Matched RC5 package pending. Pinned TheRock and history payload paths for release and lab ROCm rows remain missing.",
+      "Local TaskScheduler Operational log disabled; dispatch unverified."
     ],
-    "intake_commit": "c20e3b294c3caa6c85b3fbf9043cf1596355dbcd"
+    "intake_commit": "d63a67be62a849562f076044615e90a6615fa7ad"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
