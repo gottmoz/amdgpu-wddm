@@ -406,14 +406,14 @@
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
   "result": "SUP-017 unchanged; both Strata workers idle",
-  "last_poll_utc": "2026-12-01T19:14:56.9505670+00:00",
+  "last_poll_utc": "2026-12-01T19:29:32.9377515Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T19:14:56.9505670+00:00",
+    "last_poll_utc": "2026-12-01T19:29:32.9377515Z",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
     "result": "SUP-017 unchanged; both Strata workers idle",
-    "validation": "Both worker PIDs live. Nagi and PS5 each 0 ready/retry, 0 running, unchanged. PS5 review rows both published; Nagi has none. All 93 remote IDs reconciled: 78 SQLite, 15 rejection-only. No imports or starts observed.",
-    "latest_validated_engineering_evidence": "Remote RC5 tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb; local git show --check exit 0. Free bytes C: 8826617856, D: 808914747392.",
+    "validation": "Both worker PIDs alive. PS5 and Nagi unchanged at 0 ready/retry and 0 running, with 0 pending reviews. GitHub intake: 78 SQLite, 15 rejection-only, 0 unresolved. No new imports or starts observed.",
+    "latest_validated_engineering_evidence": "Remote RC5 tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed local git show --check. Free bytes C: 8858923008, D: 808907386880.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
