@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T07:14:19.442294Z",
+  "last_poll_utc": "2026-12-01T07:29:31.127273Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T07:14:19.442294Z",
+    "last_poll_utc": "2026-12-01T07:29:31.127273Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Saved integrated RC5 baseline: 32 passed, 14 failed. Both Strata V3 workers live, zero running or ready. 41/41 inbox IDs reconciled. Zero imports, runs initiated or engineering publications.",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Saved integrated RC5 baseline: 32 passed, 14 failed. ps5 live=True, running=0, ready=0; nagi live=True, running=0, ready=0. 41/41 inbox IDs reconciled. Zero imports, runs initiated or engineering publications.",
     "blockers": [
       "No fresh eligible inbox jobs.",
       "Matched versioned RC5 package, non-installing validation and pending Strata reviews remain open.",
