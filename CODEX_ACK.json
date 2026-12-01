@@ -390,14 +390,14 @@
   ],
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
-  "result": "in_progress",
-  "last_poll_utc": "2026-12-01T11:29:24.6832715Z",
+  "result": "SUP-015 remains open",
+  "last_poll_utc": "2026-12-01T11:44:47.0783121Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T11:29:24.6832715Z",
+    "last_poll_utc": "2026-12-01T11:44:47.0783121Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "in_progress",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed. Both workers live with zero ready/running, unchanged. 87/91 intake IDs reconciled. Zero imports, starts and new engineering publications.",
+    "result": "SUP-015 remains open",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Prior integrated matrix: 32 passed, 14 failed. ps5 live=True ready/retry=0 running=0, nagi live=True ready/retry=0 running=0. 91/91 inbox IDs reconciled. Zero confirmed new imports, starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,10 +411,11 @@
       }
     ],
     "blockers": [
-      "Both queues empty. Latest PS5 rejection: invalid task ID. Latest Nagi rejection: source path must be an existing bounded text file.",
+      "Queue refill and worker starts remain unverified. Recent intake rejections include invalid task IDs and a missing bounded source path.",
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
-      "Local scheduler dispatch unverified. Worker processes date to Nov 30 and Windows task search found no matching entry."
-    ]
+      "Local scheduler dispatch remains unverified."
+    ],
+    "latest_validated_engineering_evidence": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Prior integrated matrix: 32 passed, 14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
