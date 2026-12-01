@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; 2 Strata imports and 2 starts confirmed",
-  "last_poll_utc": "2026-12-01T21:15:18.911347+00:00",
+  "result": "SUP-017 unchanged; no new imports or starts observed; both prior package-gate jobs quarantined",
+  "last_poll_utc": "2026-12-01T21:29:17.938015+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T21:15:18.911347+00:00",
+    "last_poll_utc": "2026-12-01T21:29:17.938015+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; 2 Strata imports and 2 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate retry_scheduled, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate retry_scheduled, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Verified four canonical artifact hashes: RADV pair identical, Zink pair differs; existing PE comparison reports 20 differing linker-identity bytes and zero outside that scope. Both prior context tests passed independently and both package gate preflights passed. Prior worker notes checked against fixtures; no code publication. Free bytes C: 9251344384, D: 806672097280.",
+    "result": "SUP-017 unchanged; no new imports or starts observed; both prior package-gate jobs quarantined",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed fresh git show --check. Prior packagecheck: 38 passed, 6 skipped. No engineering publication this poll. Free bytes C: 9248821248, D: 806664740864.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -434,7 +434,7 @@
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling.",
-      "Both package gate first attempts returned HTTP 503. Check worker retry states in validation."
+      "Both package-gate jobs exhausted two attempts with HTTP 503 recorded in SQLite. Refill deferred while the worker service failure remains unresolved."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
