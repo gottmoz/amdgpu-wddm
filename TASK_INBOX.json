@@ -844,6 +844,19 @@
       "branch": "agent/strata-nagi",
       "task_type": "NAGI",
       "id": "IN-DEC01-version-empty-admission"
+    },
+    {
+      "allowed_writes": [
+        "docs/research/strata/dec01-ledger-caller-path.md"
+      ],
+      "branch": "agent/strata-nagi",
+      "area": "NAGI",
+      "sources": [
+        "tools/release/build-release.ps1"
+      ],
+      "task_type": "NAGI",
+      "objective": "Inspect only the ledger call near line 197. Record the manifest argument and the behavior after a nonzero checker exit. Cite line numbers. Write at most six short sentences. Use plain ASCII punctuation.",
+      "id": "IN-DEC01-ledger-caller-path"
     }
   ]
 }
