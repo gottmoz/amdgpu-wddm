@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T13:14:46.191966+00:00",
+  "last_poll_utc": "2026-12-01T13:29:38.002917+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T13:14:46.191966+00:00",
+    "last_poll_utc": "2026-12-01T13:29:38.002917+00:00",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd git show --check clean. Packagecheck: 38 passed, 6 skipped, exit 0 with TEMP/TMP on D:. C: had zero free bytes and the initial run failed creating fixtures. Prior integrated matrix: 32 passed, 14 failed. PS5 and Nagi live, each 0 ready/0 running, unchanged. 93/93 intake IDs reconciled, 21 with rejection records. Zero confirmed new imports, launches or engineering publications.",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped with TEMP/TMP on D:. git show --check clean. Prior integrated matrix: 32 passed, 14 failed. Both live profiles remain at 0 ready and 0 running. 93/93 inbox IDs reconciled, 21 with rejection records. Zero confirmed new imports, starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,11 +411,12 @@
       }
     ],
     "blockers": [
-      "Both queues empty; matched RC5 package, refill and outstanding reviews remain open.",
+      "Both queues empty. No refill validated this poll.",
+      "Matched RC5 package and outstanding reviews remain open.",
       "Local scheduler dispatch unverified.",
       "C: has no free space."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check clean. Packagecheck: 38 passed, 6 skipped, exit 0 with TEMP/TMP on D:. C: had zero free bytes and the initial run failed creating fixtures. Prior integrated matrix: 32 passed, 14 failed."
+    "latest_validated_engineering_evidence": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped with TEMP/TMP on D:. git show --check clean. Prior integrated matrix: 32 passed, 14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
