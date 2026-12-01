@@ -391,17 +391,17 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T06:15:12.6185414Z",
+  "last_poll_utc": "2026-12-01T06:29:35.4821773Z",
   "heartbeat": {
+    "validation": "ps5 PID 40256, 0 running, 0 ready. nagi PID 51384, 0 running, 0 ready. 26/41 inbox IDs matched local records. Zero imports or engineering publications. Engine12 x64 DLL hash verified=True. Saved integrated RC5 matrix 32 passed, 14 failed.",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
+    "last_poll_utc": "2026-12-01T06:29:35.4821773Z",
     "result": "in_progress",
-    "validation": "ps5 worker alive=True, 0 running, 0 ready. nagi worker alive=True, 0 running, 0 ready. 41/41 inbox IDs already recorded. Zero imports or engineering publications. Engine12 x64 DLL hash verified=True, saved cache policy and compile admission receipts PASSED. Integrated RC5 baseline 32 passed, 14 failed.",
     "trigger": "manual",
     "blockers": [
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are pending.",
-      "No fresh deduplicated inbox tasks.",
-      "Local scheduler dispatch proof unavailable."
-    ],
-    "last_poll_utc": "2026-12-01T06:15:12.6185414Z",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130"
+      "Local scheduler dispatch proof unavailable.",
+      "15 inbox IDs require further intake reconciliation."
+    ]
   }
 }
