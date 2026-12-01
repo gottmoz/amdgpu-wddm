@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "Instruction unchanged; RC5 checks and PS5 synthetic boundary test passed",
-  "last_poll_utc": "2026-12-01T17:15:01.684975+00:00",
+  "result": "Instruction unchanged; RC5 packagecheck passed; both workers idle",
+  "last_poll_utc": "2026-12-01T18:15:04.0211947+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T17:15:01.684975+00:00",
+    "last_poll_utc": "2026-12-01T18:15:04.0211947+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "Instruction unchanged; RC5 checks and PS5 synthetic boundary test passed",
-    "validation": "PS5 PID 48336 and Nagi PID 43624 alive. Each 0 ready/retry and 0 running, unchanged. All 93 remote intake IDs reconciled (78 SQLite, 15 rejection-only). Zero confirmed imports, starts or engineering publications.",
-    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check clean; packagecheck source clean and fresh suite 38 passed, 6 skipped. PS5 lower-bound parity passed one independent synthetic test; its imported fixture is absent from the PS5 publication baseline.",
+    "result": "Instruction unchanged; RC5 packagecheck passed; both workers idle",
+    "validation": "PS5 PID 48336 and Nagi PID 43624 live; both remain 0 ready/retry and 0 running. All 93 remote intake IDs reconciled: 78 SQLite, 15 rejection-only. No new imports, starts or engineering publications confirmed.",
+    "latest_validated_engineering_evidence": "RC5 integration 7994aedcd git show --check clean. Fresh unittest packagecheck: 38 passed, 6 skipped, exit 0. Free bytes C: 9128316928; D: 808936890368.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -427,8 +427,8 @@
       }
     ],
     "blockers": [
-      "Both queues empty; no fresh eligible GitHub intake. PS5 fixture dependency and rejected Nagi DDI pilot need baseline review before publication or retry.",
-      "Matched RC5 package, strict caps differences, compiler cache location and scheduler dispatch proof remain open."
+      "Both queues empty; no fresh eligible GitHub intake or validated refill in this poll.",
+      "Matched RC5 package and local scheduler launch evidence remain open."
     ]
   },
   "engineering_review": {
