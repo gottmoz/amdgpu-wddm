@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T06:59:21.9485603Z",
+  "last_poll_utc": "2026-12-01T07:14:19.442294Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T06:59:21.9485603Z",
+    "last_poll_utc": "2026-12-01T07:14:19.442294Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd clean; git show --check exit 0. Both Strata V3 Python processes live. Nagi queue: 54 done, 11 quarantined; PS5: 46 done, 8 quarantined. Zero ready or running in either queue. All 41 inbox IDs reconciled. Zero imports, runs initiated or engineering publications in this poll.",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Saved integrated RC5 baseline: 32 passed, 14 failed. Both Strata V3 workers live, zero running or ready. 41/41 inbox IDs reconciled. Zero imports, runs initiated or engineering publications.",
     "blockers": [
-      "No fresh eligible inbox jobs; recorded rejections include invalid task IDs and a missing bounded source path.",
+      "No fresh eligible inbox jobs.",
       "Matched versioned RC5 package, non-installing validation and pending Strata reviews remain open.",
       "Local scheduler dispatch unverified."
     ]
