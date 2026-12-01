@@ -415,5 +415,19 @@
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
       "Local scheduler dispatch unverified. Worker processes date to Nov 30 and Windows task search found no matching entry."
     ]
+  },
+  "engineering_review": {
+    "utc": "2026-12-01T11:20:31.5664240Z",
+    "ps5_reviewed": 21,
+    "nagi_reviewed": 39,
+    "integrated_test_commit": "4645283a6e9045c0dd6121ebe18bb4ae24e17ec9",
+    "ps5_test_count": 46,
+    "nagi_code_hold": "Source-version draft fails focused suite, one fixture error in 12 tests",
+    "worker_tasks": [
+      "STEER-PS5-ENTRY-WINDOW-REGRESSION",
+      "STEER-NAGI-RC5-EMPTY-LANE-DIGEST"
+    ],
+    "zink_development_validation": "MSVC x64 version stamp and readback passed. SHA256 F0BB1DD549487606EC915D44DC649DB08C848A7FEEF4D8C6038BA664A5770B68 does not match the official manifest.",
+    "zink_release_probe": "Pinned Mesa and recipe commits, clang-cl 23.1.4 and release/isa variants. 628 build steps passed and version readback passed. Actual SHA256 F93EBCA80AA41B6691DEEA0096575F4328E34E6006F113042CA7AA3A815CFB4B differs from expected DA666364E76363E8086089F3B983C08FE9E479A57E06F68FFCABA59C188B6084."
   }
 }
