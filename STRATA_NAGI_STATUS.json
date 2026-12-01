@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-01T16:28:55Z",
+  "utc": "2026-12-01T16:29:57Z",
   "state": "working",
   "current_task_id": "STEER-NAGI-SUP016-DDI-REORDER",
   "research_area": "NAGI",
   "completed_count": 53,
   "failed_count": 7,
-  "tool_calls": 1012,
-  "input_tokens": 5490087,
-  "output_tokens": 794321,
+  "tool_calls": 1015,
+  "input_tokens": 5499414,
+  "output_tokens": 795884,
   "last_successful_validation_utc": "2026-12-01T14:57:41Z",
-  "uptime_seconds": 371919,
+  "uptime_seconds": 371981,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 31485.6,
   "idle_seconds": 325235.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 53,
   "published_commits": 17,
   "last_successful_commit": "85fb85c6ef4fa73e39aa69969930c1f7fe0286cc",
-  "next_task_id": "STEER-NAGI-SUP016-DDI-REORDER",
+  "next_task_id": null,
   "work_branch": "agent/strata-nagi"
 }
