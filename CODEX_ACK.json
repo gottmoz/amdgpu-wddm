@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T12:45:00.737284+00:00",
+  "last_poll_utc": "2026-12-01T13:00:01.2764112+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T12:45:00.737284+00:00",
+    "last_poll_utc": "2026-12-01T13:00:01.2764112+00:00",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd: fresh packagecheck 38 passed, 6 skipped, exit 0. git show --check clean. Prior pilot review: Nagi confirmed the pinned Mesa Gallium configure prerequisite; PS5 quarantined at 43,496 input tokens. Both worker processes alive, ready/running remain 0/0 each. Intake 93/93 matched, 21 have rejection records. Zero new imports, observed starts or engineering publications.",
+    "validation": "Fresh RC5 7994aedcd packagecheck: 38 passed, 6 skipped; git show --check clean. Existing development-only Zink UMD DLL SHA256 matches its build receipt; Mesa checkout HEAD matches the recorded pin. Saved integrated matrix: 32 passed, 14 failed. PS5 and Nagi both 0 ready/0 running, unchanged. 93/93 remote IDs reconciled; 21 have rejection records. Zero new imports, observed starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,10 +411,10 @@
       }
     ],
     "blockers": [
-      "Both queues empty. PS5 pilot exhausted input budget. Paired RC5 configure, matched versioned package and outstanding reviews remain open.",
+      "Both queues empty. Matched versioned RC5 package, refill and outstanding reviews remain open.",
       "Local scheduler dispatch remains unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd: fresh packagecheck 38 passed, 6 skipped, exit 0. git show --check clean. Prior pilot review: Nagi confirmed the pinned Mesa Gallium configure prerequisite; PS5 quarantined at 43,496 input tokens."
+    "latest_validated_engineering_evidence": "Fresh RC5 7994aedcd packagecheck: 38 passed, 6 skipped; git show --check clean. Existing development-only Zink UMD DLL SHA256 matches its build receipt; Mesa checkout HEAD matches the recorded pin. Saved integrated matrix: 32 passed, 14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
