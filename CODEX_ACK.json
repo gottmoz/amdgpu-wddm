@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T11:14:38.3896884Z",
+  "last_poll_utc": "2026-12-01T11:29:24.6832715Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T11:14:38.3896884Z",
+    "last_poll_utc": "2026-12-01T11:29:24.6832715Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed. PS5 and Nagi processes live, each with zero eligible ready or running, unchanged. All 91 inbox IDs reconciled with local queues and rejections. Zero imports, starts and new engineering publications.",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed. Both workers live with zero ready/running, unchanged. 87/91 intake IDs reconciled. Zero imports, starts and new engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,13 +411,13 @@
       }
     ],
     "blockers": [
-      "Queue target 50 unmet. All 91 inbox IDs already recorded. Latest sampled PS5 rejection: invalid ID. Latest sampled Nagi rejection: source must be an existing bounded text file.",
+      "Both queues empty. Latest PS5 rejection: invalid task ID. Latest Nagi rejection: source path must be an existing bounded text file.",
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
       "Local scheduler dispatch unverified. Worker processes date to Nov 30 and Windows task search found no matching entry."
     ]
   },
   "engineering_review": {
-    "utc": "2026-12-01T11:20:31.5664240Z",
+    "utc": "2026-12-01T11:20:31.566424Z",
     "ps5_reviewed": 21,
     "nagi_reviewed": 39,
     "integrated_test_commit": "4645283a6e9045c0dd6121ebe18bb4ae24e17ec9",
