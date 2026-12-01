@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T23:44:14.9913810Z",
+  "last_poll_utc": "2026-11-30T23:59:10.1061240Z",
   "heartbeat": {
-    "last_poll_utc": "2026-11-30T23:44:14.9913810Z",
+    "blockers": [
+      "Integrated gate still needs a compatible ledger CLI and active release-pin ancestry checks.",
+      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
+    ],
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
-    "result": "in_progress",
-    "validation": "RC5 7994aedcd: workspace scratch and tracked ledger checkers have identical SHA256. The tracked checker check --help confirms no --release-sources option, although Set and Package pass it. Saved integrated baseline: 32 passed, 14 failed.",
-    "blockers": [
-      "Both ledger call sites need a compatible checker and verified release-pin handling before integrated package validation.",
-      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
-    ]
+    "last_poll_utc": "2026-11-30T23:59:10.1061240Z",
+    "validation": "RC5 7994aedcd: fresh ledger unit suite, 62 tests passed (exit 0). Saved integrated baseline: 32 passed, 14 failed.",
+    "result": "in_progress"
   }
 }
