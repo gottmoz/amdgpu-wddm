@@ -161,6 +161,24 @@ class ConfigRecordTests(unittest.TestCase):
         found = self.check(workspace=False)
         self.assertIn('131 bytes', found[0])
 
+    def test_empty_lane_digest_fails_closed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            workspace = Path(directory)
+            source = workspace / 'engine.bin'
+            source.write_bytes(b'A')
+            pin = {'source': source.name, 'sha256': ''}
+            inputs, problems = check._lane_inputs(
+                {'engine': pin}, ('engine',), workspace, 'x64', lambda _: None)
+            self.assertEqual(inputs, {})
+            self.assertEqual(len(problems), 1)
+            self.assertIn('engine.bin: the workspace file is', problems[0])
+
+            pin['sha256'] = hashlib.sha256(b'A').hexdigest()
+            inputs, problems = check._lane_inputs(
+                {'engine': pin}, ('engine',), workspace, 'x64', lambda _: None)
+            self.assertEqual(inputs, {'engine': source})
+            self.assertEqual(problems, [])
+
     def test_a_capability_edit_fails_against_the_pinned_lane_inputs(self):
         target = self.member('payload/d3d11/amdgpu_wddm_d3d11.config')
         values = list(struct.unpack(check.LAYOUT, target.read_bytes()))
