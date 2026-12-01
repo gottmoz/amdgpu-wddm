@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T12:15:34.904919Z",
+  "last_poll_utc": "2026-12-01T12:45:00.737284+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T12:29:49.2450611Z",
+    "last_poll_utc": "2026-12-01T12:45:00.737284+00:00",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd: packagecheck ran 44 tests (38 passed, 6 skipped), exit 0. git show --check passed. Nagi pilot completed and note agrees with pinned Mesa source on Zink-only failure and zink,softpipe configure success. PS5 pilot quarantined at 43,496 input tokens. Both workers alive, each 0 ready/retry and 0 running, down from 1 running each. Intake 93/93 IDs reconciled, 21 with a local rejection record. No new import or start this poll.",
+    "validation": "RC5 7994aedcd: fresh packagecheck 38 passed, 6 skipped, exit 0. git show --check clean. Prior pilot review: Nagi confirmed the pinned Mesa Gallium configure prerequisite; PS5 quarantined at 43,496 input tokens. Both worker processes alive, ready/running remain 0/0 each. Intake 93/93 matched, 21 have rejection records. Zero new imports, observed starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,10 +411,10 @@
       }
     ],
     "blockers": [
-      "Both queues empty. PS5 pilot exceeded its input budget. Nagi note supports the Gallium prerequisite; RC5 paired configure and package gates remain open. No result published this poll.",
+      "Both queues empty. PS5 pilot exhausted input budget. Paired RC5 configure, matched versioned package and outstanding reviews remain open.",
       "Local scheduler dispatch remains unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd: packagecheck ran 44 tests (38 passed, 6 skipped), exit 0. git show --check passed. Nagi pilot completed and note agrees with pinned Mesa source on Zink-only failure and zink,softpipe configure success. PS5 pilot quarantined at 43,496 input tokens."
+    "latest_validated_engineering_evidence": "RC5 7994aedcd: fresh packagecheck 38 passed, 6 skipped, exit 0. git show --check clean. Prior pilot review: Nagi confirmed the pinned Mesa Gallium configure prerequisite; PS5 quarantined at 43,496 input tokens."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
