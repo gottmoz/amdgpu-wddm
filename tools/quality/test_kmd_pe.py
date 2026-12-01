@@ -32,6 +32,7 @@ def fixture():
     put(raw, PE + 4, 'HH', 0x8664, 2)
     put(raw, PE + 20, 'H', OPTIONAL_SIZE)
     put(raw, OP, 'H', 0x20b)
+    put(raw, OP + 16, 'I', 4096)
     put(raw, OP + 32, 'II', 4096, 512)
     put(raw, OP + 56, 'II', 12288, 512)
     put(raw, OP + 68, 'HH', 1, 0x100)
@@ -51,8 +52,18 @@ def fixture():
 class LayoutTests(unittest.TestCase):
     def test_positive(self):
         result = kmd_pe.inspect(fixture())
+        self.assertEqual(result['entry_rva'], 4096)
         self.assertEqual(result['iat_rva'], 8192)
         self.assertEqual(len(result['sections']), 2)
+
+    def test_entry_outside_backed_executable_bytes(self):
+        for entry, virtual_size in ((0, 512), (8192, 512), (4608, 1024), (4352, 256)):
+            with self.subTest(entry=entry, virtual_size=virtual_size):
+                raw = fixture()
+                put(raw, OP + 16, 'I', entry)
+                put(raw, TABLE + 8, 'I', virtual_size)
+                with self.assertRaisesRegex(ValueError, 'entry point'):
+                    kmd_pe.inspect(raw)
 
     def test_every_truncated_header_fails(self):
         raw = fixture()

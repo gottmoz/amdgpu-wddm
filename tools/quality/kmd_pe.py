@@ -3,7 +3,7 @@
 Contract: Microsoft implement-hvci-compatible-code and PE format documentation.
 https://learn.microsoft.com/windows-hardware/drivers/driversecurity/implement-hvci-compatible-code
 https://learn.microsoft.com/windows/win32/debug/pe-format
-NX_COMPAT and a present, file-backed IAT are additional project requirements.
+NX_COMPAT, a file-backed entry point and a file-backed IAT are project requirements.
 Allocation protections, dynamic code and runtime behavior need separate checks.
 """
 import argparse
@@ -104,6 +104,11 @@ def inspect(raw):
         ordered = sorted(spans)
         require(all(left[1] <= right[0] for left, right in zip(ordered, ordered[1:])),
                 label + ' section extents overlap')
+    entry, = read('I', op + 16)
+    owners = [s for s in sections if s['rva'] <= entry
+              < s['rva'] + min(s['virtual_size'], s['raw_size'])]
+    require(len(owners) == 1 and owners[0]['executable'],
+            'entry point must be file-backed in one executable section')
     iat, iat_size = read('II', op + 112 + 12 * 8)
     require(iat > 0 and iat_size > 0 and iat % 8 == 0 and iat_size % 8 == 0,
             'IAT must be present and pointer-aligned')
@@ -112,7 +117,7 @@ def inspect(raw):
     require(len(owners) == 1 and not owners[0]['executable'],
             'IAT must be wholly file-backed in one non-executable section')
     return dict(sections=sections, section_alignment=alignment,
-                iat_rva=iat, iat_bytes=iat_size)
+                entry_rva=entry, iat_rva=iat, iat_bytes=iat_size)
 
 
 def main(argv=None):
