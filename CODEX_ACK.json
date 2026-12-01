@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T10:59:49.776206Z",
+  "last_poll_utc": "2026-12-01T11:14:38.3896884Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T10:59:49.776206Z",
+    "last_poll_utc": "2026-12-01T11:14:38.3896884Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd: packagecheck unittest exit 0, 38 passed and 6 skipped; git show --check clean. Saved integrated matrix: 32 passed, 14 failed. Both Strata profiles live with zero eligible ready or running, unchanged. All 91 inbox IDs reconciled including rejections. Zero imports, starts and new engineering publications.",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed. PS5 and Nagi processes live, each with zero eligible ready or running, unchanged. All 91 inbox IDs reconciled with local queues and rejections. Zero imports, starts and new engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,9 +411,9 @@
       }
     ],
     "blockers": [
-      "Queue target 50 unmet. All 91 inbox tasks are already recorded; recent Nagi intake rejection requires an existing bounded source in the worker worktree.",
+      "Queue target 50 unmet. All 91 inbox IDs already recorded. Latest sampled PS5 rejection: invalid ID. Latest sampled Nagi rejection: source must be an existing bounded text file.",
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
-      "Local scheduler dispatch unverified. Worker PID files date to Nov 30 and Windows task search found no matching entry."
+      "Local scheduler dispatch unverified. Worker processes date to Nov 30 and Windows task search found no matching entry."
     ]
   }
 }
