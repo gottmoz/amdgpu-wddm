@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T02:45:06.6249230Z",
+  "last_poll_utc": "2026-12-01T02:59:10.3492851Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T02:45:06.6249230Z",
+    "last_poll_utc": "2026-12-01T02:59:10.3492851Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Isolated vkd3d-proton 6e3e7afa checkout is clean. Recursive submodule update exited 0 with eight pinned entries, including dxil-spirv 2351546 and SPIRV-Cross be71ee8. Saved RC5 matrix remains 32 passed and 14 failed.",
+    "validation": "Rechecked clean isolated Engine12 checkout and recursive pinned submodule status. The standard shell did not resolve Meson or Ninja, and Python 3.14 could not import Meson. Saved integrated RC5 baseline remains 32 passed and 14 failed.",
     "blockers": [
-      "Engine12 compile and matched package validation pending.",
+      "Locate the pinned build environment and run Engine12 compile before matched package validation.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
     ]
   }
