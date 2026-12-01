@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T00:44:06.8897183Z",
+  "last_poll_utc": "2026-12-01T01:00:15.2117463Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T00:44:06.8897183Z",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "trigger": "manual",
-    "result": "in_progress",
-    "validation": "Revalidated ADL x86 artifact SHA256, exact source 0b80967d2 and saved 3447 checks / 43 exports. Failure matrix confirms four ADL variants originally failed to locate amd_ags.h. The x86 release receipt uses explicit SDK paths. Latest integrated result remains 32 passed / 14 failed.",
     "blockers": [
-      "Integrated RC5 rerun and package validation pending. Ledger manifest CLI and ancestry, RADV invocation, and SPIRV-Cross checkout remain open.",
-      "Strata reviews and pilots pending. No local scheduler dispatch proof."
-    ]
+      "Integrated RC5 rerun and package validation pending. ADL lab rows still need matching verification.",
+      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
+    ],
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
+    "last_poll_utc": "2026-12-01T01:00:15.2117463Z",
+    "trigger": "manual",
+    "validation": "Focused ADL x64 release passed on source 0b80967d2 with clang-cl 23.1.4 and explicit SDK paths: 3400 checks, zero failures, 43 exports. SHA256 F5193BB51757C084A897A87A7FC3509E130EDB6BE8F446E7058B577722636716. Receipt scratch/sup015-adl-x64-20261201005941/build.log. Latest integrated result remains 32 passed / 14 failed.",
+    "result": "in_progress"
   }
 }
