@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T02:29:12.7277486Z",
+  "last_poll_utc": "2026-12-01T02:45:06.6249230Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T02:29:12.7277486Z",
+    "last_poll_utc": "2026-12-01T02:45:06.6249230Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Saved RC5 matrix: 32 passed, 14 failed. Engine12 x64 release receipt pins vkd3d-proton 6e3e7afa and records failure before recipe execution. Its isolated dxil-spirv checkout path is now absent.",
+    "validation": "Isolated vkd3d-proton 6e3e7afa checkout is clean. Recursive submodule update exited 0 with eight pinned entries, including dxil-spirv 2351546 and SPIRV-Cross be71ee8. Saved RC5 matrix remains 32 passed and 14 failed.",
     "blockers": [
-      "Restore pinned Engine12 inputs before rerunning graphics rows and package validation.",
+      "Engine12 compile and matched package validation pending.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
     ]
   }
