@@ -393,11 +393,11 @@
   "result": "SUP-015 remains open",
   "last_poll_utc": "2026-12-01T12:15:34.904919Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T12:15:34.904919Z",
+    "last_poll_utc": "2026-12-01T12:29:49.2450611Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed. ps5: 0 ready/retry, 1 running (previously 0/0), IN-DEC01-PS5-EOF-RACE-02 running, start log=True; nagi: 0 ready/retry, 1 running (previously 0/0), IN-DEC01-NAGI-ZINK-DRIVER-GATE-01 running, start log=True. 93/93 intake IDs reconciled. Intake commit ad40d7185352106d4e8d4d7fa3273d6c26eee1c8.",
+    "validation": "RC5 7994aedcd: packagecheck ran 44 tests (38 passed, 6 skipped), exit 0. git show --check passed. Nagi pilot completed and note agrees with pinned Mesa source on Zink-only failure and zink,softpipe configure success. PS5 pilot quarantined at 43,496 input tokens. Both workers alive, each 0 ready/retry and 0 running, down from 1 running each. Intake 93/93 IDs reconciled, 21 with a local rejection record. No new import or start this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,11 +411,10 @@
       }
     ],
     "blockers": [
-      "Both profiles remain below the requested backlog. New outputs require source review and validation. Previously reviewed fixtures depend on sources missing from GitHub branch tips.",
-      "Matched versioned RC5 package and non-installing validation remain open.",
+      "Both queues empty. PS5 pilot exceeded its input budget. Nagi note supports the Gallium prerequisite; RC5 paired configure and package gates remain open. No result published this poll.",
       "Local scheduler dispatch remains unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed."
+    "latest_validated_engineering_evidence": "RC5 7994aedcd: packagecheck ran 44 tests (38 passed, 6 skipped), exit 0. git show --check passed. Nagi pilot completed and note agrees with pinned Mesa source on Zink-only failure and zink,softpipe configure success. PS5 pilot quarantined at 43,496 input tokens."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
