@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-01T14:59:50Z",
-  "state": "working",
+  "utc": "2026-12-01T15:00:53Z",
+  "state": "error",
   "current_task_id": "NAGI-VERIFIER-CASE-01",
   "research_area": "NAGI",
   "completed_count": 53,
@@ -9,7 +9,7 @@
   "input_tokens": 5449969,
   "output_tokens": 773817,
   "last_successful_validation_utc": "2026-12-01T14:57:41Z",
-  "uptime_seconds": 366574,
+  "uptime_seconds": 366637,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 31101.5,
   "idle_seconds": 320756.3,
