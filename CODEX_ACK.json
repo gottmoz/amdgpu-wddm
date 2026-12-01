@@ -391,16 +391,28 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T08:59:30.184492Z",
+  "last_poll_utc": "2026-12-01T09:15:06.069766Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T08:59:30.184492Z",
+    "last_poll_utc": "2026-12-01T09:15:06.069766Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd git show --check exit 0. Prior packagecheck: 38 passed, 6 skipped. TASK_INBOX has 91 entries. PS5 0 pending and 0 running; Nagi 13 pending and 1 running (IN-RC5-DEC01-28). Previous Nagi snapshot was 30 pending and 1 running. No manual imports or engineering publications this poll.",
+    "validation": "RC5 7994aedcd git show --check passed. Fresh packagecheck: 38 passed, 6 skipped. Prior integrated RC5 32 passed, 14 failed. Both workers live, zero ready/running versus previous Nagi 13 pending and 1 running. All 91 inbox IDs reconciled. Checkpoints confirm RC5-41 and RC5-50 completed. Both reviewed against source and doclint clean; RC5-41 fixture executed.",
+    "engineering_commits": [
+      {
+        "commit": "087790346103fa34c582ead543b573c3c93e5c66",
+        "branch": "agent/strata-nagi",
+        "task": "IN-RC5-DEC01-41"
+      },
+      {
+        "commit": "8fb8fde90714644d1c99ef6f50e6117e7b5c5036",
+        "branch": "research/ps5-firmware",
+        "task": "IN-RC5-DEC01-50"
+      }
+    ],
     "blockers": [
-      "Both profiles below the combined queue target. PS5 invalid task IDs and Nagi missing bounded source appear in intake rejection records.",
-      "Matched RC5 package, non-installing validation and remaining Strata reviews are open.",
+      "Combined queue target 50 unmet. All 91 tasks already accounted for; no imports or post-refill starts. Intake records include invalid IDs and missing bounded sources.",
+      "Matched RC5 package, non-installing validation and remaining reviews are open.",
       "Local scheduler dispatch unverified."
     ]
   }
