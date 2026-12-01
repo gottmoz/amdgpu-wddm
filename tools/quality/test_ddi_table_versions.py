@@ -76,6 +76,13 @@ class TableVersions(unittest.TestCase):
         failures = self.compare(new_text=NEW_STRUCT.replace("pfnThree", "pfnThreeRenamed"))
         self.assertTrue(any("pfnThreeRenamed" in f for f in failures), failures)
 
+    def test_inherited_entries_reordered(self):
+        swapped = NEW_STRUCT.replace("PFN_A   pfnOne;", "PFN_C   pfnThree;", 1)
+        swapped = swapped.replace("PFN_C   pfnThree;\n    PFN_D", "PFN_A   pfnOne;\n    PFN_D")
+        self.assertNotEqual(swapped, NEW_STRUCT)
+        failures = self.compare(new_text=swapped)
+        self.assertTrue(any("pfnOne" in finding for finding in failures), failures)
+
     def test_inherited_entry_retyped(self):
         failures = self.compare(new_text=NEW_STRUCT.replace("PFN_C   pfnThree", "PFN_C2  pfnThree"))
         self.assertTrue(any("PFN_C2" in f for f in failures), failures)
