@@ -393,7 +393,7 @@
   "result": "in_progress",
   "last_poll_utc": "2026-12-01T06:29:35.4821773Z",
   "heartbeat": {
-    "validation": "ps5 PID 40256, 0 running, 0 ready. nagi PID 51384, 0 running, 0 ready. 26/41 inbox IDs matched local records. Zero imports or engineering publications. Engine12 x64 DLL hash verified=True. Saved integrated RC5 matrix 32 passed, 14 failed.",
+    "validation": "ps5 PID 40256, 0 running, 0 ready. nagi PID 51384, 0 running, 0 ready. 41/41 inbox IDs accounted for across queue and rejection records. Zero imports or engineering publications. Engine12 x64 DLL hash verified=True. Saved integrated RC5 matrix 32 passed, 14 failed.",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "last_poll_utc": "2026-12-01T06:29:35.4821773Z",
     "result": "in_progress",
@@ -401,7 +401,7 @@
     "blockers": [
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are pending.",
       "Local scheduler dispatch proof unavailable.",
-      "15 inbox IDs require further intake reconciliation."
+      "No fresh eligible inbox tasks. Existing rejections include invalid IDs and missing bounded source paths."
     ]
   }
 }
