@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T00:14:18.6099386Z",
+  "last_poll_utc": "2026-12-01T00:30:10.1594022Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T00:14:18.6099386Z",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "trigger": "manual",
+    "last_poll_utc": "2026-12-01T00:30:10.1594022Z",
+    "validation": "ADL x86 release tester.39 at 0b80967d2: explicit AGS and ADL include paths enabled exit 0. 3447 checks, zero failures, 43 exports, cdecl and dependency gates passed. DLL SHA256 E28581645CDB99A5BA3F07E71B19862F904DADC5F85B76E7BA8AC7FF509EE71A. Saved integrated baseline: 32 passed, 14 failed.",
     "result": "in_progress",
-    "validation": "RC5 7994aedcd: ledger check help exposes --release only, while build-release-set.ps1 and build-release.ps1 pass --release-sources. All 14 saved failure rows retain their primary logs. Saved integrated baseline: 32 passed, 14 failed.",
+    "trigger": "manual",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "blockers": [
-      "Ledger manifest CLI and ancestry validation, RADV invocation, AGS SDK headers and SPIRV-Cross checkout remain open.",
-      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
+      "Integrated RC5 rerun and package validation pending. Ledger manifest CLI and ancestry, RADV invocation, and SPIRV-Cross checkout remain open.",
+      "Strata reviews and pilots pending. No local scheduler dispatch proof."
     ]
   }
 }
