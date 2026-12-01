@@ -398,6 +398,15 @@ class ELFTableValidation(unittest.TestCase):
         self.assertFalse(elf["entry_valid"])
         self.assertIsNone(elf["entry_file_offset"])
 
+    def test_zero_entry_preserves_bounded_executable_segment(self):
+        phdr = struct.pack("<IIQQQQQQ", 1, 1, 120, 0x1000, 0, 8, 8, 0)
+        elf = self._detect(self._elf(phnum=1, entry=0, body=phdr + b"12345678"))
+        self.assertEqual(elf["entry"], 0)
+        self.assertTrue(elf["bounds_valid"])
+        self.assertEqual(elf["executable_segment_count"], 1)
+        self.assertFalse(elf["entry_valid"])
+        self.assertIsNone(elf["entry_file_offset"])
+
     def test_dynamic_header_is_metadata_not_executable_mapping(self):
         phdr = struct.pack("<IIQQQQQQ", 2, 1, 120, 0x1000, 0, 8, 8, 0)
         elf = self._detect(self._elf(phnum=1, body=phdr + b"12345678"))
