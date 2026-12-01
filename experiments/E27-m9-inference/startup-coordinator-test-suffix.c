@@ -39,13 +39,18 @@ int main(void){
   check(!strcmp(trace,expected[i])&&!live&&released==1,"all stops ordered and firmware released");
   check(report.Gart.Result==101,"detailed report retained");
  }
- reset();timeoutPhase=BC250_START_GFX;
- s=GpuStartupInitialize(&dev,&report);
- check(s==STATUS_IO_TIMEOUT&&report.Status==s,"preserve the GFX timeout status");
- check(report.Attempted==31&&report.Completed==(31u&~BC250_START_GFX),"timed out stage was not completed");
- check(!report.Ready&&report.Unwound&&!report.StopUnconfirmed,"timeout refuses readiness and confirms unwind");
- check(!strcmp(trace,"CGPIXihptxg")&&!live&&released==1&&!shared&&!critical&&!mutex,
-       "timeout stops dependencies in order and leaves no firmware reference or lock");
+ for(i=0;i<4;i++)for(q=0;q<2;q++){
+  static const char *expected[]={"CGihptxg","CGPihptxg","CGPIihptxg","CGPIXihptxg"};
+  reset();timeoutPhase=1u<<i;quarantine=(int)q;
+  s=GpuStartupInitialize(&dev,&report);
+  check(s==STATUS_IO_TIMEOUT&&report.Status==s,"preserve the stage timeout status");
+  check(report.Attempted==((2u*timeoutPhase-1)|BC250_START_CLOCK)&&
+        report.Completed==((timeoutPhase-1)|BC250_START_CLOCK),"timed out stage was not completed");
+  check(!report.Ready&&report.Unwound&&report.StopUnconfirmed==(int)q,
+        "timeout refuses readiness and propagates an unconfirmed stop");
+  check(!strcmp(trace,expected[i])&&!live&&released==1&&!shared&&!critical&&!mutex,
+        "timeout stops dependencies in order and leaves no firmware reference or lock");
+ }
  reset();readinessGap=1;
  check(GpuStartupInitialize(&dev,&report)==STATUS_DEVICE_NOT_READY,"no admission without system paging window");
  check(report.Attempted==31&&report.Completed==31&&!report.Ready&&report.Unwound,"stage success not readiness");
