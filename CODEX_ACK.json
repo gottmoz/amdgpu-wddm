@@ -391,16 +391,17 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T05:14:25.7611966Z",
+  "last_poll_utc": "2026-12-01T05:29:44.0558406Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T05:14:25.7611966Z",
+    "last_poll_utc": "2026-12-01T05:29:44.0558406Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Engine12 x64 cache policy and compile admission receipts both show PASSED. Latest RC5 packagecheck suite: 38 passed, 6 skipped. Latest integrated matrix: 32 passed, 14 failed.",
+    "validation": "Engine12 x64 cache policy and compile admission receipts reconfirmed PASSED. Latest integrated RC5 32 passed / 14 failed. PS5 had one running job (IN-DEC01-kdata-entry-geometry), Nagi had zero. Both had zero ready in local snapshots. All 41 remote task IDs already recorded for their respective profile. No imports or reviewed publication this poll.",
     "blockers": [
       "Matched versioned RC5 package and non-installing validation remain open.",
-      "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
+      "No fresh deduplicated inbox tasks. Strata result reviews remain open.",
+      "Local scheduler dispatch proof unavailable."
     ]
   }
 }
