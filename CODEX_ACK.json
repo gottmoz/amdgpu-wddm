@@ -406,14 +406,14 @@
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
   "result": "Disk preflight blocks queue refill",
-  "last_poll_utc": "2026-12-01T14:59:33.110535+00:00",
+  "last_poll_utc": "2026-12-01T15:14:42.727486+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T14:59:33.110535+00:00",
+    "last_poll_utc": "2026-12-01T15:14:42.727486+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
     "result": "Disk preflight blocks queue refill",
-    "validation": "PS5 0 ready/retry and 0 running, unchanged. Nagi 0 ready/retry and 1 running, unchanged count; NAGI-VERIFIER-CASE-01 started with fresh tool events. IN-DEC01-NAGI-ZINK-DRIVER-GATE-01 recorded done, independent review pending. All 93 inbox IDs reconciled: 78 SQLite and 15 rejection-only. No imports or engineering publications confirmed.",
-    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check passed. C: 4046848 free bytes; D: 830342279168 free bytes. Prior D-only temp probe passed; worker worktrees and default temp are on C:. Runtime SQLite and logs are on D:.",
+    "validation": "PS5 and Nagi both 0 ready/retry and 0 running, compared with PS5 0/0 and Nagi 0/1 last poll. Inbox: 93/93 matched, 78 SQLite and 15 rejection-only. No new imports, starts or engineering publications confirmed.",
+    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check passed. C: 5066752 free bytes; D: 830342471680 free bytes. Worker worktrees and default TEMP/TMP are on C:, SQLite and logs on D:. Prior isolated D: temp probe passed; compiler cache backing path remains unverified.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
