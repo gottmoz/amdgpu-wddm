@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "Disk preflight cleared for bounded jobs; RC5 packagecheck passed",
-  "last_poll_utc": "2026-12-01T16:44:59.885390+00:00",
+  "result": "Instruction unchanged; RC5 packagecheck passed; hosted RADV differs from manifest",
+  "last_poll_utc": "2026-12-01T17:00:12.2582463+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T16:44:59.885390+00:00",
+    "last_poll_utc": "2026-12-01T17:00:12.2582463+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "Disk preflight cleared for bounded jobs; RC5 packagecheck passed",
-    "validation": "PS5 and Nagi both 0 ready/retry and 0 running, versus 0/0 and 0/1 last poll. PS5 lower-bound parity and Nagi DDI reorder reached done; outputs await independent review. 93/93 inbox IDs reconciled (78 SQLite, 15 rejection-only); no new GitHub imports or refill confirmed.",
-    "latest_validated_engineering_evidence": "RC5 7994aedcd show --check clean; packagecheck 38 passed, 6 skipped. RADV desktop x64 build log at 16:36 UTC records stamped output 268082FE\u202694C2; Meson lists direct clang-cl. Strict caps log reports 175 matched, 2 device-only and 1 local-only. C: 9155383296 bytes free; D: 821722763264. Nagi worktree and default temp on C:, PS5 worktree, runtime databases and logs on D:. Both exceed the prior 64 MiB bounded job estimate. Earlier D: temp probe passed.",
+    "result": "Instruction unchanged; RC5 packagecheck passed; hosted RADV differs from manifest",
+    "validation": "PS5 0 ready/retry, 0 running; Nagi 0 ready/retry, 0 running; both live and unchanged. 93/93 GitHub IDs accounted for (78 SQLite, 15 rejection-only). Zero imports, starts or engineering publications. Nagi DDI pilot rejected: replaced production comparator and removed regression coverage.",
+    "latest_validated_engineering_evidence": "RC5 7994aedcd git show --check clean; packagecheck 38 passed and 6 skipped. Hosted RADV stamped artifact: 19027968 bytes, SHA256 7A1E3158374A56335EB8103DC9DE9830F7E6DC80CE08DAE735CA18474FD7BC19; manifest expects 19029504 bytes and 7BC8D716402EF4BD779DD550F88BF8788D6CBCE1B121BD7FF373ABF4DC4FA08F. C: 9181261824 bytes free; D: 814127013888. Default temp and Nagi worktree on C:, PS5 worktree and runtime on D:.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -427,8 +427,8 @@
       }
     ],
     "blockers": [
-      "Both ready queues are empty; all existing GitHub intake IDs are accounted for.",
-      "Matched RC5 package, strict caps differences, independent output review, global compiler cache location and scheduler dispatch proof remain open."
+      "Both ready queues empty; no fresh eligible GitHub intake. Nagi pilot needs a clean baseline before any retry.",
+      "Matched package, strict caps differences, remaining output review, global compiler cache location and scheduler dispatch proof remain open."
     ]
   },
   "engineering_review": {
