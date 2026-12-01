@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -1506,6 +1506,33 @@
       ],
       "sources": [
         "docs/research/psp-loader-boundaries.md"
+      ]
+    },
+    {
+      "id": "IN-DEC01-PS5-EOF-RACE-02",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "task_type": "PS5",
+      "sources": [
+        "tools/firmware/binary_audit.py",
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Identify the exact synthetic short-read fixture and expected error for hash_range when the size check succeeds but the subsequent read ends early. First check existing coverage and cite the closest test. Write at most six short ASCII sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-ps5-eof-race-02.md"
+      ]
+    },
+    {
+      "id": "IN-DEC01-NAGI-ZINK-DRIVER-GATE-01",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "task_type": "NAGI",
+      "sources": [
+        "docs/testing/mesa-zink-umd-dev-build-2026-11-27.md"
+      ],
+      "objective": "Read the pinned Mesa build note. Extract the exact failing and succeeding Gallium option values and specify the configure-only pass condition for a paired RC5 control. Cite the source lines. Write at most six short ASCII sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec01-nagi-zink-driver-gate-01.md"
       ]
     }
   ]
