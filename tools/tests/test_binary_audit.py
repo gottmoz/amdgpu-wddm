@@ -385,6 +385,15 @@ class ELFTableValidation(unittest.TestCase):
         self.assertTrue(elf["entry_valid"])
         self.assertEqual(elf["entry_file_offset"], 184)
 
+    def test_executable_entry_lower_bound_is_inclusive(self):
+        phdr = struct.pack("<IIQQQQQQ", 1, 1, 120, 0x1000, 0, 8, 8, 0)
+        for entry, offset in ((0x0FFF, None), (0x1000, 120)):
+            with self.subTest(entry=entry):
+                elf = self._detect(self._elf(phnum=1, entry=entry, body=phdr + b"12345678"))
+                self.assertTrue(elf["bounds_valid"])
+                self.assertEqual(elf["entry_valid"], offset is not None)
+                self.assertEqual(elf["entry_file_offset"], offset)
+
     def test_entry_in_nonexecutable_load_segment_is_not_mapped(self):
         phdr = struct.pack("<IIQQQQQQ", 1, 4, 120, 0x1000, 0, 8, 8, 0)
         elf = self._detect(self._elf(phnum=1, body=phdr + b"12345678"))
