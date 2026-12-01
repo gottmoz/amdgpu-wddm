@@ -857,6 +857,656 @@
       "task_type": "NAGI",
       "objective": "Inspect only the ledger call near line 197. Record the manifest argument and the behavior after a nonzero checker exit. Cite line numbers. Write at most six short sentences. Use plain ASCII punctuation.",
       "id": "IN-DEC01-ledger-caller-path"
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function third_party_revision starting at line 19. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-01",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-01.md"
+      ],
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function component_id starting at line 30. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-02",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-02.md"
+      ],
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function component_pin starting at line 40. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-03",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-03.md"
+      ],
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function duplicate_pin_findings starting at line 48. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-04",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-04.md"
+      ],
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function provenance starting at line 75. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-05",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-05.md"
+      ],
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function check starting at line 101. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-06",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-06.md"
+      ],
+      "sources": [
+        "tools/release/check_source_versions.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function _validated_flavour starting at line 12. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-07",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-07.md"
+      ],
+      "sources": [
+        "tools/release/release_flavour.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function select_sources starting at line 23. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-08",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-08.md"
+      ],
+      "sources": [
+        "tools/release/release_flavour.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function capability_differences starting at line 85. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-09",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-09.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function _lane_inputs starting at line 93. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-10",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-10.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function _rebuilt starting at line 125. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-11",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-11.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function problems starting at line 154. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-12",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-12.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function _strays starting at line 193. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-13",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-13.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function original_pins starting at line 204. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-14",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-14.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function prestage_problems starting at line 226. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-15",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-15.md"
+      ],
+      "sources": [
+        "tools/release/check_package_v3.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function release_number starting at line 44. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-16",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-16.md"
+      ],
+      "sources": [
+        "tools/release/containment.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function recipe_commit_of starting at line 49. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-17",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-17.md"
+      ],
+      "sources": [
+        "tools/release/containment.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function targets starting at line 57. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-18",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-18.md"
+      ],
+      "sources": [
+        "tools/release/containment.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function check starting at line 92. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-19",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-19.md"
+      ],
+      "sources": [
+        "tools/release/containment.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function check_plan starting at line 141. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-20",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-20.md"
+      ],
+      "sources": [
+        "tools/release/containment.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function plan_rows starting at line 148. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-21",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-21.md"
+      ],
+      "sources": [
+        "tools/release/containment.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function relative starting at line 45. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-22",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-22.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function plain_path starting at line 55. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-23",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-23.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function members starting at line 65. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-24",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-24.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function registrations starting at line 101. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-25",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-25.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function subkey_registrations starting at line 129. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-26",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-26.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function render_inf starting at line 145. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-27",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-27.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function signing_safe_config starting at line 205. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-28",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-28.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function stage starting at line 220. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-29",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-29.md"
+      ],
+      "sources": [
+        "tools/release/driver_package.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function normalize_path starting at line 35. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-30",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-30.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function relative_identifier starting at line 45. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-31",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-31.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function infer_root starting at line 59. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-32",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-32.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function classify starting at line 82. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-33",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-33.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function _walk starting at line 102. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-34",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-34.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function collect_records starting at line 115. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-35",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-35.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function summarize starting at line 122. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-36",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-36.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function load starting at line 160. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-37",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-37.md"
+      ],
+      "sources": [
+        "tools/release/build_context_summary.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function module_gaps starting at line 97. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-38",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-38.md"
+      ],
+      "sources": [
+        "tools/release/provenance.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function _store_gaps starting at line 111. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-39",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-39.md"
+      ],
+      "sources": [
+        "tools/release/provenance.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function is_signed starting at line 159. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-40",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-40.md"
+      ],
+      "sources": [
+        "tools/release/provenance.py"
+      ]
+    },
+    {
+      "branch": "agent/strata-nagi",
+      "objective": "Read only the function normalize_url starting at line 194. For RC5, specify one focused host fixture that distinguishes a correct result from a plausible regression in this function. Give exact input, expected result and source line. Use no other files, no shell and at most six short ASCII sentences.",
+      "task_type": "NAGI",
+      "area": "NAGI",
+      "id": "IN-RC5-DEC01-41",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-41.md"
+      ],
+      "sources": [
+        "tools/release/provenance.py"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Check whether window and candidate coordinates use different bases. Provide one concrete numeric test for a base mixup. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE03",
+      "id": "IN-RC5-DEC01-42",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-42.md"
+      ],
+      "sources": [
+        "PS5_KDATA_METADATA.json"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Identify whether the recorded versions have a defined order. Give a test invariant for version ordering. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE02",
+      "id": "IN-RC5-DEC01-43",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-43.md"
+      ],
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Specify a synthetic fixture for intersection and union of changed and stable indices using the recorded dimensions. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE02",
+      "id": "IN-RC5-DEC01-44",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-44.md"
+      ],
+      "sources": [
+        "PS5_SEGMENT_HASH_AUDIT.json"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Identify a total versus subset count invariant. Give exact counts and one deliberately inconsistent fixture. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE02",
+      "id": "IN-RC5-DEC01-45",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-45.md"
+      ],
+      "sources": [
+        "PS5_VERSION_COMPARISON.md"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Specify a test distinguishing zero entry metadata from an invalid executable mapping. Preserve the observed candidate counts. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE04",
+      "id": "IN-RC5-DEC01-46",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-46.md"
+      ],
+      "sources": [
+        "PS5_ELF_REJECTION_REPORT.md"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Identify a recorded identifier that should survive a metadata round trip. Give an exact positive and negative fixture. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE01",
+      "id": "IN-RC5-DEC01-47",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-47.md"
+      ],
+      "sources": [
+        "PS5_DUMP_INVENTORY.json"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Identify a field for which unknown must remain unknown in a metadata export. Give a synthetic test with an unknown value. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE04",
+      "id": "IN-RC5-DEC01-48",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-48.md"
+      ],
+      "sources": [
+        "PS5_COMPONENT_MATRIX.md"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Specify a fixture that preserves raw ELF type and classifies its entry point independently. Give expected classifications from the note. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE04",
+      "id": "IN-RC5-DEC01-49",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-49.md"
+      ],
+      "sources": [
+        "docs/research/ps5-elf-type-crosscheck.md"
+      ]
+    },
+    {
+      "branch": "research/ps5-firmware",
+      "objective": "Identify one loader conclusion the evidence cannot establish. Specify an assertion that prevents the metadata report from overclaiming. Use only the listed metadata note. Write at most six short ASCII sentences.",
+      "task_type": "PS5",
+      "area": "RE04",
+      "id": "IN-RC5-DEC01-50",
+      "allowed_writes": [
+        "docs/research/strata/rc5-dec01-50.md"
+      ],
+      "sources": [
+        "docs/research/psp-loader-boundaries.md"
+      ]
     }
   ]
 }
