@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T14:00:14.272217+00:00",
+  "last_poll_utc": "2026-12-01T14:14:55.419678+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T14:00:14.272217+00:00",
+    "last_poll_utc": "2026-12-01T14:14:55.419678+00:00",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 integration HEAD 7994aedcd clean; git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed. SQLite: PS5 and Nagi both 0 ready/retry, 1 running each, versus 0 and 1 recorded running respectively last poll. Fresh worker events observed for both profiles. All 93 GitHub task IDs reconciled: 78 in SQLite, 15 in current rejection exports. No new imports, refill or engineering publication confirmed.",
+    "validation": "PS5 IN-RC5-DEC01-50 and Nagi IN-RC5-DEC01-01 each had fresh worker tool events; each profile 0 eligible ready, 1 running, unchanged counts. 93/93 inbox IDs reconciled (78 SQLite, 15 rejection exports). No new imports, refill or engineering publication confirmed.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,11 +411,11 @@
       }
     ],
     "blockers": [
-      "Both ready queues are empty. C: reported zero free bytes. No additional pilot dispatched this poll.",
+      "Both ready queues are empty; existing pilots still running during inspection and C: had 36 KiB free.",
       "Matched RC5 package pending.",
       "Local scheduler dispatch unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 integration HEAD 7994aedcd clean; git show --check passed. Prior packagecheck: 38 passed, 6 skipped. Saved integrated matrix: 32 passed, 14 failed."
+    "latest_validated_engineering_evidence": "Local x64 Zink release DLL: pinned Mesa 64c082d37c48, recipe 472904a4e48b, clang-cl 23.1.4; hash F93EBCA80AA41B6691DEEA0096575F4328E34E6006F113042CA7AA3A815CFB4B matches build log. Fresh PE readback: AMD64, OpenAdapter10 and OpenAdapter10_2, version 40.7.216.113 / 0.7.216.113-tester.39. RC5 integration 7994aedcd git show --check clean. Prior integrated matrix 32 passed/14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
