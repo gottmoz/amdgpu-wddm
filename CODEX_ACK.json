@@ -391,17 +391,17 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T08:29:27.4475006Z",
+  "last_poll_utc": "2026-12-01T08:45:00.4966672Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T08:29:27.4475006Z",
+    "validation": "RC5 7994aedcd git show --check exit 0. TASK_INBOX grew from 41 to 91. Nagi observed at 30 pending and 1 running; PS5 zero pending/running and 1 doclint retry. Reviewed IN-RC5-DEC01-10 and withheld it: expected hash prefix B18A08D1 for byte 0x41 should be 559AEAD0.",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "trigger": "manual",
-    "result": "in_progress",
-    "validation": "RC5 7994aedcd packagecheck unittest: 38 passed, 6 skipped (44 total), exit 0. Saved integrated matrix: 32 passed, 14 failed. PS5 PID 40256 and Nagi PID 51384 each had zero running or ready jobs. All 41 inbox IDs matched local records. No imports, launches or engineering publications.",
     "blockers": [
-      "No eligible new inbox jobs.",
-      "Matched versioned RC5 package, non-installing validation and remaining Strata output reviews are pending.",
-      "Local scheduler dispatch unverified."
-    ]
+      "Below 50 jobs; PS5 intake has invalid-ID rejections and a doclint retry. Nagi has a missing bounded source rejection.",
+      "Matched RC5 package, non-installing validation and reviews remain open.",
+      "Scheduler dispatch unverified; rollout timing alone matches."
+    ],
+    "last_poll_utc": "2026-12-01T08:45:00.4966672Z",
+    "result": "in_progress",
+    "trigger": "manual"
   }
 }
