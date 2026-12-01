@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T01:59:22.0260385Z",
+  "last_poll_utc": "2026-12-01T02:13:57.0177683Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T01:59:22.0260385Z",
+    "last_poll_utc": "2026-12-01T02:13:57.0177683Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Clean RC5 checkout at 7994aedcd passes git show --check. Saved Engine12 x64 lab log confirms git submodule update third_party/SPIRV-Cross failed before compilation.",
+    "validation": "RC5 integration checkout 7994aedcd is clean and git show --check passes. Its root tree has no third_party/SPIRV-Cross gitlink; the saved Engine12 x64 failure concerns a separate source checkout.",
     "blockers": [
       "Engine12 pinned dependency, integrated build and matched package remain open.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
