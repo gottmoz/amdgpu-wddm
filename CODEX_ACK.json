@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "SUP-015 remains open",
-  "last_poll_utc": "2026-12-01T12:00:01.591637Z",
+  "last_poll_utc": "2026-12-01T12:15:34.904919Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T12:00:01.591637Z",
+    "last_poll_utc": "2026-12-01T12:15:34.904919Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "SUP-015 remains open",
-    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0; git show --check clean. Saved integrated matrix: 32 passed, 14 failed. Local review: STEER-PS5-ENTRY-WINDOW-REGRESSION (1 pass) and STEER-NAGI-RC5-EMPTY-LANE-DIGEST (3 pass). PS5 PID 40256 and Nagi PID 51384 live, each 0 ready/retry and 0 running, unchanged. 91/91 GitHub task IDs reconciled; zero confirmed new imports, starts or engineering publications.",
+    "validation": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed. ps5: 0 ready/retry, 1 running (previously 0/0), IN-DEC01-PS5-EOF-RACE-02 running, start log=True; nagi: 0 ready/retry, 1 running (previously 0/0), IN-DEC01-NAGI-ZINK-DRIVER-GATE-01 running, start log=True. 93/93 intake IDs reconciled. Intake commit ad40d7185352106d4e8d4d7fa3273d6c26eee1c8.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,12 +411,11 @@
       }
     ],
     "blockers": [
-      "Both queues remain empty. Latest recorded intake rejections: invalid task ID (PS5), missing bounded text source (Nagi). No new task preflighted this poll.",
-      "Both reviewed fixtures depend on source paths absent at the current GitHub branch tips; publication needs verified prerequisites. Other reviews remain open.",
+      "Both profiles remain below the requested backlog. New outputs require source review and validation. Previously reviewed fixtures depend on sources missing from GitHub branch tips.",
       "Matched versioned RC5 package and non-installing validation remain open.",
       "Local scheduler dispatch remains unverified."
     ],
-    "latest_validated_engineering_evidence": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0; git show --check clean. Saved integrated matrix: 32 passed, 14 failed. Local review: STEER-PS5-ENTRY-WINDOW-REGRESSION (1 pass) and STEER-NAGI-RC5-EMPTY-LANE-DIGEST (3 pass)."
+    "latest_validated_engineering_evidence": "RC5 7994aedcd packagecheck: 38 passed, 6 skipped, exit 0. Git show --check clean. Saved integrated matrix: 32 passed, 14 failed."
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
