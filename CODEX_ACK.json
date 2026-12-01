@@ -391,9 +391,9 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T04:29:06.770432Z",
+  "last_poll_utc": "2026-12-01T04:43:53.1525421Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T04:29:06.770432Z",
+    "last_poll_utc": "2026-12-01T04:43:53.1525421Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
