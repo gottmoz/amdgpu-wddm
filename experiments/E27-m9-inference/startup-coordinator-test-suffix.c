@@ -39,6 +39,13 @@ int main(void){
   check(!strcmp(trace,expected[i])&&!live&&released==1,"all stops ordered and firmware released");
   check(report.Gart.Result==101,"detailed report retained");
  }
+ reset();timeoutPhase=BC250_START_GFX;
+ s=GpuStartupInitialize(&dev,&report);
+ check(s==STATUS_IO_TIMEOUT&&report.Status==s,"preserve the GFX timeout status");
+ check(report.Attempted==31&&report.Completed==(31u&~BC250_START_GFX),"timed out stage was not completed");
+ check(!report.Ready&&report.Unwound&&!report.StopUnconfirmed,"timeout refuses readiness and confirms unwind");
+ check(!strcmp(trace,"CGPIXihptxg")&&!live&&released==1&&!shared&&!critical&&!mutex,
+       "timeout stops dependencies in order and leaves no firmware reference or lock");
  reset();readinessGap=1;
  check(GpuStartupInitialize(&dev,&report)==STATUS_DEVICE_NOT_READY,"no admission without system paging window");
  check(report.Attempted==31&&report.Completed==31&&!report.Ready&&report.Unwound,"stage success not readiness");
@@ -54,7 +61,7 @@ int main(void){
   check(s==(q?STATUS_IO_DEVICE_ERROR:STATUS_INVALID_DEVICE_STATE)&&!report.Ready,"geometry refusal");
   check(!live&&(i==1?!pos:!strcmp(trace,"CGPIXihptxg")),"geometry failure before writes or complete unwind");
  }
- for(i=0;i<24;i++){
+ for(i=0;i<25;i++){
   reset();ready();
   switch(i){
   case 0:gfx.SubmitGate=0;break;case 1:gfx.PagingGate=0;break;
@@ -66,7 +73,7 @@ int main(void){
   case 15:gfx.FencePage=0;break;case 16:gfx.SdmaFencePage=0;break;case 17:gfx.IbPage=0;break;
   case 18:gfx.PagingCopyStaging.size=4095;break;case 19:gfx.PagingCopyStaging.mc=0;break;
   case 20:modelAdev.sdma.fence_mem.cpu=NULL;break;case 21:missingFence=4;break;
-  case 22:missingFence=5;break;case 23:irql=1;break;
+  case 22:missingFence=5;break;case 23:irql=1;break;case 24:gfx.PowerSuspended=1;break;
   }
   check(GfxStartupResources(&dev,TRUE)==(i==17),"OS resources required; diagnostic IB optional");
   check(!shared&&!critical,"readiness releases lifetime lock");

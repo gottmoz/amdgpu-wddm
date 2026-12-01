@@ -8,7 +8,7 @@ static struct amdgpu_device modelAdev;
 static RING ring;
 static FUNCS funcs;
 static BC250_START_REPORT report;
-static unsigned failPhase,readinessGap;
+static unsigned failPhase,timeoutPhase,readinessGap;
 static int geometryFail,geometryChange,captures,syncMode,syncCalls,clockFailure,clockNotReady;
 static int planFail,alreadyEnabled,pspLoaded,ihActive,prepareFail,prepared,released,live,quarantine;
 static char trace[32];
@@ -39,7 +39,9 @@ static NTSTATUS phase(unsigned bit,char c) {
  check(report.Attempted==(report.Completed|bit),"attempt recorded before call");
  check(live==1 && dev.Wddm==NULL,"firmware alive; no admission");
  check(report.Clock.ready && (report.Completed&BC250_START_CLOCK),"clock ready before each hardware phase");
- event(c);return failPhase==bit?STATUS_IO_DEVICE_ERROR:0;
+ event(c);
+ if(timeoutPhase==bit)return STATUS_IO_TIMEOUT;
+ return failPhase==bit?STATUS_IO_DEVICE_ERROR:0;
 }
 static NTSTATUS GartInitializeHardware(BC250_DEVICE*d,BC250_ESCAPE_GART*p)
 {(void)d;p->Result=101;return phase(1,'G');}
@@ -76,7 +78,7 @@ static void reset(void){
  dev.WddmAperture.bytes=4096;gfx.SubmitGate=gfx.PagingGate=gfx.PagingCpuBootstrap=1;
  irql=shared=critical=mutex=missingFence=planFail=alreadyEnabled=pspLoaded=ihActive=prepareFail=prepared=released=live=quarantine=0;
  geometryFail=geometryChange=captures=syncMode=syncCalls=clockFailure=clockNotReady=0;
- failPhase=readinessGap=pos=0;trace[0]=0;
+ failPhase=timeoutPhase=readinessGap=pos=0;trace[0]=0;
 }
 
 static void GfxTraceRlcState(const BC250_DEVICE* d,const char* phase){(void)d;(void)phase;}
@@ -94,3 +96,6 @@ static NTSTATUS SmuPrepareClock(int* owner,struct bc250_clock_report* r) {
  r->temperature_mc=67000;r->ready=(!clockFailure && !clockNotReady);
  return clockFailure?STATUS_IO_DEVICE_ERROR:STATUS_SUCCESS;
 }
+
+static void CuModePrepare(BC250_DEVICE*d){(void)d;}
+static void CuModeFinish(BC250_DEVICE*d){(void)d;}

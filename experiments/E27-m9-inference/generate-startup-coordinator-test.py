@@ -25,5 +25,9 @@ if '--omit-readiness' in sys.argv:
  s=s.replace('if (!GfxStartupResources(Device,TRUE))','if (0)')
 if '--omit-clock-readiness' in sys.argv:
  s=s.replace('if (!Report->Clock.ready)', 'if (0)')
+if '--omit-firmware-release' in sys.argv:
+ old='    PspReleaseFirmware(firmware);'
+ assert s.count(old)==1
+ s=s.replace(old,'    if (0) PspReleaseFirmware(firmware);')
 s+=(e/'startup-coordinator-test-suffix.c').read_text()
 o.write_text(s)

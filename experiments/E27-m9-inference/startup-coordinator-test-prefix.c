@@ -18,14 +18,16 @@ typedef long NTSTATUS;
 #define STATUS_DEVICE_HARDWARE_ERROR (-3L)
 #define STATUS_DEVICE_NOT_READY (-4L)
 #define STATUS_IO_DEVICE_ERROR (-5L)
+#define STATUS_IO_TIMEOUT ((NTSTATUS)-1073741643L)
 #define NT_SUCCESS(s) ((s)>=0)
 #define RtlZeroMemory(p,n) memset(p,0,n)
 #define GuardLog(...) ((void)0)
+#define GuardStartSubStep(...) ((void)0)
 struct amdgpu_device { struct {struct {void*cpu;}fence_mem;}sdma; };
 typedef struct {unsigned align_mask;} FUNCS;
 typedef struct {FUNCS*funcs;unsigned max_dw;} RING;
 typedef struct {
- int SubmitGate,PagingGate,Failed,SubmitFailed,PagingSubmitFailed,SubmitInFlight,PagingSubmitInFlight;
+ int SubmitGate,PagingGate,PowerSuspended,Failed,SubmitFailed,PagingSubmitFailed,SubmitInFlight,PagingSubmitInFlight;
  int SetUp,StagesDone,PagingCpuBootstrap,PagingWindowReady,PagingReady;
  int FencePage,SdmaFencePage,IbPage;
  struct {unsigned long long size,mc;} PagingCopyStaging;
