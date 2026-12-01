@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-11-30T23:59:10.1061240Z",
+  "last_poll_utc": "2026-12-01T00:14:18.6099386Z",
   "heartbeat": {
-    "blockers": [
-      "Integrated gate still needs a compatible ledger CLI and active release-pin ancestry checks.",
-      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
-    ],
+    "last_poll_utc": "2026-12-01T00:14:18.6099386Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
-    "last_poll_utc": "2026-11-30T23:59:10.1061240Z",
-    "validation": "RC5 7994aedcd: fresh ledger unit suite, 62 tests passed (exit 0). Saved integrated baseline: 32 passed, 14 failed.",
-    "result": "in_progress"
+    "result": "in_progress",
+    "validation": "RC5 7994aedcd: ledger check help exposes --release only, while build-release-set.ps1 and build-release.ps1 pass --release-sources. All 14 saved failure rows retain their primary logs. Saved integrated baseline: 32 passed, 14 failed.",
+    "blockers": [
+      "Ledger manifest CLI and ancestry validation, RADV invocation, AGS SDK headers and SPIRV-Cross checkout remain open.",
+      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
+    ]
   }
 }
