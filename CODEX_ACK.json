@@ -391,11 +391,11 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T06:29:35.4821773Z",
+  "last_poll_utc": "2026-12-01T06:45:00.3043759Z",
   "heartbeat": {
-    "validation": "ps5 PID 40256, 0 running, 0 ready. nagi PID 51384, 0 running, 0 ready. 41/41 inbox IDs accounted for across queue and rejection records. Zero imports or engineering publications. Engine12 x64 DLL hash verified=True. Saved integrated RC5 matrix 32 passed, 14 failed.",
+    "validation": "PS5 PID 40256 and Nagi PID 51384 live. 41/41 inbox IDs reconciled with local records. No imports or engineering publications. Engine12 x64 DLL SHA256 matches prior receipt. Cache policy and compile admission receipts PASSED. Saved integrated RC5 matrix 32 passed, 14 failed.",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "last_poll_utc": "2026-12-01T06:29:35.4821773Z",
+    "last_poll_utc": "2026-12-01T06:45:00.3043759Z",
     "result": "in_progress",
     "trigger": "manual",
     "blockers": [
