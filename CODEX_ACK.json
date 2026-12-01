@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T01:44:19.5093865Z",
+  "last_poll_utc": "2026-12-01T01:59:22.0260385Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T01:44:19.5093865Z",
-    "result": "in_progress",
-    "blockers": [
-      "Engine12 dependency, integrated RC5 rerun and package validation pending.",
-      "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
-    ],
+    "last_poll_utc": "2026-12-01T01:59:22.0260385Z",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
-    "validation": "Saved RC5 baseline: 32 passed, 14 failed. All four Engine12 worker records report SPIRV-Cross submodule update failure before recipe start. Both Strata worker PIDs are live; queue, inbox and generated snapshots show no pending, running or retry entries.",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130"
+    "result": "in_progress",
+    "validation": "Clean RC5 checkout at 7994aedcd passes git show --check. Saved Engine12 x64 lab log confirms git submodule update third_party/SPIRV-Cross failed before compilation.",
+    "blockers": [
+      "Engine12 pinned dependency, integrated build and matched package remain open.",
+      "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
+    ]
   }
 }
