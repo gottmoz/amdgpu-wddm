@@ -391,17 +391,17 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T05:44:52.4378331Z",
+  "last_poll_utc": "2026-12-01T05:59:53.4851485Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T05:44:52.4378331Z",
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "trigger": "manual",
     "result": "in_progress",
-    "validation": "Engine12 x64 cache policy and compile admission receipts PASSED. Latest integrated RC5 32 passed / 14 failed. PS5 and Nagi both zero running and zero ready; all 41 inbox IDs known. PS5 kdata job now recorded done, pending review. Reviewed Nagi IN-DEC01-ledger-fixture-coverage: manifest forwarding claims corroborated, ledger fixture and doclint exit 0. No imports or engineering commits this poll.",
+    "validation": "Both Strata V3 worker processes alive, both checkpoints done, zero running and ready jobs. All 41 GitHub inbox IDs accounted for in queue or rejection history; zero imports. Nagi ledger caller review corroborated against source and doclint exit 0. PS5 KDATA executable-byte counts match in all six rows; proposed parser rejection remains an untested fixture. No engineering commits.",
+    "trigger": "manual",
     "blockers": [
       "Matched versioned RC5 package and non-installing validation remain open.",
-      "No fresh deduplicated inbox tasks; remaining worker outputs require review.",
+      "No fresh deduplicated inbox tasks; ledger argv source absent in the Nagi worktree.",
       "Local scheduler dispatch proof unavailable."
-    ]
+    ],
+    "last_poll_utc": "2026-12-01T05:59:53.4851485Z",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130"
   }
 }
