@@ -391,15 +391,15 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T02:13:57.0177683Z",
+  "last_poll_utc": "2026-12-01T02:29:12.7277486Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T02:13:57.0177683Z",
+    "last_poll_utc": "2026-12-01T02:29:12.7277486Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "RC5 integration checkout 7994aedcd is clean and git show --check passes. Its root tree has no third_party/SPIRV-Cross gitlink; the saved Engine12 x64 failure concerns a separate source checkout.",
+    "validation": "Saved RC5 matrix: 32 passed, 14 failed. Engine12 x64 release receipt pins vkd3d-proton 6e3e7afa and records failure before recipe execution. Its isolated dxil-spirv checkout path is now absent.",
     "blockers": [
-      "Engine12 pinned dependency, integrated build and matched package remain open.",
+      "Restore pinned Engine12 inputs before rerunning graphics rows and package validation.",
       "Strata pilots and reviews remain open. Local scheduler dispatch proof unavailable."
     ]
   }
