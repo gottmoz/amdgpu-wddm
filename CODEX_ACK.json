@@ -391,16 +391,16 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T01:00:15.2117463Z",
+  "last_poll_utc": "2026-12-01T01:14:52.7211913Z",
   "heartbeat": {
+    "last_poll_utc": "2026-12-01T01:14:52.7211913Z",
+    "result": "in_progress",
     "blockers": [
-      "Integrated RC5 rerun and package validation pending. ADL lab rows still need matching verification.",
+      "Integrated RC5 rerun and package validation pending.",
       "Strata reviews and pilots pending. Local scheduler dispatch proof unavailable."
     ],
-    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
-    "last_poll_utc": "2026-12-01T01:00:15.2117463Z",
     "trigger": "manual",
-    "validation": "Focused ADL x64 release passed on source 0b80967d2 with clang-cl 23.1.4 and explicit SDK paths: 3400 checks, zero failures, 43 exports. SHA256 F5193BB51757C084A897A87A7FC3509E130EDB6BE8F446E7058B577722636716. Receipt scratch/sup015-adl-x64-20261201005941/build.log. Latest integrated result remains 32 passed / 14 failed.",
-    "result": "in_progress"
+    "validation": "ADL lab x64 and x86 both exited 0 at source 0b80967d2 with clang-cl 23.1.4 and explicit SDK paths. 3400 and 3447 checks respectively, zero failures, 43 exports each. Receipts: scratch/sup015-adl-lab-20261201011409/{x64,x86}.log. Saved integrated RC5 baseline: 32 passed, 14 failed.",
+    "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130"
   }
 }
