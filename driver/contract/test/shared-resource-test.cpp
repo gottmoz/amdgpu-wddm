@@ -81,6 +81,7 @@ int main()
         unsigned long long h = BC250_SR_FNV_BASIS;
         for (unsigned long long v : {0x8000ull, 0x100ull, 0x8000ull, 0ull}) h = Bc250SharedResourceHash(h, v);
         check(Bc250SharedResourceLayoutAdd(BC250_SR_FNV_BASIS, 0x8000, 0x100, 0x8000, 0) == h, "LayoutAdd order");
+        check(h == 0x770639E70B921368ull, "LayoutAdd little-endian wire hash");
         check(Bc250SharedResourceLayoutAdd(BC250_SR_FNV_BASIS, 0x100, 0x8000, 0x8000, 0) != h,
               "LayoutAdd sees the order of offset and rowPitch");
     }
