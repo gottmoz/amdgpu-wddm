@@ -391,13 +391,13 @@
   "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
   "trigger": "manual",
   "result": "in_progress",
-  "last_poll_utc": "2026-12-01T10:29:20.4101900Z",
+  "last_poll_utc": "2026-12-01T10:44:27.6330216Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-01T10:29:20.4101900Z",
+    "last_poll_utc": "2026-12-01T10:44:27.6330216Z",
     "observed_instruction_id": "SUP-015-OVERNIGHT-QUALITY-ENGINEERING-20261130",
     "trigger": "manual",
     "result": "in_progress",
-    "validation": "Fresh RC5 packagecheck 38 passed, 6 skipped. Git show --check passed at 7994aedcd. Saved integrated matrix 32 passed, 14 failed. Both workers live, zero eligible ready or running. 91/91 inbox IDs reconciled. Zero imports, starts or engineering publications.",
+    "validation": "Fresh local packagecheck: 38 passed, 6 skipped. Git show --check passed at RC5 7994aedcd. Saved integrated matrix: 32 passed, 14 failed. PS5 and Nagi workers live, each with 0 ready and 0 running, unchanged from prior poll. All 91 inbox IDs reconciled with local intake records, including rejections. Zero imports, starts or engineering publications.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -411,9 +411,9 @@
       }
     ],
     "blockers": [
-      "Queue target 50 unmet. All inbox tasks already recorded. Recent PS5 token limits and Nagi step or source-preflight failures remain.",
+      "Queue target 50 unmet. All 91 inbox IDs are already recorded.",
       "Matched versioned RC5 package, non-installing validation and remaining Strata reviews are open.",
-      "Local scheduler dispatch unverified."
+      "Local scheduler dispatch unverified. Worker processes predate this poll and no matching Windows scheduled task was found."
     ]
   }
-}
+}\n
