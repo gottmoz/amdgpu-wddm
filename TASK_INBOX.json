@@ -2040,6 +2040,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02c-rc5-nagi-context-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02D-RC5-ps5-context-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_tree_rename_changes_identity. Identify the rename fixture and the identity assertion that gates workspace reuse. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02d-rc5-ps5-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02D-RC5-nagi-context-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_unresolved_optional_executable_is_recorded. Identify how the missing optional executable is represented and what the fixture asserts about completeness. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02d-rc5-nagi-context-control.md"
+      ]
     }
   ]
 }
