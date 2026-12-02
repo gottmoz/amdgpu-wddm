@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "Both queues empty; batch activation blocked",
-  "last_poll_utc": "2026-12-02T23:14:52.212484+00:00",
+  "result": "SUP-022 blocked on live dispatch integration",
+  "last_poll_utc": "2026-12-02T23:30:05.283608+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T23:14:52.212484+00:00",
+    "last_poll_utc": "2026-12-02T23:30:05.283608+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "Both queues empty; batch activation blocked",
-    "validation": "Both V3 worker processes present. Nagi and PS5 each 0 ready/retry/running, unchanged. Live review ID reconciliation leaves 173 Nagi and 134 PS5 done IDs without a reviewed-ID entry. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved. No refill or start.",
-    "latest_validated_engineering_evidence": "Published RC5 head 3e38781b944fad073bc25e7afb7b296415d17662 (ROCm history digest fix) passed git show --check. C: 10134511616 and D: 801425313792 free bytes at preflight.",
+    "result": "SUP-022 blocked on live dispatch integration",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. Latest NIGHT02 task logs (30 and 60) were empty. No refill submitted or new start confirmed.",
+    "latest_validated_engineering_evidence": "Published RC5 commit 3e38781b944fad073bc25e7afb7b296415d17662 passed all 48 offline test-rocm-venvs.ps1 checks (exit 0) in a detached worktree. No package or engineering commit produced.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
