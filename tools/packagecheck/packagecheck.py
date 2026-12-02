@@ -1475,7 +1475,10 @@ class PackageCheck:
                 r.error("buildinfo", "BLD009", "BUILDINFO.json says version %s, the INF says %s"
                         % (version, ".".join(map(str, self.inf_version))))
         files = info.get("files")
-        if not isinstance(files, dict) or not files:
+        if "files" in info and not isinstance(files, dict):
+            r.error("buildinfo", "BLD014", "BUILDINFO.json files must map package filenames to hashes")
+            return
+        if not files:
             r.warn("buildinfo", "BLD010", "BUILDINFO.json lists no file hashes: it says nothing about the "
                    "binaries next to it, and a sidecar nobody checks is a sidecar that goes stale")
             return
