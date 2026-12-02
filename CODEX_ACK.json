@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; offline packagecheck rerun completed",
-  "last_poll_utc": "2026-12-02T17:59:19.595547+00:00",
+  "result": "SUP-020 blocked; both partial graphics ZIPs passed CRC readback",
+  "last_poll_utc": "2026-12-02T18:14:21.343335+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T17:59:19.595547+00:00",
+    "last_poll_utc": "2026-12-02T18:14:21.343335+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; offline packagecheck rerun completed",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 134 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "At checkout HEAD 5c2c05559, tools/packagecheck ran 44 tests: 38 passed, 6 skipped. Prior partial ZIPs passed inventory SHA-256 and CRC checks. No engineering commit this poll.",
+    "result": "SUP-020 blocked; both partial graphics ZIPs passed CRC readback",
+    "validation": "ps5: 0 pending, 0 running, 0 retry, 0 pending reviews; {'IN-CHATGPT-SUP020-PS5-HISTORY-RECIPE-PIN': 'quarantined', 'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 retry, 0 pending reviews; {'IN-CHATGPT-SUP020-NAGI-GFX-STAGE-TEST': 'rejected', 'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 134 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Local RC5 partial ZIP CRC checks passed. Release SHA-256 69553ec10d7796fa6de4c851fb929c4b387c997af78ef664bf1050ef7ef2b3cd; lab bdad1216d5d96c413f9d7a5e47380faef022c125408a8f9d0a5ff2bbc6f15138. No engineering publication. C: 10457681920 bytes free; D: 802425184256.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,9 +466,9 @@
       }
     ],
     "blockers": [
-      "Graphics publication and attribution gates and INF/runtime closure remain open. Full RC5 requires pinned TheRock and original history inputs.",
-      "Both profiles remain empty versus the previous poll. Recent PS5 and Nagi attempts hit the task input-token cap at 47029 and 42855 cumulative tokens respectively. Nagi GFX stage test is rejected because intake permits only research notes. No equivalent refill passed the execution constraints.",
-      "TaskScheduler Operational log disabled; dispatch unverified."
+      "Graphics publication and attribution gates fail; INF and runtime closure remain open. Full RC5 requires pinned TheRock and original history inputs.",
+      "No eligible refill: repeat worker input-budget failures and GitHub intake permits research notes only. Both worker processes alive; no start this poll.",
+      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
