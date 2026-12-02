@@ -427,17 +427,17 @@
       ]
     }
   ],
-  "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
+  "observed_instruction_id": "SUP-019-20261202-RC",
   "trigger": "manual",
-  "result": "Both RC5 recovery controls passed worker validation. Of six later imports, five passed worker validation and PS5 payload was quarantined. No new imports in this poll.",
-  "last_poll_utc": "2026-12-02T08:14:58.1736191Z",
+  "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
+  "last_poll_utc": "2026-12-02T08:30:19.929246+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T08:14:58.1736191Z",
-    "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
+    "last_poll_utc": "2026-12-02T08:30:19.929246+00:00",
+    "observed_instruction_id": "SUP-019-20261202-RC",
     "trigger": "manual",
-    "result": "Both RC5 recovery controls passed worker validation. Of six later imports, five passed worker validation and PS5 payload was quarantined. No new imports in this poll.",
-    "validation": "PS5 0 ready/running, 93 done, 32 quarantined. Nagi 0 ready/running, 118 done, 43 quarantined. All eight latest GitHub IDs present in SQLite. Last Nagi intake rejection: IN-DEC01-ledger-argv, source path must be an existing bounded text file.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Local generation returned HTTP 200 and three reasoning tokens. Both worker recovery controls have passing SQLite validation receipts.",
+    "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
+    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-RC5-DEC02-ps5-flavour-pin not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-RC5-DEC02-nagi-flavour-pin running, start log=True. Intake: 99 SQLite, 15 rejection-only, 1 unresolved.",
+    "latest_validated_engineering_evidence": "One package regression passed in each exact worker checkout. RC5 6bcdc1663 passed git show --check. Local tester.38 metadata names TheRock 10.3.0a20261030; the recipe requires original AMD input files to match hashes from therock.json. Free bytes [11234013184, 805376368640].",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -455,11 +455,12 @@
       }
     ],
     "blockers": [
-      "Matched RC5 package pending pinned TheRock and prior ROCm payload history.",
-      "No local scheduler dispatch proof.",
-      "Worker engineering outputs still require source review and independent validation before publication. Both queues are empty."
+      "Matched RC5 package pending. Verified original TheRock inputs and prior ROCm payload history are pending. Independent worker output review remains open.",
+      "Local TaskScheduler Operational log disabled; dispatch unverified.",
+      "Both profiles have zero ready/retry jobs at polling.",
+      "Start confirmation pending for at least one package-gate job."
     ],
-    "intake_commit": "52277cc57c198842004facb4092322870987dac5"
+    "intake_commit": "c2cf7f9b54530af0cbcb5cb76d6f6728cee4ec7b"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
