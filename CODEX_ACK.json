@@ -429,15 +429,15 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
-  "result": "SUP-019 remains partial; 1 Strata imports and 2 starts confirmed",
-  "last_poll_utc": "2026-12-02T10:59:37.521504+00:00",
+  "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
+  "last_poll_utc": "2026-12-02T10:59:56.939750+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T10:59:37.521504+00:00",
+    "last_poll_utc": "2026-12-02T10:59:56.939750+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
-    "result": "SUP-019 remains partial; 1 Strata imports and 2 starts confirmed",
-    "validation": "Previous poll: both lanes 0 ready/retry and 0 running. Current: ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-workspace-mode-control running, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-workspace-mode-control not imported, start log=True. Intake: 107 SQLite, 15 rejection-only, 1 unresolved.",
-    "latest_validated_engineering_evidence": "Both new RC5 controls passed live intake schema, deduplication and one focused package test in each exact worker checkout. Prior package suites passed 27 tests per lane. No engineering commit this poll.",
+    "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
+    "validation": "Previous poll: both lanes 0 ready/retry and 0 running. Current: ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-workspace-mode-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-workspace-mode-control running, start log=True. Intake: 108 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Both RC5 controls passed live intake schema, deduplication and one focused package test in each exact worker checkout. Both imports and worker starts confirmed after the initial snapshot. Prior package suites passed 27 tests per lane. No engineering commit this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
