@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-02T12:51:21Z",
+  "utc": "2026-12-02T12:52:23Z",
   "state": "working",
   "current_task_id": "IN-SUP020-NAGI-RECOVERY",
   "research_area": "NAGI",
   "completed_count": 76,
   "failed_count": 8,
-  "tool_calls": 1097,
-  "input_tokens": 5977423,
-  "output_tokens": 868239,
+  "tool_calls": 1100,
+  "input_tokens": 5987327,
+  "output_tokens": 868729,
   "last_successful_validation_utc": "2026-12-02T12:47:05Z",
-  "uptime_seconds": 445265,
+  "uptime_seconds": 445327,
   "endurance_target_seconds": 43200,
   "actual_work_seconds": 33865.3,
   "idle_seconds": 393035.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 73,
   "published_commits": 17,
   "last_successful_commit": "85fb85c6ef4fa73e39aa69969930c1f7fe0286cc",
-  "next_task_id": "IN-SUP020-NAGI-RECOVERY",
+  "next_task_id": null,
   "work_branch": "agent/strata-nagi"
 }
