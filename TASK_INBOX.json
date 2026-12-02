@@ -2182,6 +2182,19 @@
       "allowed_writes": [
         "docs/research/strata/in-sup020-nagi-inf-source-base.md"
       ]
+    },
+    {
+      "id": "IN-SUP020-nagi-dxvk-pair-gate",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Inspect only test_config_refuses_unmeasured_pair_before_move. State which staged component is changed, which gate rejects it despite the fixture hash update, and which directory assertion confirms no move. Three sentences with line citations.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-dxvk-pair-gate.md"
+      ]
     }
   ]
 }
