@@ -1798,6 +1798,30 @@
       "allowed_writes": [
         "docs/research/strata/in-rc5-dec02-nagi-flavour-pin.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ROW-ps5-package-gate",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_a_source_row_without_a_source_field_fails. Explain which source field the fixture removes, which gate rejects it, and why the assertion matters. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-row-ps5-package-gate.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ROW-nagi-package-gate",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_an_unclaimed_record_fails. Identify the added file and the exact assertion that rejects an unclaimed record. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-row-nagi-package-gate.md"
+      ]
     }
   ]
 }
