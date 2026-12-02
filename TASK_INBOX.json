@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -2116,6 +2116,32 @@
       "allow_public_fetch": true,
       "allowed_writes": [
         "docs/research/strata/in-sup020-ps5-recovery.md"
+      ]
+    },
+    {
+      "id": "IN-SUP020-ps5-dependency",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-sources.json"
+      ],
+      "objective": "For SUP-020, inspect only the first kit8-qwen-split history input in the release recipe. Record the row identity, workspace path and any SHA-256 pin on that input. State whether this file alone can authenticate a recovered history manifest. Write a short cited note.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-ps5-dependency.md"
+      ]
+    },
+    {
+      "id": "IN-SUP020-nagi-dependency",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "https://github.com/ROCm/TheRock"
+      ],
+      "objective": "For SUP-020, inspect only the official TheRock repository landing page. Report whether it documents a Windows gfx101X build target or artifact, quoting the exact target if listed. Distinguish documented support from absence on this page. Write a short cited note.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-dependency.md"
       ]
     }
   ]
