@@ -413,19 +413,31 @@
         "Task Scheduler Operational event log disabled; local dispatch unverified.",
         "Both prior RC5 pilots quarantined after HTTP 503; worker inference recovery unverified. No duplicate refill."
       ]
+    },
+    {
+      "instruction_id": "SUP-019-20261202-RC",
+      "utc": "2026-12-02T08:00:47.928886+00:00",
+      "disposition": "blocked",
+      "evidence": "RC5 integration tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Two exact worker-checkout RC5 package gate unittests passed. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink matched byte for byte.",
+      "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-recovery-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-recovery-control running, start log=True. Intake: 88 SQLite, 15 rejection-only, 0 unresolved.",
+      "blockers": [
+        "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
+        "Local TaskScheduler Operational log disabled; dispatch unverified.",
+        "Pilot output review pending. Hold additional refill until the two recovery controls have tested outputs."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
+  "observed_instruction_id": "SUP-019-20261202-RC",
   "trigger": "manual",
-  "result": "SUP-019 remains blocked. No new imports or worker starts observed.",
-  "last_poll_utc": "2026-12-02T07:30:09.841031+00:00",
+  "result": "SUP-019 partially executed and remains blocked. Generation probe returned OK. Two pilot controls preflighted; 2 SQLite imports and 2 start logs verified.",
+  "last_poll_utc": "2026-12-02T08:00:47.928886+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T07:30:09.841031+00:00",
-    "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
+    "last_poll_utc": "2026-12-02T08:00:47.928886+00:00",
+    "observed_instruction_id": "SUP-019-20261202-RC",
     "trigger": "manual",
-    "result": "SUP-019 remains blocked. No new imports or worker starts observed.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed local git show --check. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink byte-identical.",
+    "result": "SUP-019 partially executed and remains blocked. Generation probe returned OK. Two pilot controls preflighted; 2 SQLite imports and 2 start logs verified.",
+    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-recovery-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-recovery-control running, start log=True. Intake: 88 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 integration tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Two exact worker-checkout RC5 package gate unittests passed. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink matched byte for byte.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -443,11 +455,11 @@
       }
     ],
     "blockers": [
-      "Bounded local generation probe: HTTP 503 with NaN #879. Prior pilots quarantined. Refill deferred.",
-      "Pinned TheRock and prior ROCm payload history are missing for matched RC5.",
-      "Task Scheduler Operational log disabled. Local dispatch unverified."
+      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
+      "Local TaskScheduler Operational log disabled; dispatch unverified.",
+      "Pilot output review pending. Hold additional refill until the two recovery controls have tested outputs."
     ],
-    "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
+    "intake_commit": "52277cc57c198842004facb4092322870987dac5"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
