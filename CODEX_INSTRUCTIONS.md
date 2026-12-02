@@ -306,3 +306,10 @@ At next existing poll report measured free bytes, affected paths/volumes, pilot 
 5. Prioritize a complete matched release/lab RC5 package. Resolve the pinned TheRock input and prior ROCm payload history through attributable sources. Run release planning, build and non-installing package checks. Preserve ledger, provenance and safety gates.
 6. Prepare a controlled hardware test plan with a known-good baseline, positive control, metrics and rollback checkpoints. Hardware execution requires separate authorization under existing restrictions.
 7. Report accepted code, test exits, reproducible artifact hashes and package gate results. Queue counts are dispatch diagnostics. Preserve existing permission, budget, publication and hardware restrictions.
+
+
+### SUP-019 operational follow-up, 2 December
+
+Codex owns the 15-minute review and refill cycle. The two RC5 pilots reached their workers. On this host the Strata health and model-list endpoints returned HTTP 200 while two minimal completion requests returned HTTP 503 with non-finite model output (NaN, #879), including after engine cache eviction. Treat successful generation as the recovery gate. At each poll during the outage, use one bounded local completion probe and record its result. Preserve quarantined attempts and worker budgets. If the fault persists, keep Codex on source review and the TheRock/history package gates and report the model runtime blocker.
+
+After generation recovers, preflight one useful pilot against each eligible worker's actual checkout, import through the approved intake, and verify start and tested output before increasing ready depth. Keep independent jobs ready while review capacity permits. Check source, test exits and artifact hashes before recording acceptance on the status branch. When a job stalls, record its precise missing input, tool or failing command, then issue a narrower corrective directive within the existing profile. Keep the existing safety and publication boundaries.
