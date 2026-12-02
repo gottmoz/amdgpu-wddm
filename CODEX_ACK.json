@@ -427,17 +427,17 @@
       ]
     }
   ],
-  "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
+  "observed_instruction_id": "SUP-019-20261202-RC",
   "trigger": "manual",
   "result": "SUP-019 partially executed; 1 Strata imports and 1 starts confirmed",
-  "last_poll_utc": "2026-12-02T12:29:29.697055+00:00",
+  "last_poll_utc": "2026-12-02T12:44:05.630586+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T12:29:29.697055+00:00",
-    "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
+    "last_poll_utc": "2026-12-02T12:44:05.630586+00:00",
+    "observed_instruction_id": "SUP-019-20261202-RC",
     "trigger": "manual",
     "result": "SUP-019 partially executed; 1 Strata imports and 1 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02D-RC5-ps5-context-control not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02D-RC5-nagi-context-control running, start log=True. Intake: 121 SQLite, 15 rejection-only, 1 unresolved.",
-    "latest_validated_engineering_evidence": "Both previous controls completed and were reviewed against their fixtures. PS5 unreadable-input diagnostic corroborated. Nagi fixture asserts refusal but does not instrument reads. Both focused reruns and both new preflight tests passed. Before refill both profiles had zero ready and zero running. Existing validated ROCm digest fix 3e38781b944fad073bc25e7afb7b296415d17662; prior host suite 48 checks passed. Free bytes C: 11237806080, D: 805287686144.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02E-RC5-ps5-context-control not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02E-RC5-nagi-context-control running, start log=True. Intake: 123 SQLite, 15 rejection-only, 1 unresolved.",
+    "latest_validated_engineering_evidence": "Reviewed both completed DEC02D notes. PS5 rename changes the receipt identity; Nagi fixture asserts the not-resolved marker only, so its reuse claim exceeds the fixture. Both exact worker checkouts passed 16 context tests each. Both DEC02E focused controls passed live intake preflight. Prior validated ROCm digest fix 3e38781b944fad073bc25e7afb7b296415d17662 (48 host checks). Before refill both profiles had zero ready and zero running.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -460,7 +460,7 @@
       "Both profiles have zero ready/retry jobs after intake.",
       "Start confirmation pending for at least one context-control job."
     ],
-    "intake_commit": "f6b8e68982aadeea18fbb815e6f5ec9fda15bac3"
+    "intake_commit": "ef97d74fdd8595926ef12a0b13bcfa503a9a15e6"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
