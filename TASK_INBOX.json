@@ -2169,6 +2169,19 @@
       "allowed_writes": [
         "docs/research/strata/in-sup020-nagi-pin-regression.md"
       ]
+    },
+    {
+      "id": "IN-SUP020-nagi-inf-source-base",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Inspect only render_inf in tools/release/driver_package.py lines 145-204. Identify the generated INF source directory base for staged DriverStore members and whether it is derived from the source or destination field. Record a short cited result for SUP-020. Do not run commands or read other files.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-inf-source-base.md"
+      ]
     }
   ]
 }
