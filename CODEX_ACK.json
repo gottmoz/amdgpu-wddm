@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts observed; both worker processes alive",
-  "last_poll_utc": "2026-12-02T04:44:10.501852+00:00",
+  "result": "SUP-017 unchanged; queues unchanged; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-02T04:59:36.750134+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T04:44:10.501852+00:00",
+    "last_poll_utc": "2026-12-02T04:59:36.750134+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts observed; both worker processes alive",
+    "result": "SUP-017 unchanged; queues unchanged; zero new imports or starts observed",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Free bytes C: 11282907136, D: 806482837504.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check and all four PE identity tests against exact commit sources. Free bytes C: 11279945728, D: 806475481088.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -434,7 +434,7 @@
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling.",
-      "Both previous RC5 pilots remain quarantined after HTTP 503. Inference recovery is unverified. No duplicate refill."
+      "Both previous RC5 pilots remain quarantined after HTTP 503. Backend recovery unverified; refill deferred."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
