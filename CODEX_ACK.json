@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; partial graphics archives verified offline",
-  "last_poll_utc": "2026-12-02T17:28:58.884827+00:00",
+  "result": "SUP-020 blocked; offline package checker passed 27 tests",
+  "last_poll_utc": "2026-12-02T17:44:26.295274+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T17:28:58.884827+00:00",
+    "last_poll_utc": "2026-12-02T17:44:26.295274+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; partial graphics archives verified offline",
-    "validation": "ps5: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 133 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Both local partial graphics ZIPs passed CRC and every member matched its inventory SHA-256 (9 release, 5 lab). Saved commit-presence and containment gates pass. No engineering publication this poll.",
+    "result": "SUP-020 blocked; offline package checker passed 27 tests",
+    "validation": "ps5: 0 pending, 0 running, 0 retry, 0 pending reviews; {'IN-CHATGPT-SUP020-PS5-HISTORY-RECIPE-PIN': 'quarantined', 'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 retry, 0 pending reviews; {'IN-CHATGPT-SUP020-NAGI-GFX-STAGE-TEST': 'rejected', 'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 134 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "27 offline package checker tests passed at 5c2c05559. Prior partial graphics ZIPs passed inventory SHA-256 and CRC checks (9 release, 5 lab). No new engineering commit. PS5 history-pin task imported and reached the worker, then quarantined with TASK_INPUT_TOKEN_BUDGET_EXCEEDED. No equivalent refill submitted.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,7 +466,7 @@
       }
     ],
     "blockers": [
-      "Graphics RC5 publication and attribution gates fail; INF and assembled runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs. Both live workers previously quarantined comparable tasks on input budget; no equivalent refills submitted.",
+      "Graphics publication and attribution gates fail; INF and runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs. Both worker queues remain empty after input-budget quarantines.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
