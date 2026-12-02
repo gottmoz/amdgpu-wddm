@@ -429,14 +429,14 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
-  "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
+  "result": "SUP-019 in progress; 2 Strata imports and 2 starts confirmed",
   "last_poll_utc": "2026-12-02T10:29:32.457025+00:00",
   "heartbeat": {
     "last_poll_utc": "2026-12-02T10:29:32.457025+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
-    "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-workspace-pin-control running, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-workspace-pin-control not imported, start log=False. Intake: 105 SQLite, 15 rejection-only, 1 unresolved.",
+    "result": "SUP-019 in progress; 2 Strata imports and 2 starts confirmed",
+    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-workspace-pin-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-workspace-pin-control running, start log=True. Intake: 106 SQLite, 15 rejection-only, 0 unresolved.",
     "latest_validated_engineering_evidence": "RC5 packagecheck deddd150e7704fd38b9652400db00ac60268d68c passed git show --check. Reviewed both source-pin outputs and independently passed their exact worker-checkout tests. PS5 note mislabels the first return value as a pass flag; it is a checked-resource count. Both notes correctly identify the weak truthiness-only error assertion. Both workspace-pin intake preflights passed schema, scope and focused tests. No new engineering code published.",
     "engineering_commits": [
       {
@@ -457,8 +457,7 @@
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero buffered ready/retry jobs.",
-      "Start confirmation pending for at least one workspace-pin job."
+      "Both profiles have zero buffered ready/retry jobs."
     ],
     "intake_commit": "aa265965456779574f914959bf4af2f400c7e9da"
   },
