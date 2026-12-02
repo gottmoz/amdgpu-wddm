@@ -440,14 +440,14 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked on graphics provenance and full RC5 dependencies",
-  "last_poll_utc": "2026-12-02T14:59:44.598455+00:00",
+  "result": "SUP-020 blocked on graphics provenance; Nagi follow-up imported and started",
+  "last_poll_utc": "2026-12-02T15:00:07.556312+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T14:59:44.598455+00:00",
+    "last_poll_utc": "2026-12-02T15:00:07.556312+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked on graphics provenance and full RC5 dependencies",
-    "validation": "Previous poll had one running per profile and zero ready. Both worker PIDs are live; zero pending reviews in either store at initial check. No code integrated this poll. ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-targets': 'awaiting import'}. Intake: 128 SQLite, 15 rejection-only, 1 unresolved.",
+    "result": "SUP-020 blocked on graphics provenance; Nagi follow-up imported and started",
+    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-targets': 'running'}. Intake: 129 SQLite, 15 rejection-only, 0 unresolved. Nagi follow-up worker start confirmed in local SQLite at 14:59:45 UTC; PS5 remains blocked by repeated token-budget quarantine. Scheduler launch unverified.",
     "latest_validated_engineering_evidence": "Rehashed unsigned release KMD 5f9856918b6c1a1b6ddd82f685ff7ab7e2f078c4bc1c63c11f0e9bd8deb6522e and lab KMD edfa9c7dd7bf57b9341c6ad63943bc64138d130e83508750fca13fb39e47fb17. Graphics gate receipt passes commit, compiler, state-history and containment checks; publication and attribution fail. Four INF source members per flavour remain unmapped in the recorded closure check. Reviewed Nagi dependency note: page chrome cannot verify gfx101X availability. Preflighted pinned CMake target follow-up.",
     "engineering_commits": [
       {
