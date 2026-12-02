@@ -1894,6 +1894,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-workspace-mode-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-adl-staging-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_adl_undeclared_or_missing_source_refused_before_mutation. Record which undeclared or missing ADL inputs fail and which assertion proves staging is unchanged. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-adl-staging-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-adl-staging-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_adl_staging_pins_both_flavours_and_preserves_bytes. Record how staging selects release versus lab ADL pins and the exact assertion for preserved bytes. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-adl-staging-control.md"
+      ]
     }
   ]
 }
