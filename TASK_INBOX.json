@@ -2236,6 +2236,318 @@
       "allowed_writes": [
         "docs/research/strata/in-chatgpt-sup020-ps5-history-recipe-pin.md"
       ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-01",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Identify the exact validation condition for duplicate destination paths in package members, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-01.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-02",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Identify the exact check that rejects a missing staged member before packaging, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-02.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-03",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Identify how architecture-specific INF sections are selected, with exact field names. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-03.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-04",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Identify the package member rule for catalog files and whether unsigned staging is explicitly distinguished. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-04.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-05",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Identify one existing negative fixture for unsafe destination path handling and its expected error. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-05.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-06",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Identify one existing fixture checking INF copy-list completeness and its assertion, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-06.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-07",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Identify one existing fixture checking missing runtime DLL staging and its assertion, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-07.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-08",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "docs/testing/mesa-zink-umd-dev-build-2026-11-27.md"
+      ],
+      "objective": "Extract the documented compiler and linker flags governing reproducible PE identity, if present. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-08.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-09",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "docs/testing/mesa-zink-umd-dev-build-2026-11-27.md"
+      ],
+      "objective": "Extract the documented source layout requirement for reproducible Zink output, if present. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-09.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/packagecheck/README.md"
+      ],
+      "objective": "Identify the documented offline command for checking a staged package directory rather than an archive, if present. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-10.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-11",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/packagecheck/README.md"
+      ],
+      "objective": "Identify whether the documented checker distinguishes archive integrity from dependency closure. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-11.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-12",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/blaslt/README.md"
+      ],
+      "objective": "Identify the documented minimum library prerequisites for the BLASLt host build; no acquisition. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-12.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-13",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "PS5_VERSION_COMPARISON.md"
+      ],
+      "objective": "Identify one explicitly documented limitation of cross-version metadata comparison; do not infer component identity. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-13.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-14",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "PS5_COMPONENT_MATRIX.md"
+      ],
+      "objective": "Identify one entry explicitly marked uncertain and its documented evidence limitation; no binary access. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-14.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-15",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "PS5_ELF_REJECTION_REPORT.md"
+      ],
+      "objective": "Identify one documented false-positive category and the stated rejection criterion; no binary access. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-15.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-16",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "docs/research/ps5-elf-type-crosscheck.md"
+      ],
+      "objective": "Identify the documented distinction between ELF type evidence and confirmed component identity. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-16.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-17",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "docs/research/psp-loader-boundaries.md"
+      ],
+      "objective": "Identify one explicitly documented uncertainty in loader compatibility conclusions; no security bypass. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-17.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-18",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "PS5_SEGMENT_HASH_AUDIT.json"
+      ],
+      "objective": "Inspect only schema or first record; identify whether hash scope is explicitly recorded, without exposing hash values. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-18.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-19",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "PS5_DUMP_INVENTORY.json"
+      ],
+      "objective": "Inspect only schema or first record; identify whether provenance and version are separate metadata fields. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-19.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-20",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "PS5_PUP_STABLE_ENTRIES.json"
+      ],
+      "objective": "Inspect only schema or first record; identify whether stability is defined by metadata or byte identity; no extraction. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-20.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-21",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "objective": "Identify the parser's explicit rejection of unsupported endianness and corresponding error label, if present. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-21.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-22",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Identify one synthetic fixture for overlapping file ranges and its expected result, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-22.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-23",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Identify one synthetic fixture for zero-length segments and its expected result, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-23.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-DEC02-BATCH24-24",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Identify one synthetic fixture for integer boundary handling in segment sizes and its expected result, or state absent. Read only the relevant bounded excerpt of this source. If missing or already answered, stop and record the precise limitation or prior citation. Maximum four short sentences with source lines; no shell, no binary access, no additional files.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-dec02-batch24-24.md"
+      ]
     }
   ]
 }
