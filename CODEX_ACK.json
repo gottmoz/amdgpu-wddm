@@ -429,15 +429,15 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC",
   "trigger": "manual",
-  "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
-  "last_poll_utc": "2026-12-02T08:30:19.929246+00:00",
+  "result": "SUP-019 in progress; 2 Strata imports and 2 starts confirmed",
+  "last_poll_utc": "2026-12-02T09:59:28.744083+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T08:30:19.929246+00:00",
+    "last_poll_utc": "2026-12-02T09:59:28.744083+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC",
     "trigger": "manual",
-    "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-RC5-DEC02-ps5-flavour-pin not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-RC5-DEC02-nagi-flavour-pin running, start log=True. Intake: 99 SQLite, 15 rejection-only, 1 unresolved.",
-    "latest_validated_engineering_evidence": "One package regression passed in each exact worker checkout. RC5 6bcdc1663 passed git show --check. Local tester.38 metadata names TheRock 10.3.0a20261030; the recipe requires original AMD input files to match hashes from therock.json. Free bytes [11234013184, 805376368640].",
+    "result": "SUP-019 in progress; 2 Strata imports and 2 starts confirmed",
+    "validation": "ps5: 0 ready/retry, 1 running, 0 pending SQLite reviews; IN-DEC02-RC5-ROW-ps5-package-gate running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending SQLite reviews; IN-DEC02-RC5-ROW-nagi-package-gate running, start log=True. Intake: 102 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Published RC5 packagecheck deddd150e7704fd38b9652400db00ac60268d68c: 39 passed, 6 skipped in exact local checkout. Both new package gate controls passed in exact worker checkouts. Both previous flavour-pin jobs are done in SQLite. Before refill both profiles had zero ready and zero running. Independent review backlog remains open.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -455,12 +455,11 @@
       }
     ],
     "blockers": [
-      "Matched RC5 package pending. Verified original TheRock inputs and prior ROCm payload history are pending. Independent worker output review remains open.",
+      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Start confirmation pending for at least one package-gate job."
+      "Both profiles have zero ready/retry jobs at polling."
     ],
-    "intake_commit": "c2cf7f9b54530af0cbcb5cb76d6f6728cee4ec7b"
+    "intake_commit": "b15ef99b412507ddab104d44e97d9ca0ad3d8d84"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
