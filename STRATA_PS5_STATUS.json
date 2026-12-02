@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-02T12:29:36Z",
+  "utc": "2026-12-02T12:30:38Z",
   "state": "working",
   "current_task_id": "IN-DEC02D-RC5-ps5-context-control",
   "research_area": "RE03",
   "completed_count": 37,
   "failed_count": 14,
-  "tool_calls": 922,
-  "input_tokens": 4519638,
-  "output_tokens": 833535,
+  "tool_calls": 923,
+  "input_tokens": 4522397,
+  "output_tokens": 833888,
   "last_successful_validation_utc": "2026-12-02T12:15:57Z",
-  "uptime_seconds": 454494,
+  "uptime_seconds": 454556,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 27479.8,
   "idle_seconds": 407825.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 34,
   "published_commits": 28,
   "last_successful_commit": "96523488fd0c4d3a42fe9c946c67022d981e9846",
-  "next_task_id": "IN-DEC02D-RC5-ps5-context-control",
+  "next_task_id": null,
   "work_branch": "research/ps5-firmware"
 }
