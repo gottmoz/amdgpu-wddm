@@ -2064,6 +2064,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02d-rc5-nagi-context-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02E-RC5-ps5-context-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_host_update_revision_invalidates_reuse_and_unreadable_identity_refuses_it. Identify the host revision mutation and the independent unreadable host identity refusal. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02e-rc5-ps5-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02E-RC5-nagi-context-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_environment_order_and_path_content_are_inputs. Identify what changes in PATH order and executable content and which identity asserts each invalidation. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02e-rc5-nagi-context-control.md"
+      ]
     }
   ]
 }
