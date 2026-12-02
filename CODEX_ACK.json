@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 partial; three isolated dispatch tests passed",
-  "last_poll_utc": "2026-12-02T21:59:13.421956+00:00",
+  "result": "SUP-022 partial; offline RC5 package checks rerun",
+  "last_poll_utc": "2026-12-02T22:14:03.038475+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T21:59:13.421956+00:00",
+    "last_poll_utc": "2026-12-02T22:14:03.038475+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 partial; three isolated dispatch tests passed",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Three isolated dispatch tests passed at a198ab2b9. No new engineering commit or worker start confirmed.",
+    "result": "SUP-022 partial; offline RC5 package checks rerun",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; nagi: 0 pending, 0 retry, 0 running, 0 pending review. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: 218/16/0.",
+    "latest_validated_engineering_evidence": "Fresh offline packagecheck on dev/build-ci dba894090: 38 passed, 6 skipped, exit 0. No new engineering commit or verified refill.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -488,8 +488,8 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch and durable checkpoint integration remain open; no eligible refill confirmed for the overnight batch.",
-      "Saved RC5 graphics gates report attribution and source publication failures; full RC5 requires pinned inputs.",
+      "Shared live dispatch, durable checkpoint integration and restart reconciliation remain open. No eligible overnight refill verified.",
+      "Graphics RC5 source publication, attribution and runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; launch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
