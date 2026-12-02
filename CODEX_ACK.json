@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts; both workers alive",
-  "last_poll_utc": "2026-12-02T03:44:21.644051+00:00",
+  "result": "SUP-017 unchanged; zero new imports or starts observed; queues unchanged",
+  "last_poll_utc": "2026-12-02T03:59:23.533152+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T03:44:21.644051+00:00",
+    "last_poll_utc": "2026-12-02T03:59:23.533152+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts; both workers alive",
+    "result": "SUP-017 unchanged; zero new imports or starts observed; queues unchanged",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 checkout 5c2c05559f94c86032eb866c5b297478fcdabc94 with a one-line local edit: 4 PE identity tests passed and git diff --check passed. Prior exact-commit packagecheck: 38 passed, 6 skipped. Free bytes C: 11271557120, D: 806511005696.",
+    "latest_validated_engineering_evidence": "Authenticated RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. TEMP/TMP and Strata databases/logs on D:. Free bytes C: 11268694016, D: 806503649280.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,8 +431,8 @@
       }
     ],
     "blockers": [
-      "Both queues remain empty. Prior RC5 package jobs remain quarantined after HTTP 503; worker inference recovery is unverified and refill was deferred.",
-      "Matched RC5 package pending missing payload inputs, including pinned TheRock and history inputs.",
+      "Both queues empty. Both preceding RC5 package pilots remain quarantined with HTTP 503 recorded in SQLite. Inference recovery unverified; no duplicate refill.",
+      "Matched RC5 package pending pinned TheRock and history inputs.",
       "Task Scheduler Operational log disabled; dispatch unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
