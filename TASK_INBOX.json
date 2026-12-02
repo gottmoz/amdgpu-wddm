@@ -1822,6 +1822,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-row-nagi-package-gate.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-source-pin-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "For RC5 version checks, read the supplied file once. State what test_prior_release expects and cite its assertion.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-source-pin-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-source-pin-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "For RC5 package checks, read the supplied file once. State what test_wrong_flavour expects and cite its assertion.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-source-pin-control.md"
+      ]
     }
   ]
 }
