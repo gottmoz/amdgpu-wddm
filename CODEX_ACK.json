@@ -429,15 +429,15 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
-  "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
-  "last_poll_utc": "2026-12-02T11:44:36.658019+00:00",
+  "result": "SUP-019 remains partial; 0 Strata imports and 0 starts confirmed",
+  "last_poll_utc": "2026-12-02T11:44:51.511913+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T11:44:36.658019+00:00",
+    "last_poll_utc": "2026-12-02T11:44:51.511913+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
-    "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 114 SQLite, 15 rejection-only, 2 unresolved.",
-    "latest_validated_engineering_evidence": "Reviewed both completed Zink context notes against their source fixtures. The two independent reruns and both new focused controls passed in the exact worker checkouts. New controls cover same-size same-mtime replacement and missing helper or mapping. Prior validated package checker commit deddd150e7704fd38b9652400db00ac60268d68c (39 passed, 6 skipped). No engineering commit this poll.",
+    "result": "SUP-019 remains partial; 0 Strata imports and 0 starts confirmed",
+    "validation": "Supersedes stale package-gate counts in f648fe48. Before refill: both lanes zero ready, one running. After refill: ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-zink-input-control not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-zink-input-control not imported, start log=False. Intake: 114 SQLite, 15 rejection-only, 2 unresolved.",
+    "latest_validated_engineering_evidence": "Reviewed both completed Zink context notes against source; two independent reruns and both new preflight tests passed in exact worker checkouts. Prior package checker deddd150e7704fd38b9652400db00ac60268d68c: 39 passed, 6 skipped. No engineering commit this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -457,7 +457,8 @@
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling."
+      "Both profiles have zero ready/retry jobs at polling.",
+      "Start confirmation pending for at least one new Zink input control."
     ],
     "intake_commit": "0ee1455a64f49b37cd3a255766a4f17f5fae5707"
   },
