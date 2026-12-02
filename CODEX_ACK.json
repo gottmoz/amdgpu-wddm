@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; four offline PE identity tests passed",
-  "last_poll_utc": "2026-12-02T17:13:53.318654+00:00",
+  "result": "SUP-020 blocked; partial graphics archives verified offline",
+  "last_poll_utc": "2026-12-02T17:28:58.884827+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T17:13:53.318654+00:00",
+    "last_poll_utc": "2026-12-02T17:28:58.884827+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; four offline PE identity tests passed",
+    "result": "SUP-020 blocked; partial graphics archives verified offline",
     "validation": "ps5: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 133 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Four PE identity unit tests passed in the published RC5 checkout. Previous offline checks verified hashes and import inventories for the two unsigned KMD flavours, x64 Zink and hosted RADV. No new engineering commit or assembled graphics-only package.",
+    "latest_validated_engineering_evidence": "Both local partial graphics ZIPs passed CRC and every member matched its inventory SHA-256 (9 release, 5 lab). Saved commit-presence and containment gates pass. No engineering publication this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,8 +466,7 @@
       }
     ],
     "blockers": [
-      "Graphics RC5 still needs publication, attribution and assembled runtime closure. Full RC5 requires verified pinned TheRock and original history inputs.",
-      "Both worker PIDs live at poll. Prior scoped PS5 and Nagi jobs exceeded the input budget; no equivalent retries submitted. Compare intake and state counts with prior poll.",
+      "Graphics RC5 publication and attribution gates fail; INF and assembled runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs. Both live workers previously quarantined comparable tasks on input budget; no equivalent refills submitted.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
