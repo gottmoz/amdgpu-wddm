@@ -430,14 +430,14 @@
   "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
   "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
-  "last_poll_utc": "2026-12-02T11:45:16.855151+00:00",
+  "last_poll_utc": "2026-12-02T12:00:06.054114+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T11:45:16.855151+00:00",
+    "last_poll_utc": "2026-12-02T12:00:06.054114+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
     "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
-    "validation": "Before refill: both lanes zero ready, one running. After refill: ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-zink-input-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-zink-input-control running, start log=True. Intake: 116 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Reviewed both completed Zink context notes against source; two independent reruns and both new preflight tests passed in exact worker checkouts. Prior package checker deddd150e7704fd38b9652400db00ac60268d68c: 39 passed, 6 skipped. No engineering commit this poll.",
+    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02B-RC5-ps5-context-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02B-RC5-nagi-context-control running, start log=True. Intake: 118 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Reviewed both completed Zink notes against source and reran both worker-checkout tests successfully. Both refill preflight tests passed. A standalone PowerShell check confirmed the prior-history digest pattern accepts 64 hex characters plus LF, while strict end anchoring rejects it. TheRock and history workspace paths declared in recipe 5f5086fc76e4e8c649fd7d6229fa4516cfd8c7d0 are absent locally. No engineering publication.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -459,7 +459,7 @@
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling."
     ],
-    "intake_commit": "0ee1455a64f49b37cd3a255766a4f17f5fae5707"
+    "intake_commit": "e10d7f5ec1e36a8ad7a5b9f46182d723238124e7"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
