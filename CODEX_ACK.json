@@ -429,15 +429,15 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC",
   "trigger": "manual",
-  "result": "SUP-019 in progress; 2 Strata imports and 2 starts confirmed",
-  "last_poll_utc": "2026-12-02T09:59:28.744083+00:00",
+  "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
+  "last_poll_utc": "2026-12-02T10:15:04.897578+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T09:59:28.744083+00:00",
+    "last_poll_utc": "2026-12-02T10:15:04.897578+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC",
     "trigger": "manual",
-    "result": "SUP-019 in progress; 2 Strata imports and 2 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 1 running, 0 pending SQLite reviews; IN-DEC02-RC5-ROW-ps5-package-gate running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending SQLite reviews; IN-DEC02-RC5-ROW-nagi-package-gate running, start log=True. Intake: 102 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Published RC5 packagecheck deddd150e7704fd38b9652400db00ac60268d68c: 39 passed, 6 skipped in exact local checkout. Both new package gate controls passed in exact worker checkouts. Both previous flavour-pin jobs are done in SQLite. Before refill both profiles had zero ready and zero running. Independent review backlog remains open.",
+    "result": "SUP-019 in progress; 1 Strata imports and 1 starts confirmed",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-source-pin-control not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-source-pin-control running, start log=True. Intake: 103 SQLite, 15 rejection-only, 1 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 packagecheck deddd150e7704fd38b9652400db00ac60268d68c passed git show --check. Nagi unclaimed-record note matched the exact source and its test passed independently. PS5 row pilot exceeded its step budget. Two smaller version controls passed schema and focused tests before submission. The broader Nagi version suite exposed missing FileDescription metadata for dxvk_stub.dll in the mixed-pin fixture.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -457,9 +457,10 @@
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling."
+      "Both profiles have zero ready/retry jobs at polling.",
+      "Start confirmation pending for at least one package-gate job."
     ],
-    "intake_commit": "b15ef99b412507ddab104d44e97d9ca0ad3d8d84"
+    "intake_commit": "0d7cbdcf31550a8d2b7e8128ceb72b25f9006adb"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
