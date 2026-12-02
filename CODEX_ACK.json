@@ -451,15 +451,15 @@
   ],
   "observed_instruction_id": "SUP-021-20261202-NIGHT",
   "trigger": "manual",
-  "result": "SUP-021 partially executed; existing workers and task isolation checked",
-  "last_poll_utc": "2026-12-02T20:08:30.812458+00:00",
+  "result": "SUP-021 partial: two NIGHT02 outputs audited; graphics RC5 gates remain open",
+  "last_poll_utc": "2026-12-02T20:14:41.734569+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T20:08:30.812458+00:00",
+    "last_poll_utc": "2026-12-02T20:14:41.734569+00:00",
     "observed_instruction_id": "SUP-021-20261202-NIGHT",
     "trigger": "manual",
-    "result": "SUP-021 partially executed; existing workers and task isolation checked",
-    "validation": "ps5: 0 pending, 1 running, 0 pending reviews; night task counts={'quarantined': 1, 'running': 1}; nagi: 0 pending, 1 running, 0 pending reviews; night task counts={'done': 1, 'running': 1}. Intake: 162 SQLite, 16 rejection-only, 56 unresolved.",
-    "latest_validated_engineering_evidence": "Local fd660c631 removes cross-task prompt memory. 47 Strata tests passed; the daemon suite reproduced the same two failures at baseline. Both profiles had active NIGHT02 worker processes at inspection.",
+    "result": "SUP-021 partial: two NIGHT02 outputs audited; graphics RC5 gates remain open",
+    "validation": "ps5: 0 pending, 1 running, 0 pending reviews; {'IN-CHATGPT-NIGHT02-31': 'quarantined', 'IN-CHATGPT-NIGHT02-32': 'done', 'IN-CHATGPT-NIGHT02-33': 'done', 'IN-CHATGPT-NIGHT02-34': 'running'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-CHATGPT-NIGHT02-01': 'done', 'IN-CHATGPT-NIGHT02-02': 'done', 'IN-CHATGPT-NIGHT02-03': 'running'}. Intake: 165 SQLite, 16 rejection-only, 53 unresolved.",
+    "latest_validated_engineering_evidence": "PS5 45 binary-audit tests passed. RC5 5c2c05559: 13 driver-package and 27 packagecheck tests passed. NIGHT02-33 covers the ELF section table index, not section-name byte offsets. NIGHT02-02 checks architecture declarations and path routing, not actual DLL machine type. Neither finding was accepted as an RC5 fix.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -477,8 +477,9 @@
       }
     ],
     "blockers": [
-      "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
-      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
+      "Recorded graphics gates fail publication and attribution; attribution hit 70665c13 is GPT partition terminology. Dependency receipt still lists four unmapped INF members per flavor. Full RC5 requires pinned TheRock and original history inputs.",
+      "No actionable refill preflighted; candidate notes audited above did not yield an implementation task.",
+      "TaskScheduler Operational log disabled; scheduler dispatch and overnight ten-minute coverage unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
