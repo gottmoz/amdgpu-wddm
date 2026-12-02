@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts observed; both profiles idle",
-  "last_poll_utc": "2026-12-02T05:14:19.709041+00:00",
+  "result": "SUP-017 unchanged. Zero new imports or starts observed. Both profiles remain idle.",
+  "last_poll_utc": "2026-12-02T05:29:16.178757+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T05:14:19.709041+00:00",
+    "last_poll_utc": "2026-12-02T05:29:16.178757+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts observed; both profiles idle",
+    "result": "SUP-017 unchanged. Zero new imports or starts observed. Both profiles remain idle.",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 commit 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Prior poll recorded four passing PE identity tests against exact commit sources. Free bytes C: 11280478208, D: 806460375040.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check this poll. Both worker PIDs are alive. Free bytes C: 11276595200, D: 806468124672.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,9 +431,9 @@
       }
     ],
     "blockers": [
-      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
-      "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs. Previous pilots remain quarantined after HTTP 503. Backend recovery remains unverified, so no duplicate refill was submitted."
+      "Matched RC5 package pending pinned TheRock and history inputs.",
+      "Task Scheduler Operational log disabled. Local scheduler dispatch unverified.",
+      "Both queues remain empty. Prior pilots remain quarantined after HTTP 503. Both daemon error records also show unexpected end of JSON input at 03:21 UTC. Inference recovery unverified. No duplicate refill."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
