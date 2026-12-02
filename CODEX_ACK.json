@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "Dispatch ledger tests pass; live integration remains blocked",
-  "last_poll_utc": "2026-12-02T23:00:02.3944448+00:00",
+  "result": "Both queues empty; batch activation blocked",
+  "last_poll_utc": "2026-12-02T23:14:52.212484+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T23:00:02.3944448+00:00",
+    "last_poll_utc": "2026-12-02T23:14:52.212484+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "Dispatch ledger tests pass; live integration remains blocked",
-    "validation": "Both workers live; each 0 ready, retry, running or pending review. PS5 has two published review rows. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0). No refill or start.",
-    "latest_validated_engineering_evidence": "Dispatch ledger a198ab2b9 passed 3 isolated unittest cases. Running worker source HEAD c18316dd5 lacks ledger integration. No new engineering publication.",
+    "result": "Both queues empty; batch activation blocked",
+    "validation": "Both V3 worker processes present. Nagi and PS5 each 0 ready/retry/running, unchanged. Live review ID reconciliation leaves 173 Nagi and 134 PS5 done IDs without a reviewed-ID entry. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved. No refill or start.",
+    "latest_validated_engineering_evidence": "Published RC5 head 3e38781b944fad073bc25e7afb7b296415d17662 (ROCm history digest fix) passed git show --check. C: 10134511616 and D: 801425313792 free bytes at preflight.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -485,12 +485,16 @@
       {
         "commit": "6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb",
         "branch": "dev/upstream-nagi-rc5-integration"
+      },
+      {
+        "commit": "3e38781b944fad073bc25e7afb7b296415d17662",
+        "branch": "dev/upstream-nagi-rc5-integration"
       }
     ],
     "blockers": [
-      "Worker reservation, terminal receipt and restart reconciliation are not wired into the live workers.",
-      "Graphics-only RC5 attribution and runtime closure remain open. Matched RC5 requires verified pinned TheRock and original history inputs.",
-      "Task Scheduler Operational log disabled; local scheduler launch unverified."
+      "Live worker source c18316dd5 lacks shared dispatch ledger wiring; batch activation and safe refill unverified.",
+      "Graphics dependency closure and matched RC5 pinned TheRock/original history inputs remain open.",
+      "Task Scheduler Operational log disabled; current scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
