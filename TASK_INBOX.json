@@ -1846,6 +1846,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-source-pin-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-workspace-pin-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 package preflight, read only test_a_workspace_without_the_pinned_input_fails. In at most four sentences name the removed input, the expected diagnostic and the fixture assertion. Write only the assigned note.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-workspace-pin-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-workspace-pin-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 Zink package preflight, read only test_a_workspace_input_that_lost_its_pin_fails. In at most four sentences identify the modified input, byte change and asserted pin diagnostic. Write only the assigned note.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-workspace-pin-control.md"
+      ]
     }
   ]
 }
