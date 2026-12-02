@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; Nagi target review completed; both Strata queues empty",
-  "last_poll_utc": "2026-12-02T15:14:27.535132+00:00",
+  "result": "SUP-020 remains blocked on RC5 provenance and dependencies; Nagi package regression queued",
+  "last_poll_utc": "2026-12-02T15:29:40.810402+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T15:14:27.535132+00:00",
+    "last_poll_utc": "2026-12-02T15:29:40.810402+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; Nagi target review completed; both Strata queues empty",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 129 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Reviewed the local Nagi note against the complete pinned TheRock CMake source. Lines 99, 108 and 118 declare gfx1010/1011/1012 in gfx101X without an explicit Windows guard. No gfx1013 declaration or proof of a Windows artifact in this source. The note is local and untracked. Prior offline package checker: 27 tests passed.",
+    "result": "SUP-020 remains blocked on RC5 provenance and dependencies; Nagi package regression queued",
+    "validation": "ps5: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 retry scheduled, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-pin-regression': 'running', 'IN-SUP020-nagi-targets': 'done'}. Intake: 130 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "All 27 offline package checker tests passed in the exact Nagi worktree. The focused missing-pin test passed separately before intake. Recorded graphics gates still fail publication and attribution; four INF sources per flavour remain unmapped in the recorded closure check.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,11 +466,11 @@
       }
     ],
     "blockers": [
-      "Graphics-only RC5 remains blocked on publication, attribution and runtime closure. Full RC5 requires verified pinned TheRock and original history inputs.",
-      "PS5 latest task quarantined after 42693 input tokens; two budget quarantines remain preserved. Both profiles have zero ready/pending or running jobs; no refill or new start confirmed.",
+      "Graphics-only RC5 needs provenance and runtime closure. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "PS5 refill held after two input-token budget quarantines. Both worker PIDs alive.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
-    "intake_commit": "8f0894ef2715b0a1d249b7ceee75fc04db593826"
+    "intake_commit": "03f594c25dcad1d3723509c876ffa6ac92518995"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
