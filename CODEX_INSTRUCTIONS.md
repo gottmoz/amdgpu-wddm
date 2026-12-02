@@ -318,3 +318,6 @@ After generation recovers, preflight one useful pilot against each eligible work
 ## SUP-020 - RC5 Dependency Recovery and Graphics Independence
 
 Codex investigates and builds a separately identified offline graphics-only RC5 development package. Prove KMD, UMD, INF and runtime dependency closure and run applicable offline package and graphics gates. Keep all existing manifests and safety gates. Nagi investigates official TheRock Windows gfx101X availability, alternative releases and pinned source-build options with exact ABI differences. PS5 checks approved archives, previous releases and local records for the original kit8-qwen-split payload manifest against the approved SHA-256. Preserve full RC5 release and lab requirements, provenance and the hardware authorization boundary. Full RC5 stays blocked until its required inputs are verified.
+
+### SUP-020 execution priority
+Codex spends the majority of its time compiling and staging the actual graphics binaries, with offline gates and provenance intact. Nagi takes DXVK dependencies and graphics-chain verification. PS5 owns historical dependency recovery. Prioritize review and integration of the existing reported 115 results; avoid new report-only tasks and duplicate fixture summaries. Refill only when a concrete build, dependency recovery or regression can progress in the authorized worker profile.
