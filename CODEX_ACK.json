@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 partially executed; dependency tasks preflighted and offline checker tests passed",
-  "last_poll_utc": "2026-12-02T13:00:13.436430+00:00",
+  "result": "SUP-020 blocked on graphics provenance and full RC5 dependencies",
+  "last_poll_utc": "2026-12-02T14:59:44.598455+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T13:00:13.436430+00:00",
+    "last_poll_utc": "2026-12-02T14:59:44.598455+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 partially executed; dependency tasks preflighted and offline checker tests passed",
-    "validation": "ps5: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'running'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'running'}. Intake: 128 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "27 offline package checker unit tests passed in the RC5 published checkout. They validate checker behavior; a built graphics-only artifact and runtime closure are still pending. Dependency intake e18118a621b079507f1b7d843468f0425f5bd869.",
+    "result": "SUP-020 blocked on graphics provenance and full RC5 dependencies",
+    "validation": "Previous poll had one running per profile and zero ready. Both worker PIDs are live; zero pending reviews in either store at initial check. No code integrated this poll. ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-targets': 'awaiting import'}. Intake: 128 SQLite, 15 rejection-only, 1 unresolved.",
+    "latest_validated_engineering_evidence": "Rehashed unsigned release KMD 5f9856918b6c1a1b6ddd82f685ff7ab7e2f078c4bc1c63c11f0e9bd8deb6522e and lab KMD edfa9c7dd7bf57b9341c6ad63943bc64138d130e83508750fca13fb39e47fb17. Graphics gate receipt passes commit, compiler, state-history and containment checks; publication and attribution fail. Four INF source members per flavour remain unmapped in the recorded closure check. Reviewed Nagi dependency note: page chrome cannot verify gfx101X availability. Preflighted pinned CMake target follow-up.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,10 +466,10 @@
       }
     ],
     "blockers": [
-      "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "Graphics-only package blocked on publication, attribution and runtime closure. Full RC5 requires verified pinned TheRock and original history inputs. PS5 refill deferred after two TASK_INPUT_TOKEN_BUDGET_EXCEEDED quarantines; no budget changes.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
-    "intake_commit": "e18118a621b079507f1b7d843468f0425f5bd869"
+    "intake_commit": "8f0894ef2715b0a1d249b7ceee75fc04db593826"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
