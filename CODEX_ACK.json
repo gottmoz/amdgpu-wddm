@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; four graphics PE import inventories verified offline",
-  "last_poll_utc": "2026-12-02T16:59:25.671630+00:00",
+  "result": "SUP-020 blocked; four offline PE identity tests passed",
+  "last_poll_utc": "2026-12-02T17:13:53.318654+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T16:59:25.671630+00:00",
+    "last_poll_utc": "2026-12-02T17:13:53.318654+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; four graphics PE import inventories verified offline",
+    "result": "SUP-020 blocked; four offline PE identity tests passed",
     "validation": "ps5: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 retry scheduled, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 133 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Recomputed SHA-256 and matched regular imports for both unsigned KMD flavours plus x64 Zink and hosted RADV. All four have zero PE delay-import entries. Runtime closure for the assembled package remains open. Prior Nagi package suite: 13 passed. No engineering commit or new intake submitted.",
+    "latest_validated_engineering_evidence": "Four PE identity unit tests passed in the published RC5 checkout. Previous offline checks verified hashes and import inventories for the two unsigned KMD flavours, x64 Zink and hosted RADV. No new engineering commit or assembled graphics-only package.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,8 +466,8 @@
       }
     ],
     "blockers": [
-      "Graphics publication and attribution evidence and full runtime closure remain open. Full RC5 requires pinned TheRock and original history inputs.",
-      "Both workers alive. PS5 dependency and Nagi DXVK checkpoints quarantined at 42693 and 42855 input tokens respectively; no similar retries submitted. Zero new imports or starts observed versus the prior poll.",
+      "Graphics RC5 still needs publication, attribution and assembled runtime closure. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "Both worker PIDs live at poll. Prior scoped PS5 and Nagi jobs exceeded the input budget; no equivalent retries submitted. Compare intake and state counts with prior poll.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
