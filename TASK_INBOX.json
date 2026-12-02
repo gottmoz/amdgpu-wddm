@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -2087,6 +2087,35 @@
       "objective": "For RC5 Zink build reuse, read only test_environment_order_and_path_content_are_inputs. Identify what changes in PATH order and executable content and which identity asserts each invalidation. Cite lines in a note under five sentences.",
       "allowed_writes": [
         "docs/research/strata/in-dec02e-rc5-nagi-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-SUP020-NAGI-RECOVERY",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "https://github.com/ROCm/TheRock",
+        "compute/hip/build-rocm-payload.ps1",
+        "compute/hip/blaslt/README.md"
+      ],
+      "objective": "Assess official Windows gfx101X builds for 10.3.0a20261030. Cite official binary availability or an exact source-build revision; identify candidate alternatives and evidenced HIP and hipBLASLt ABI differences. Mark missing comparisons unverified.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-recovery.md"
+      ]
+    },
+    {
+      "id": "IN-SUP020-PS5-RECOVERY",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "https://github.com/D-Ogi/amdgpu-wddm/releases/tag/v0.7.216.108-tester.36",
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Locate approved released or archived kit8-qwen-split history candidates. Identify exact archive/member and expected SHA-256. Only claim recovery for original bytes with measured matching SHA-256. Document retrieval limits; never reconstruct historical JSON.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-ps5-recovery.md"
       ]
     }
   ]
