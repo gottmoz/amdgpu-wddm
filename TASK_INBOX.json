@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -1941,6 +1941,32 @@
       "objective": "For RC5 Zink build reuse, read only test_helper_edit_invalidates_but_documentation_and_test_edits_do_not. Record which edits invalidate the reuse identity and which edits preserve it. Cite lines in a note under five sentences.",
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-zink-build-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-DEC02-RESTORE-NAGI",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/make-rocm-payload.ps1",
+        "tools/release/test-rocm-venvs.ps1"
+      ],
+      "objective": "Check the prior AMD hash validation loop in make-rocm-payload.ps1 against a historical digest ending in LF. Identify whether the release fixture exercises that input and give the expected no-output assertion. Limit reads to the history block and its test. Four sentences maximum.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-dec02-restore-nagi.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-DEC02-RESTORE-PS5",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "compute/hip/make-rocm-payload.ps1",
+        "tools/release/test-rocm-venvs.ps1"
+      ],
+      "objective": "Check the same payload history gate for schema 1 with no restore_amd_sha256 array. Identify the positive assertion needed to ensure a valid single approved AMD hash survives packaging. Cite the exact manifest field and guard. Limit reads to the history block and its test. Four sentences maximum.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-dec02-restore-ps5.md"
       ]
     }
   ]
