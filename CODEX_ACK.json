@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged. Both Strata profiles idle; no new imports or starts.",
-  "last_poll_utc": "2026-12-02T03:14:56.8223536+00:00",
+  "result": "SUP-017 unchanged; zero new imports or starts; prior pilots quarantined",
+  "last_poll_utc": "2026-12-02T03:29:31.863903+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T03:14:56.8223536+00:00",
+    "last_poll_utc": "2026-12-02T03:29:31.863903+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged. Both Strata profiles idle; no new imports or starts.",
-    "validation": "PS5 and Nagi both have zero ready/retry, running and pending review, unchanged. Both package pilots quarantined. GitHub TASK_INBOX 101/101 reconciled: 86 SQLite, 15 rejection-only.",
-    "latest_validated_engineering_evidence": "Published RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Prior packagecheck 38 passed, 6 skipped. Both workers alive. Free bytes C: 11267670016, D: 806525718528. Process TEMP/TMP and Strata databases/logs on D; Nagi worktree on C.",
+    "result": "SUP-017 unchanged; zero new imports or starts; prior pilots quarantined",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Four saved Zink DLLs independently hash to d7b450997d7ea70b707c42108f6c2e9fa96b2a79fc70c4e4b2487f7efff65041. Local published checkout 5c2c05559f94c86032eb866c5b297478fcdabc94 git show --check exit 2 (trailing whitespace in test_compare_pe_identity.py). Saved package preflight: release: 49/49 missing, lab: 49/49 missing. TEMP D:/Temp; worker SQLite and logs on D:. Free bytes C: 11265380352, D: 806518362112.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,9 +431,9 @@
       }
     ],
     "blockers": [
-      "Both package pilots quarantined after HTTP 503. No evidence of worker inference recovery since the prior poll; duplicate refill deferred.",
-      "Matched RC5 package pending pinned TheRock and history inputs.",
-      "Task Scheduler Operational log disabled; dispatch unverified."
+      "Matched RC5 package pending; saved preflight reports missing payload inputs.",
+      "Both prior package pilots quarantined after HTTP 503; no refill or new launch verified. Ready and running counts unchanged at zero on both profiles.",
+      "TaskScheduler Operational log disabled; dispatch unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
