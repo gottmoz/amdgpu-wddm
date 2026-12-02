@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-02T23:30:05.283608+00:00",
+  "result": "SUP-022 remains blocked on live dispatch integration",
+  "last_poll_utc": "2026-12-02T23:43:58.862343+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T23:30:05.283608+00:00",
+    "last_poll_utc": "2026-12-02T23:43:58.862343+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. Latest NIGHT02 task logs (30 and 60) were empty. No refill submitted or new start confirmed.",
-    "latest_validated_engineering_evidence": "Published RC5 commit 3e38781b944fad073bc25e7afb7b296415d17662 passed all 48 offline test-rocm-venvs.ps1 checks (exit 0) in a detached worktree. No package or engineering commit produced.",
+    "result": "SUP-022 remains blocked on live dispatch integration",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. Latest NIGHT02 logs were empty. No refill or new start.",
+    "latest_validated_engineering_evidence": "27 offline packagecheck tests passed on dev/build-ci dba894090. No new engineering commit or package.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,9 +492,9 @@
       }
     ],
     "blockers": [
-      "Live worker source c18316dd5 lacks shared dispatch ledger wiring; batch activation and safe refill unverified.",
-      "Graphics dependency closure and matched RC5 pinned TheRock/original history inputs remain open.",
-      "Task Scheduler Operational log disabled; current scheduler dispatch unverified."
+      "Shared live dispatch and durable checkpoint integration remain open; overnight batch refill and activation are blocked.",
+      "Full RC5 requires verified pinned TheRock and original history inputs.",
+      "Task Scheduler Operational log disabled; scheduler trigger unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
