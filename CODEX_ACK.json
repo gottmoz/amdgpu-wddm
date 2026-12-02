@@ -436,19 +436,30 @@
         "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
         "TaskScheduler Operational log disabled; scheduler dispatch unverified."
       ]
+    },
+    {
+      "instruction_id": "SUP-021-20261202-NIGHT",
+      "utc": "2026-12-02T20:08:30.812458+00:00",
+      "disposition": "partial",
+      "evidence": "Local fd660c631 removes cross-task prompt memory. 47 Strata tests passed; the daemon suite reproduced the same two failures at baseline. Both profiles had active NIGHT02 worker processes at inspection.",
+      "validation": "ps5: 0 pending, 1 running, 0 pending reviews; night task counts={'quarantined': 1, 'running': 1}; nagi: 0 pending, 1 running, 0 pending reviews; night task counts={'done': 1, 'running': 1}. Intake: 162 SQLite, 16 rejection-only, 56 unresolved.",
+      "blockers": [
+        "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+        "TaskScheduler Operational log disabled; scheduler dispatch unverified."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-020",
+  "observed_instruction_id": "SUP-021-20261202-NIGHT",
   "trigger": "manual",
-  "result": "SUP-020 blocked; 24 additional Strata imports recorded done, both queues empty",
-  "last_poll_utc": "2026-12-02T19:59:29.994631+00:00",
+  "result": "SUP-021 partially executed; existing workers and task isolation checked",
+  "last_poll_utc": "2026-12-02T20:08:30.812458+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T19:59:29.994631+00:00",
-    "observed_instruction_id": "SUP-020",
+    "last_poll_utc": "2026-12-02T20:08:30.812458+00:00",
+    "observed_instruction_id": "SUP-021-20261202-NIGHT",
     "trigger": "manual",
-    "result": "SUP-020 blocked; 24 additional Strata imports recorded done, both queues empty",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}; ps5 batch24: [('done', 12)]; nagi batch24: [('done', 12)]. Intake: 158 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Fresh offline packagecheck at 5c2c05559: 38 passed, 6 skipped. No new engineering commit. Batch24 contributed 12 completed records per profile since the prior ACK (134 to 158 imported); completion counts do not validate research findings.",
+    "result": "SUP-021 partially executed; existing workers and task isolation checked",
+    "validation": "ps5: 0 pending, 1 running, 0 pending reviews; night task counts={'quarantined': 1, 'running': 1}; nagi: 0 pending, 1 running, 0 pending reviews; night task counts={'done': 1, 'running': 1}. Intake: 162 SQLite, 16 rejection-only, 56 unresolved.",
+    "latest_validated_engineering_evidence": "Local fd660c631 removes cross-task prompt memory. 47 Strata tests passed; the daemon suite reproduced the same two failures at baseline. Both profiles had active NIGHT02 worker processes at inspection.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,8 +477,7 @@
       }
     ],
     "blockers": [
-      "Graphics RC5 publication, attribution and INF/runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
-      "Both profiles have no eligible ready or running jobs. Existing authorized inbox permits research notes; no actionable RC5 refill preflighted. Prior comparable jobs hit input budgets.",
+      "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
