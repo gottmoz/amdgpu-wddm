@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; no new imports, starts or pending reviews observed",
-  "last_poll_utc": "2026-12-02T06:14:14.600451+00:00",
+  "result": "SUP-017 unchanged; no new Strata imports, starts or pending reviews observed",
+  "last_poll_utc": "2026-12-02T06:29:20.493328+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T06:14:14.600451+00:00",
+    "last_poll_utc": "2026-12-02T06:29:20.493328+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; no new imports, starts or pending reviews observed",
+    "result": "SUP-017 unchanged; no new Strata imports, starts or pending reviews observed",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check this poll. Prior exact-source packagecheck: 38 passed, 6 skipped. Free bytes C: 11274481664, D: 806446055424.",
+    "latest_validated_engineering_evidence": "RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Prior exact-commit packagecheck: 38 passed, 6 skipped. Both approved worker processes alive. Free bytes C: 11273965568, D: 806446055424.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -434,7 +434,7 @@
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling.",
-      "Both RC5 pilots remain quarantined after HTTP 503. Local intake snapshots refreshed at 06:13 UTC. Inference recovery unverified; refill deferred to avoid repeating the same failure."
+      "Both RC5 pilots remain quarantined after previously recorded HTTP 503 responses. Worker inference recovery remains unverified. Queue counts are unchanged; refill deferred to avoid duplicate failures."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
