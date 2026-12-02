@@ -2195,6 +2195,19 @@
       "allowed_writes": [
         "docs/research/strata/in-sup020-nagi-dxvk-pair-gate.md"
       ]
+    },
+    {
+      "id": "IN-SUP020-nagi-dxvk-pin-fields",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Inspect only the D3D11 configuration pin check in driver_package.py. Identify which two files must be pinned for each architecture and which SHA-256 values the checker compares. Record the exact config fields and cite the function, to guide regeneration from matched RC5 inputs.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-dxvk-pin-fields.md"
+      ]
     }
   ]
 }
