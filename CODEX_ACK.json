@@ -404,7 +404,7 @@
     },
     {
       "instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
-      "utc": "2026-12-02T06:44:46.201561+00:00",
+      "utc": "2026-12-02T07:44:46.201561+01:00",
       "disposition": "blocked",
       "evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Saved sibling-layout Zink receipt records zero differing bytes and SHA256 d7b450997d7ea70b707c42108f6c2e9fa96b2a79fc70c4e4b2487f7efff65041. Saved package preflight lists 49 missing of 49 each for release and lab.",
       "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
@@ -416,7 +416,7 @@
     },
     {
       "instruction_id": "SUP-019-20261202-RC",
-      "utc": "2026-12-02T08:00:47.928886+00:00",
+      "utc": "2026-12-02T09:00:47.928886+01:00",
       "disposition": "blocked",
       "evidence": "RC5 integration tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Two exact worker-checkout RC5 package gate unittests passed. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink matched byte for byte.",
       "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-recovery-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-recovery-control running, start log=True. Intake: 88 SQLite, 15 rejection-only, 0 unresolved.",
@@ -427,17 +427,17 @@
       ]
     }
   ],
-  "observed_instruction_id": "SUP-019-20261202-RC",
+  "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
-  "result": "SUP-019 partially executed and remains blocked. Generation probe returned OK. Two pilot controls preflighted; 2 SQLite imports and 2 start logs verified.",
-  "last_poll_utc": "2026-12-02T08:00:47.928886+00:00",
+  "result": "Both RC5 recovery controls passed worker validation. Of six later imports, five passed worker validation and PS5 payload was quarantined. No new imports in this poll.",
+  "last_poll_utc": "2026-12-02T08:14:58.1736191Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T08:00:47.928886+00:00",
-    "observed_instruction_id": "SUP-019-20261202-RC",
+    "last_poll_utc": "2026-12-02T08:14:58.1736191Z",
+    "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
-    "result": "SUP-019 partially executed and remains blocked. Generation probe returned OK. Two pilot controls preflighted; 2 SQLite imports and 2 start logs verified.",
-    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-recovery-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-recovery-control running, start log=True. Intake: 88 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 integration tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Two exact worker-checkout RC5 package gate unittests passed. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink matched byte for byte.",
+    "result": "Both RC5 recovery controls passed worker validation. Of six later imports, five passed worker validation and PS5 payload was quarantined. No new imports in this poll.",
+    "validation": "PS5 0 ready/running, 93 done, 32 quarantined. Nagi 0 ready/running, 118 done, 43 quarantined. All eight latest GitHub IDs present in SQLite. Last Nagi intake rejection: IN-DEC01-ledger-argv, source path must be an existing bounded text file.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Local generation returned HTTP 200 and three reasoning tokens. Both worker recovery controls have passing SQLite validation receipts.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -455,9 +455,9 @@
       }
     ],
     "blockers": [
-      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
-      "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Pilot output review pending. Hold additional refill until the two recovery controls have tested outputs."
+      "Matched RC5 package pending pinned TheRock and prior ROCm payload history.",
+      "No local scheduler dispatch proof.",
+      "Worker engineering outputs still require source review and independent validation before publication. Both queues are empty."
     ],
     "intake_commit": "52277cc57c198842004facb4092322870987dac5"
   },
