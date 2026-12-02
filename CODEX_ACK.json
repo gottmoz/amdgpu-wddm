@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts observed",
-  "last_poll_utc": "2026-12-02T01:29:24.052269+00:00",
+  "result": "SUP-017 unchanged; no new imports or starts observed",
+  "last_poll_utc": "2026-12-02T01:44:12.256148+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T01:29:24.052269+00:00",
+    "last_poll_utc": "2026-12-02T01:44:12.256148+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts observed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed git show --check. Prior poll validated packagecheck against the exact commit archive. Both worker PIDs alive. Free bytes C: 12378017792, D: 806562410496.",
+    "result": "SUP-017 unchanged; no new imports or starts observed",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved. Both worker PIDs alive. Queue counts unchanged since previous poll.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed git show --check. Fresh packagecheck from the saved RC5 commit archive: 38 passed, 6 skipped. Free bytes C: 11284017152, D: 806562500608.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,10 +431,9 @@
       }
     ],
     "blockers": [
+      "Both queues empty. Prior pilots remain quarantined after HTTP 503; inference recovery unverified. No duplicate refill.",
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
-      "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Both prior pilots remain quarantined after HTTP 503. Refill deferred pending verified inference recovery."
+      "Local TaskScheduler Operational log disabled; dispatch unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
