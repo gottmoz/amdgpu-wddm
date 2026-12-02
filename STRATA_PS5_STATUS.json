@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-02T08:29:07Z",
+  "utc": "2026-12-02T08:30:09Z",
   "state": "working",
   "current_task_id": "IN-RC5-ROCM-02-LAB",
   "research_area": "RE03",
   "completed_count": 26,
   "failed_count": 13,
-  "tool_calls": 874,
-  "input_tokens": 4249967,
-  "output_tokens": 794445,
+  "tool_calls": 876,
+  "input_tokens": 4256418,
+  "output_tokens": 796866,
   "last_successful_validation_utc": "2026-12-02T08:06:22Z",
-  "uptime_seconds": 440065,
+  "uptime_seconds": 440127,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 26349.9,
   "idle_seconds": 395135.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 26,
   "published_commits": 28,
   "last_successful_commit": "96523488fd0c4d3a42fe9c946c67022d981e9846",
-  "next_task_id": "IN-RC5-ROCM-02-LAB",
+  "next_task_id": null,
   "work_branch": "research/ps5-firmware"
 }
