@@ -1870,6 +1870,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-workspace-pin-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-workspace-mode-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For the RC5 package admission gate, read test_a_workspace_that_is_not_there_fails. Record the expected diagnostic and identify the check invoked with an explicit nonexistent workspace. Cite fixture lines.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-workspace-mode-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-workspace-mode-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 package admission, read test_the_no_workspace_mode_says_what_it_did_not_check. Record the return value and the diagnostic that must accompany it. Cite fixture lines and state what this test validates.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-workspace-mode-control.md"
+      ]
     }
   ]
 }
