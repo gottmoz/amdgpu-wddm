@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -1773,6 +1773,30 @@
       "objective": "Identify which lab flag reaches the face and front builds versus the stamping step, and cite the host test that runs on the stamped output. Limit reads to relevant lines. Cite source and answer in four sentences.",
       "allowed_writes": [
         "docs/research/strata/in-rc5-rocm-02-lab.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-DEC02-ps5-flavour-pin",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "RC5 package regression preflight. Read only test_a_lab_payload_does_not_pass_a_release_check. Which fixture fields are retained and which flavour assertion rejects lab payload in a release check? Cite the method and give a note under four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-dec02-ps5-flavour-pin.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-DEC02-nagi-flavour-pin",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "RC5 package regression preflight. Read only test_a_workspace_without_the_pinned_input_fails. Which pinned input is removed and which assertion proves that a workspace with that missing file fails? Cite the method and give a note under four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-dec02-nagi-flavour-pin.md"
       ]
     }
   ]
