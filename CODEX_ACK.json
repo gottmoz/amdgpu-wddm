@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains partial. Existing NIGHT02 work advanced on both profiles; overnight gating is inactive.",
-  "last_poll_utc": "2026-12-02T20:44:40.523944+00:00",
+  "result": "SUP-022 remains partial; isolated tests pass and existing NIGHT02 intake advances",
+  "last_poll_utc": "2026-12-02T20:59:17.390244+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T20:44:40.523944+00:00",
+    "last_poll_utc": "2026-12-02T20:59:17.390244+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains partial. Existing NIGHT02 work advanced on both profiles; overnight gating is inactive.",
-    "validation": "ps5: 0 pending, 0 retry, 1 running, 0 pending reviews; IN-CHATGPT-NIGHT02-47 (start log=False); nagi: 0 pending, 0 retry, 1 running, 0 pending reviews; IN-CHATGPT-NIGHT02-12 (start log=False). Intake: 187 SQLite, 16 rejection-only, 31 unresolved (previously 175/16/43).",
-    "latest_validated_engineering_evidence": "Fresh isolated Strata tests at a198ab2b9: 50 passed. Fresh packagecheck at dba894090: 38 passed, 6 skipped. No new engineering commit or source-audited worker output this poll.",
+    "result": "SUP-022 remains partial; isolated tests pass and existing NIGHT02 intake advances",
+    "validation": "ps5: 0 pending, 0 retry, 1 running, 0 pending reviews; running IDs and log presence {'IN-CHATGPT-NIGHT02-52': True}; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews; running IDs and log presence {}. Intake: 197 SQLite, 16 rejection-only, 21 unresolved.",
+    "latest_validated_engineering_evidence": "Focused dispatch tests at a198ab2b9: 3 passed, exit 0. Offline packagecheck suite at dba894090: 38 passed, 6 skipped, exit 0. Previous intake: 187 SQLite, 16 rejection-only, 31 unresolved. No new engineering commit or accepted worker output.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -488,9 +488,9 @@
       }
     ],
     "blockers": [
-      "Active workers run from c18316dd5, separate from the isolated ledger. Live start/checkpoint integration and restart reconciliation remain open. No new refill submitted while existing intake advances.",
-      "Graphics RC5 INF/runtime, attribution and dependency closure remain open. Full RC5 requires pinned TheRock and original history inputs.",
-      "TaskScheduler Operational log is disabled; scheduler dispatch is unverified."
+      "Overnight gating inactive. Live shared ledger and checkpoint integration and restart reconciliation remain open. No new refill while existing NIGHT02 intake advances.",
+      "Graphics RC5 INF/runtime and attribution remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "TaskScheduler Operational log disabled; dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
