@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; both partial graphics ZIPs passed CRC readback",
-  "last_poll_utc": "2026-12-02T18:14:21.343335+00:00",
+  "result": "SUP-020 blocked; 24 additional Strata imports recorded done, both queues empty",
+  "last_poll_utc": "2026-12-02T19:59:29.994631+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T18:14:21.343335+00:00",
+    "last_poll_utc": "2026-12-02T19:59:29.994631+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; both partial graphics ZIPs passed CRC readback",
-    "validation": "ps5: 0 pending, 0 running, 0 retry, 0 pending reviews; {'IN-CHATGPT-SUP020-PS5-HISTORY-RECIPE-PIN': 'quarantined', 'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 retry, 0 pending reviews; {'IN-CHATGPT-SUP020-NAGI-GFX-STAGE-TEST': 'rejected', 'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 134 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Local RC5 partial ZIP CRC checks passed. Release SHA-256 69553ec10d7796fa6de4c851fb929c4b387c997af78ef664bf1050ef7ef2b3cd; lab bdad1216d5d96c413f9d7a5e47380faef022c125408a8f9d0a5ff2bbc6f15138. No engineering publication. C: 10457681920 bytes free; D: 802425184256.",
+    "result": "SUP-020 blocked; 24 additional Strata imports recorded done, both queues empty",
+    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}; ps5 batch24: [('done', 12)]; nagi batch24: [('done', 12)]. Intake: 158 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Fresh offline packagecheck at 5c2c05559: 38 passed, 6 skipped. No new engineering commit. Batch24 contributed 12 completed records per profile since the prior ACK (134 to 158 imported); completion counts do not validate research findings.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,8 +466,8 @@
       }
     ],
     "blockers": [
-      "Graphics publication and attribution gates fail; INF and runtime closure remain open. Full RC5 requires pinned TheRock and original history inputs.",
-      "No eligible refill: repeat worker input-budget failures and GitHub intake permits research notes only. Both worker processes alive; no start this poll.",
+      "Graphics RC5 publication, attribution and INF/runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "Both profiles have no eligible ready or running jobs. Existing authorized inbox permits research notes; no actionable RC5 refill preflighted. Prior comparable jobs hit input budgets.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
