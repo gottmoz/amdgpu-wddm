@@ -1630,6 +1630,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-package-gate.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-recovery-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_a_workspace_input_that_lost_its_pin_fails. Identify the modified input, the retained pin and the exact failure assertion. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-recovery-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-recovery-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_a_capability_edit_fails_against_the_pinned_lane_inputs. Identify the changed capability and the assertion that ties the failure to pinned lane inputs. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-recovery-control.md"
+      ]
     }
   ]
 }
