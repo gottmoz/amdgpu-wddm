@@ -425,19 +425,30 @@
         "Local TaskScheduler Operational log disabled; dispatch unverified.",
         "Pilot output review pending. Hold additional refill until the two recovery controls have tested outputs."
       ]
+    },
+    {
+      "instruction_id": "SUP-020",
+      "utc": "2026-12-02T13:00:13.436430+00:00",
+      "disposition": "partial",
+      "evidence": "27 offline package checker unit tests passed in the RC5 published checkout. They validate checker behavior; a built graphics-only artifact and runtime closure are still pending. Dependency intake e18118a621b079507f1b7d843468f0425f5bd869.",
+      "validation": "ps5: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'running'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'running'}. Intake: 128 SQLite, 15 rejection-only, 0 unresolved.",
+      "blockers": [
+        "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+        "TaskScheduler Operational log disabled; scheduler dispatch unverified."
+      ]
     }
   ],
-  "observed_instruction_id": "SUP-019-20261202-RC",
+  "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-019 partially executed; 1 Strata imports and 1 starts confirmed",
-  "last_poll_utc": "2026-12-02T12:44:05.630586+00:00",
+  "result": "SUP-020 partially executed; dependency tasks preflighted and offline checker tests passed",
+  "last_poll_utc": "2026-12-02T13:00:13.436430+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T12:44:05.630586+00:00",
-    "observed_instruction_id": "SUP-019-20261202-RC",
+    "last_poll_utc": "2026-12-02T13:00:13.436430+00:00",
+    "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-019 partially executed; 1 Strata imports and 1 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02E-RC5-ps5-context-control not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02E-RC5-nagi-context-control running, start log=True. Intake: 123 SQLite, 15 rejection-only, 1 unresolved.",
-    "latest_validated_engineering_evidence": "Reviewed both completed DEC02D notes. PS5 rename changes the receipt identity; Nagi fixture asserts the not-resolved marker only, so its reuse claim exceeds the fixture. Both exact worker checkouts passed 16 context tests each. Both DEC02E focused controls passed live intake preflight. Prior validated ROCm digest fix 3e38781b944fad073bc25e7afb7b296415d17662 (48 host checks). Before refill both profiles had zero ready and zero running.",
+    "result": "SUP-020 partially executed; dependency tasks preflighted and offline checker tests passed",
+    "validation": "ps5: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'running'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'running'}. Intake: 128 SQLite, 15 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "27 offline package checker unit tests passed in the RC5 published checkout. They validate checker behavior; a built graphics-only artifact and runtime closure are still pending. Dependency intake e18118a621b079507f1b7d843468f0425f5bd869.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -455,12 +466,10 @@
       }
     ],
     "blockers": [
-      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
-      "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs after intake.",
-      "Start confirmation pending for at least one context-control job."
+      "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
-    "intake_commit": "ef97d74fdd8595926ef12a0b13bcfa503a9a15e6"
+    "intake_commit": "e18118a621b079507f1b7d843468f0425f5bd869"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
