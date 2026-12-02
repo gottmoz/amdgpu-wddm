@@ -2208,6 +2208,34 @@
       "allowed_writes": [
         "docs/research/strata/in-sup020-nagi-dxvk-pin-fields.md"
       ]
+    },
+    {
+      "id": "IN-CHATGPT-SUP020-NAGI-GFX-STAGE-TEST",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py",
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Add one focused synthetic regression to DriverPackageTests: use the existing fixture and stage helper to show adapter staging succeeds without payload/tools/hip/rocm present; assert the directory stays absent, staged member count matches members(), and the existing INF/member validation is preserved. Use existing mocking pattern if needed. Run only the focused test from tools/release and report exact exit and patch. If profile forbids code writes or prerequisite missing, report precise blocker instead. Do not edit production code, install or load drivers.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "tools/release/test_driver_package.py"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-SUP020-PS5-HISTORY-RECIPE-PIN",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json",
+        "https://github.com/D-Ogi/amdgpu-wddm/releases/tag/v0.7.216.108-tester.36"
+      ],
+      "objective": "Using only the release/lab extra-rocm recipe arguments and public release asset metadata, establish the exact historical manifest SHA-256 pin (check both flavours) and whether the named prior release lists an archive that could contain it. Identify exact asset name/link if available and a safe read-only extraction/hash check for Codex. Do not download large or proprietary binaries, invent member paths, or claim recovery without matching bytes. If already established in local prior task, cite that evidence instead of repeating research.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-sup020-ps5-history-recipe-pin.md"
+      ]
     }
   ]
 }
