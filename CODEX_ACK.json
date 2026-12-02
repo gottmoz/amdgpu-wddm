@@ -404,7 +404,7 @@
     },
     {
       "instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
-      "utc": "2026-12-02T06:44:46.201561+00:00",
+      "utc": "2026-12-02T07:44:46.201561+01:00",
       "disposition": "blocked",
       "evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Saved sibling-layout Zink receipt records zero differing bytes and SHA256 d7b450997d7ea70b707c42108f6c2e9fa96b2a79fc70c4e4b2487f7efff65041. Saved package preflight lists 49 missing of 49 each for release and lab.",
       "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
@@ -416,7 +416,7 @@
     },
     {
       "instruction_id": "SUP-019-20261202-RC",
-      "utc": "2026-12-02T08:00:47.928886+00:00",
+      "utc": "2026-12-02T09:00:47.928886+01:00",
       "disposition": "blocked",
       "evidence": "RC5 integration tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Two exact worker-checkout RC5 package gate unittests passed. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink matched byte for byte.",
       "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-recovery-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-recovery-control running, start log=True. Intake: 88 SQLite, 15 rejection-only, 0 unresolved.",
@@ -428,7 +428,7 @@
     },
     {
       "instruction_id": "SUP-020",
-      "utc": "2026-12-02T13:00:13.436430+00:00",
+      "utc": "2026-12-02T14:00:13.43643+01:00",
       "disposition": "partial",
       "evidence": "27 offline package checker unit tests passed in the RC5 published checkout. They validate checker behavior; a built graphics-only artifact and runtime closure are still pending. Dependency intake e18118a621b079507f1b7d843468f0425f5bd869.",
       "validation": "ps5: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'running'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'running'}. Intake: 128 SQLite, 15 rejection-only, 0 unresolved.",
@@ -439,7 +439,7 @@
     },
     {
       "instruction_id": "SUP-021-20261202-NIGHT",
-      "utc": "2026-12-02T20:08:30.812458+00:00",
+      "utc": "2026-12-02T21:08:30.812458+01:00",
       "disposition": "partial",
       "evidence": "Local fd660c631 removes cross-task prompt memory. 47 Strata tests passed; the daemon suite reproduced the same two failures at baseline. Both profiles had active NIGHT02 worker processes at inspection.",
       "validation": "ps5: 0 pending, 1 running, 0 pending reviews; night task counts={'quarantined': 1, 'running': 1}; nagi: 0 pending, 1 running, 0 pending reviews; night task counts={'done': 1, 'running': 1}. Intake: 162 SQLite, 16 rejection-only, 56 unresolved.",
@@ -450,7 +450,7 @@
     },
     {
       "instruction_id": "SUP-022-20261202-BATCH",
-      "utc": "2026-12-02T20:22:00.596421+00:00",
+      "utc": "2026-12-02T21:22:00.596421+01:00",
       "disposition": "partial",
       "evidence": "Local dispatch ledger passed three synthetic tests for rolling cap and retries, concurrent final reservation and checkpoint gating. No live dispatch or RC5 gate run.",
       "validation": "ps5: 0 pending, 1 running, 0 pending reviews; night task counts={'quarantined': 1, 'done': 5, 'running': 1}; nagi: 0 pending, 1 running, 0 pending reviews; night task counts={'done': 4, 'running': 1}. Intake: 170 SQLite, 16 rejection-only, 48 unresolved.",
@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration; RC5 attribution false positive reproduced",
-  "last_poll_utc": "2026-12-02T22:44:15.264095+00:00",
+  "result": "Dispatch ledger tests pass; live integration remains blocked",
+  "last_poll_utc": "2026-12-02T23:00:02.3944448+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T22:44:15.264095+00:00",
+    "last_poll_utc": "2026-12-02T23:00:02.3944448+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration; RC5 attribution false positive reproduced",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. No refill submitted or new start confirmed.",
-    "latest_validated_engineering_evidence": "At dba894090 the attribution scanner returned one finding on 70665c13: GPT partition GUID in message line 4. Previous offline packagecheck: 38 passed, 6 skipped. No engineering commit this poll.",
+    "result": "Dispatch ledger tests pass; live integration remains blocked",
+    "validation": "Both workers live; each 0 ready, retry, running or pending review. PS5 has two published review rows. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0). No refill or start.",
+    "latest_validated_engineering_evidence": "Dispatch ledger a198ab2b9 passed 3 isolated unittest cases. Running worker source HEAD c18316dd5 lacks ledger integration. No new engineering publication.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -488,9 +488,9 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch, durable checkpoint and restart reconciliation remain open. No eligible overnight refill verified.",
-      "Graphics RC5 attribution and runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
-      "TaskScheduler Operational log disabled; launch unverified."
+      "Worker reservation, terminal receipt and restart reconciliation are not wired into the live workers.",
+      "Graphics-only RC5 attribution and runtime closure remain open. Matched RC5 requires verified pinned TheRock and original history inputs.",
+      "Task Scheduler Operational log disabled; local scheduler launch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
