@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; Nagi pin regression independently passed",
-  "last_poll_utc": "2026-12-02T15:44:17.373314+00:00",
+  "result": "SUP-020 blocked; four previously unmapped INF entries resolved in both local archives",
+  "last_poll_utc": "2026-12-02T15:59:53.529800+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T15:44:17.373314+00:00",
+    "last_poll_utc": "2026-12-02T15:59:53.529800+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; Nagi pin regression independently passed",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 130 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Nagi pin-regression task moved from running to done at 15:31:46 UTC. Its worker note did not record a test exit because no test command was supplied. Independently ran all 27 offline package checker tests in the Nagi checkout, exit 0. No new engineering commit validated.",
+    "result": "SUP-020 blocked; four previously unmapped INF entries resolved in both local archives",
+    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-inf-source-base': 'running', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 131 SQLite, 15 rejection-only, 0 unresolved. New Nagi pilot: imported; start evidence: True.",
+    "latest_validated_engineering_evidence": "Resolved and read all four previously unmapped D3D11 config and Vulkan ICD entries per archive relative to each embedded bc250kmd.inf, including the renamed WOW64 files (8/8). Nagi exact worktree driver_package tests: 13 passed, exit 0. No new engineering commit. Before refill both profiles had zero pending, running and pending review.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,11 +466,11 @@
       }
     ],
     "blockers": [
-      "Both queues empty; no fresh imports or starts observed. PS5 has two budget quarantines. Nagi repeat test-note jobs need a preflighted execution capability to record a test exit.",
-      "Graphics-only RC5 still needs provenance and runtime closure. Full RC5 requires pinned TheRock and original history inputs.",
+      "Local archives still fail publication and attribution gates; runtime dependency closure remains open. Full RC5 requires pinned TheRock and original history inputs.",
+      "PS5 dependency family held after two input-budget quarantines.",
       "TaskScheduler Operational log disabled; dispatch unverified."
     ],
-    "intake_commit": "03f594c25dcad1d3723509c876ffa6ac92518995"
+    "intake_commit": "e9fe26603907d430dcda6940ca55d2f292be79d0"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
