@@ -109,6 +109,14 @@ try {
         '-AmdFace', $amdFace, '-FrontRecord', $frontRecord, '-TheRock', '10.3.0a20261030', '-Out', $badOut,
         '-PreviousPayloadManifest', $previous, '-PreviousPayloadSha256', ('0' * 64)) -TimeoutSeconds 30
     Assert (-not $bad.timed_out -and $bad.code -ne 0 -and -not (Test-Path $badOut)) 'unapproved history hash refuses before creating payload'
+    $invalidHistory = Get-Content -LiteralPath $previous -Raw | ConvertFrom-Json
+    $invalidHistory.face.amd_sha256 += [char]10
+    $invalidPath = Join-Path $base 'invalid-restore-hash.json'
+    [IO.File]::WriteAllText($invalidPath, ($invalidHistory | ConvertTo-Json -Depth 4))
+    $bad = Invoke-NativeBounded -File powershell.exe -Arguments @('-NoProfile', '-File', $maker, '-Face', (Join-Path $payload 'amdhip64_7.dll'),
+        '-AmdFace', $amdFace, '-FrontRecord', $frontRecord, '-TheRock', '10.3.0a20261030', '-Out', $badOut,
+        '-PreviousPayloadManifest', $invalidPath, '-PreviousPayloadSha256', (Sha $invalidPath)) -TimeoutSeconds 30
+    Assert (-not $bad.timed_out -and $bad.code -ne 0 -and -not (Test-Path $badOut)) 'newline in restore hash refuses before creating payload'
     # No list at all: nothing to do, and it says so.
     $script:DryRunMode = $false
     $r = @(Invoke-RocmVenvDetach -Payload $payload -ListDir (Join-Path $base 'no-list'))

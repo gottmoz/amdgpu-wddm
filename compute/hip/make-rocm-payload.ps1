@@ -46,7 +46,7 @@ $attach = Join-Path $PSScriptRoot 'attach-rocm-venv.ps1'
 # A pinned prior package manifest supplies restore history. A venv record is never a source.
 $previous = $null
 if ($PreviousPayloadManifest -or $PreviousPayloadSha256) {
-    if (-not $PreviousPayloadManifest -or $PreviousPayloadSha256 -notmatch '^[a-fA-F0-9]{64}$') { throw 'previous payload needs a path and its approved SHA256' }
+    if (-not $PreviousPayloadManifest -or $PreviousPayloadSha256 -notmatch '\A[a-fA-F0-9]{64}\z') { throw 'previous payload needs a path and its approved SHA256' }
     if ((Sha $PreviousPayloadManifest) -ne $PreviousPayloadSha256) { throw 'previous payload manifest hash mismatch' }
     $previous = Get-Content -LiteralPath $PreviousPayloadManifest -Raw | ConvertFrom-Json
     if ($previous.schema -notin @(1, 2)) { throw 'unsupported previous payload schema' }
@@ -54,7 +54,7 @@ if ($PreviousPayloadManifest -or $PreviousPayloadSha256) {
         $p = $previous.$part
         $hashes = @($p.amd_sha256)
         if ($p.PSObject.Properties['restore_amd_sha256']) { $hashes += @($p.restore_amd_sha256) }
-        foreach ($hash in $hashes) { if ([string]$hash -notmatch '^[a-fA-F0-9]{64}$') { throw 'invalid previous AMD restore hash' } }
+        foreach ($hash in $hashes) { if ([string]$hash -notmatch '\A[a-fA-F0-9]{64}\z') { throw 'invalid previous AMD restore hash' } }
     }
 }
 New-Item -ItemType Directory -Force $Out | Out-Null
