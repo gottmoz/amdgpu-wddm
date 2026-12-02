@@ -2548,6 +2548,786 @@
       "allowed_writes": [
         "docs/research/strata/in-chatgpt-dec02-batch24-24.md"
       ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-01",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Trace the exact source of PCI hardware IDs in generated INF; identify one mismatch condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-01.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-02",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Find the architecture selection for staged user-mode DLLs and one concrete wrong-architecture rejection gate. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-02.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-03",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Identify the exact destination rule for ICD manifests and a testable missing-file condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-03.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-04",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Trace the catalog name from configuration to INF and identify a consistency check. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-04.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-05",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/driver_package.py"
+      ],
+      "objective": "Identify the staging rule for preserving relative DLL dependencies and a concrete missing dependency check. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-05.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-06",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Find a fixture that proves catalog mismatch rejection; give exact test name or absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-06.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-07",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Find a fixture that rejects a mismatched PCI ID; give exact test name or absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-07.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-08",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Find a fixture for architecture mismatch in staged DLLs; give exact test name or absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-08.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-09",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Find a fixture for missing ICD manifest; give exact test name or absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-09.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-10",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_driver_package.py"
+      ],
+      "objective": "Find a fixture that distinguishes release from lab payloads; give exact test name or absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-10.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-11",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "Locate a negative control for unexpected extra archive members. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-11.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-12",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "Locate a negative control for case-insensitive member collisions. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-12.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-13",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "Locate a negative control for missing mandatory BUILDINFO. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-13.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-14",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "Locate a negative control for mismatched release and lab identities. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-14.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-15",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "Locate a negative control for a missing mandatory graphics member. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-15.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-16",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "Locate a negative control for a dirty source tree. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-16.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-17",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "Locate a negative control for an unrecognized source revision. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-17.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-18",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "Locate a negative control for conflicting source identities. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-18.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-19",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "Locate a negative control for missing source version metadata. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-19.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-20",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_source_versions.py"
+      ],
+      "objective": "Locate a negative control for malformed source commit identity. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-20.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-21",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/provenance.py"
+      ],
+      "objective": "Identify the exact rule for recording compiler identity and a missing-field failure condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-21.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-22",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/provenance.py"
+      ],
+      "objective": "Identify the exact rule for recording source revision and a missing-field failure condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-22.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-23",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/provenance.py"
+      ],
+      "objective": "Identify the exact rule for recording recipe identity and a missing-field failure condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-23.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-24",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/provenance.py"
+      ],
+      "objective": "Identify the exact rule for recording artifact digest and a malformed-field failure condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-24.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-25",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/provenance.py"
+      ],
+      "objective": "Identify the exact rule for separating build flavours and a mismatch failure condition. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-25.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-26",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Identify the first explicit check for a missing CMake executable. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-26.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-27",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Identify the first explicit check for a missing compiler executable. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-27.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-28",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Identify the first explicit check for an unsupported target architecture. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-28.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-29",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Identify the first explicit check for a missing BLASLt dependency. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-29.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-30",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Identify the first explicit check for an unsuccessful subprocess exit. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-30.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-31",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic negative control for truncated program-header table. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-31.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-32",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic negative control for truncated section-header table. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-32.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-33",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic negative control for invalid section-name string offsets. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-33.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-34",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic negative control for invalid ELF header size. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-34.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-35",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic negative control for invalid program-header entry size. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-35.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-36",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "objective": "Identify the exact bounds check for section-name string table offsets. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-36.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-37",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "objective": "Identify the exact bounds check for section file ranges. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-37.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-38",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "objective": "Identify the exact bounds check for program-header table extent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-38.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-39",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "objective": "Identify the exact check for unsupported ELF machine values, or state absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-39.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-40",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/firmware/binary_audit.py"
+      ],
+      "objective": "Identify the exact check for unsupported ELF version values, or state absent. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-40.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-41",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic control for non-executable entry mapping. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-41.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-42",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic control for a file-backed versus memory-only segment boundary. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-42.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-43",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic control for invalid section-header entry size. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-43.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-44",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic control for malformed section-name string table. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-44.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-45",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/tests/test_binary_audit.py"
+      ],
+      "objective": "Locate a synthetic control for unsupported ELF class. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-45.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-46",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "Locate a negative control for a malformed PE header. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-46.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-47",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "Locate a negative control for a truncated PE section table. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-47.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-48",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "Locate a negative control for a missing required export. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-48.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-49",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "Locate a negative control for a malformed import directory. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-49.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-50",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "objective": "Locate a negative control for a wrong machine type. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-50.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-51",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "Locate a negative control for inconsistent source-root identity. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-51.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-52",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "Locate a negative control for missing compiler identity. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-52.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-53",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "Locate a negative control for inconsistent recipe identity. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-53.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-54",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "Locate a negative control for a missing build-context receipt. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-54.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-55",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "Locate a negative control for a changed artifact hash. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-55.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-56",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Inspect only the graphics KMD member row; report whether its source identity is explicitly pinned. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-56.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-57",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Inspect only the graphics Zink member row; report whether its source identity is explicitly pinned. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-57.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-58",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Inspect only the hosted RADV member row; report whether its source identity is explicitly pinned. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-58.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-59",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Inspect only the graphics INF member row; report whether its source identity is explicitly pinned. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-59.md"
+      ]
+    },
+    {
+      "id": "IN-CHATGPT-NIGHT02-60",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Inspect only the DXVK member row; report whether its source identity is explicitly pinned. Use only a bounded relevant excerpt. If already established, missing or not applicable, record exact disposition and stop. Cite exact source line or test name and expected behavior in at most four sentences; no shell, binaries or other files. Do not claim test execution.",
+      "allow_public_fetch": false,
+      "allowed_writes": [
+        "docs/research/strata/in-chatgpt-night02-60.md"
+      ]
     }
   ]
 }
