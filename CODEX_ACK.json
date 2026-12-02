@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; Nagi INF result reviewed and DXVK pairing regression passed",
-  "last_poll_utc": "2026-12-02T16:14:34.276569+00:00",
+  "result": "SUP-020 blocked; DXVK regression reviewed and Nagi pilot refilled",
+  "last_poll_utc": "2026-12-02T16:29:38.439737+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T16:14:34.276569+00:00",
+    "last_poll_utc": "2026-12-02T16:29:38.439737+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; Nagi INF result reviewed and DXVK pairing regression passed",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'running', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 132 SQLite, 15 rejection-only, 0 unresolved. Compared to prior poll, Nagi INF task went from running to done and both profiles had zero pending, running, and pending review before refill. New Nagi job SQLite state: running; start log: True.",
-    "latest_validated_engineering_evidence": "Verified the completed Nagi note against render_inf: SourceDisksFiles derives its directory from the staged member parent. All 13 driver_package tests passed in the exact Nagi worktree, including the unmeasured DXVK pair rejection before payload moves. No engineering commit published.",
+    "result": "SUP-020 blocked; DXVK regression reviewed and Nagi pilot refilled",
+    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'running', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 133 SQLite, 15 rejection-only, 0 unresolved. Both worker PIDs alive. Nagi fell from one running to zero before refill. New pilot local state: running; start log present: True.",
+    "latest_validated_engineering_evidence": "Reviewed the completed DXVK note against signing_safe_config; the code verifies full-file SHA-256 for engine and ICD against the last two fields of the v1/v2 configuration. All 13 driver_package tests passed in the live Nagi checkout. Saved graphics gate receipt passes commit presence, fails publication and attribution. C: 11083595776 and D: 804687028224 free bytes at preflight. No new engineering commit.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,11 +466,11 @@
       }
     ],
     "blockers": [
-      "Graphics-only RC5 still needs provenance and runtime dependency closure. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "Graphics-only RC5 publication/attribution and runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
       "PS5 dependency work held after two input-budget quarantines.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
-    "intake_commit": "8f320c6a88267acee60aa675a39d79c2d2cf395c"
+    "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
