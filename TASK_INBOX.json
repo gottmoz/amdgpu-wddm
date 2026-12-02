@@ -1726,6 +1726,54 @@
         "docs/research/strata/in-day02-ps5-payload.md"
       ],
       "objective": "RC5 payload package gate: compare test_file_not_referenced and test_wrong_hardware_id. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
+    },
+    {
+      "id": "IN-RC5-ROCM-02-ROCK",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Extract the two vendor DLL digest keys, header and census required before building. Identify which check establishes each input identity. Limit reads to relevant lines. Cite source and answer in four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-rocm-02-rock.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-ROCM-02-HIP",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Trace the imported HIP library and runtime header into the face build. Identify the first output check that proves an artifact exists. Limit reads to relevant lines. Cite source and answer in four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-rocm-02-hip.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-ROCM-02-HISTORY",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/release-tester.39.json"
+      ],
+      "objective": "Find extra-rocm-release and its previous payload hash and historical workspace. State exactly which bytes must match before history can be reused. Limit reads to relevant lines. Cite source and answer in four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-rocm-02-history.md"
+      ]
+    },
+    {
+      "id": "IN-RC5-ROCM-02-LAB",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "compute/hip/build-rocm-payload.ps1"
+      ],
+      "objective": "Identify which lab flag reaches the face and front builds versus the stamping step, and cite the host test that runs on the stamped output. Limit reads to relevant lines. Cite source and answer in four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-rc5-rocm-02-lab.md"
+      ]
     }
   ]
 }
