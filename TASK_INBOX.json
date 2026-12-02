@@ -1992,6 +1992,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-zink-input-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02B-RC5-ps5-context-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_failed_vswhere_discovery_disables_reuse. Identify the captured tool discovery failure and exactly which receipt field prevents reuse. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02b-rc5-ps5-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02B-RC5-nagi-context-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_python_bytecode_is_excluded_but_source_changes_are_hashed. Identify which Python files are excluded and which edit changes the build-context fingerprint. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02b-rc5-nagi-context-control.md"
+      ]
     }
   ]
 }
