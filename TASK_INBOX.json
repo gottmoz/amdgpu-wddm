@@ -2143,6 +2143,19 @@
       "allowed_writes": [
         "docs/research/strata/in-sup020-nagi-dependency.md"
       ]
+    },
+    {
+      "id": "IN-SUP020-nagi-targets",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "https://raw.githubusercontent.com/ROCm/TheRock/c2c747d5e1b4fcdb85a6c612e8dcd7cb03225a0d/cmake/therock_amdgpu_targets.cmake"
+      ],
+      "objective": "Read the declared pinned CMake file once. Report gfx1010 and gfx101X declarations and any explicit Windows condition on those declarations. Cite exact source lines. Do not infer binary availability.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-targets.md"
+      ]
     }
   ]
 }
