@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -1654,6 +1654,78 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-recovery-control.md"
       ]
+    },
+    {
+      "id": "IN-DAY02-NAGI-ARCHITECTURE",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/in-day02-nagi-architecture.md"
+      ],
+      "objective": "RC5 architecture package gate: compare test_wrong_architecture_dll and test_umd_dll_named_but_missing. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
+    },
+    {
+      "id": "IN-DAY02-NAGI-EXPORTS",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/in-day02-nagi-exports.md"
+      ],
+      "objective": "RC5 exports package gate: compare test_umd_missing_an_export and test_umd_export_is_decorated. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
+    },
+    {
+      "id": "IN-DAY02-NAGI-VERSION",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/in-day02-nagi-version.md"
+      ],
+      "objective": "RC5 version package gate: compare test_driver_ver_mismatch and test_stale_sys. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
+    },
+    {
+      "id": "IN-DAY02-PS5-SIDECAR",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/in-day02-ps5-sidecar.md"
+      ],
+      "objective": "RC5 sidecar package gate: compare test_sidecar_hash_mismatch and test_sidecar_commit_mismatch. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
+    },
+    {
+      "id": "IN-DAY02-PS5-IDENTITY",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/in-day02-ps5-identity.md"
+      ],
+      "objective": "RC5 identity package gate: compare test_expect_commit_without_a_sidecar and test_matching_sidecar. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
+    },
+    {
+      "id": "IN-DAY02-PS5-PAYLOAD",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/packagecheck/test_packagecheck.py"
+      ],
+      "allowed_writes": [
+        "docs/research/strata/in-day02-ps5-payload.md"
+      ],
+      "objective": "RC5 payload package gate: compare test_file_not_referenced and test_wrong_hardware_id. Give the fixture mutation, exact checker outcome and one uncovered boundary worth testing. Cite both method names. Maximum four short sentences. Use only the named methods."
     }
   ]
 }
