@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; no new imports or starts since previous poll",
-  "last_poll_utc": "2026-12-02T00:44:22.791167+00:00",
+  "result": "SUP-017 unchanged; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-02T00:59:19.898816+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T00:44:22.791167+00:00",
+    "last_poll_utc": "2026-12-02T00:59:19.898816+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; no new imports or starts since previous poll",
+    "result": "SUP-017 unchanged; zero new imports or starts observed",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved. Both worker PIDs alive.",
-    "latest_validated_engineering_evidence": "Published RC5 6bcdc1663 passed git show --check. Four PE identity tests passed in the existing local working copy, which has a modified test file. Free bytes C: 12416372736, D: 806590775296.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed git show --check and all four PE identity tests against the exact commit archive. Free bytes C: 12391518208, D: 806577123328.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,9 +431,9 @@
       }
     ],
     "blockers": [
-      "Both queues empty. Package-gate jobs remain quarantined after HTTP 503; no backend recovery verified, so no duplicate jobs submitted.",
+      "Both queues remain empty. Both prior pilots are quarantined with HTTP 503 recorded in SQLite. No verified inference recovery before refill.",
       "Matched RC5 package pending pinned TheRock and history inputs.",
-      "Task Scheduler Operational log disabled; dispatch unverified."
+      "Task Scheduler Operational log disabled. Local dispatch unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
