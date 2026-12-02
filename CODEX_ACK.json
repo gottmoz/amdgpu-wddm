@@ -404,7 +404,7 @@
     },
     {
       "instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
-      "utc": "2026-12-02T07:44:46.201561+01:00",
+      "utc": "2026-12-02T06:44:46.201561+00:00",
       "disposition": "blocked",
       "evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Saved sibling-layout Zink receipt records zero differing bytes and SHA256 d7b450997d7ea70b707c42108f6c2e9fa96b2a79fc70c4e4b2487f7efff65041. Saved package preflight lists 49 missing of 49 each for release and lab.",
       "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
@@ -416,7 +416,7 @@
     },
     {
       "instruction_id": "SUP-019-20261202-RC",
-      "utc": "2026-12-02T09:00:47.928886+01:00",
+      "utc": "2026-12-02T08:00:47.928886+00:00",
       "disposition": "blocked",
       "evidence": "RC5 integration tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Two exact worker-checkout RC5 package gate unittests passed. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink matched byte for byte.",
       "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-recovery-control running, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-recovery-control running, start log=True. Intake: 88 SQLite, 15 rejection-only, 0 unresolved.",
