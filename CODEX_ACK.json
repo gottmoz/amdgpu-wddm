@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged. No new Strata imports or starts observed.",
-  "last_poll_utc": "2026-12-02T00:29:09.948307+00:00",
+  "result": "SUP-017 unchanged; no new imports or starts since previous poll",
+  "last_poll_utc": "2026-12-02T00:44:22.791167+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T00:29:09.948307+00:00",
+    "last_poll_utc": "2026-12-02T00:44:22.791167+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged. No new Strata imports or starts observed.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Fresh packagecheck and build-context scope suite passed 44 tests. Both worker PIDs alive. Free bytes C: 12412801024, D: 806598131712.",
+    "result": "SUP-017 unchanged; no new imports or starts since previous poll",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved. Both worker PIDs alive.",
+    "latest_validated_engineering_evidence": "Published RC5 6bcdc1663 passed git show --check. Four PE identity tests passed in the existing local working copy, which has a modified test file. Free bytes C: 12416372736, D: 806590775296.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -431,9 +431,9 @@
       }
     ],
     "blockers": [
-      "Both queues remain empty. Prior package-gate jobs are quarantined after HTTP 503. Refill deferred pending backend recovery evidence.",
-      "Matched RC5 package pending. Missing pinned TheRock and history inputs.",
-      "Task Scheduler Operational log disabled. Dispatch unverified."
+      "Both queues empty. Package-gate jobs remain quarantined after HTTP 503; no backend recovery verified, so no duplicate jobs submitted.",
+      "Matched RC5 package pending pinned TheRock and history inputs.",
+      "Task Scheduler Operational log disabled; dispatch unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
