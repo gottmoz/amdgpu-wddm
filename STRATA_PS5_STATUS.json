@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-02T10:59:23Z",
+  "utc": "2026-12-02T11:00:25Z",
   "state": "working",
   "current_task_id": "IN-DEC02-RC5-ps5-workspace-mode-control",
   "research_area": "RE03",
   "completed_count": 30,
   "failed_count": 14,
-  "tool_calls": 896,
-  "input_tokens": 4361409,
-  "output_tokens": 815677,
+  "tool_calls": 899,
+  "input_tokens": 4373992,
+  "output_tokens": 818381,
   "last_successful_validation_utc": "2026-12-02T10:30:04Z",
-  "uptime_seconds": 449081,
+  "uptime_seconds": 449143,
   "endurance_target_seconds": 28800,
   "actual_work_seconds": 26826.3,
   "idle_seconds": 403295.3,
@@ -18,6 +18,6 @@
   "pending_reviews": 30,
   "published_commits": 28,
   "last_successful_commit": "96523488fd0c4d3a42fe9c946c67022d981e9846",
-  "next_task_id": "IN-DEC02-RC5-ps5-workspace-mode-control",
+  "next_task_id": null,
   "work_branch": "research/ps5-firmware"
 }
