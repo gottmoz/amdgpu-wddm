@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-02T22:29:18.315536+00:00",
+  "result": "SUP-022 blocked on live dispatch integration; RC5 attribution false positive reproduced",
+  "last_poll_utc": "2026-12-02T22:44:15.264095+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T22:29:18.315536+00:00",
+    "last_poll_utc": "2026-12-02T22:44:15.264095+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; NIGHT02 {'quarantined': 9, 'done': 21}; nagi: 0 pending, 0 retry, 0 running, 0 pending review; NIGHT02 {'done': 25, 'quarantined': 5}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: 218/16/0. No new import or start initiated.",
-    "latest_validated_engineering_evidence": "Dispatch ledger a198ab2b9: 3 isolated tests passed (exit 0). git grep found its only tracked importer under tools in the test module. Previous RC5 packagecheck at dba894090: 38 passed, 6 skipped.",
+    "result": "SUP-022 blocked on live dispatch integration; RC5 attribution false positive reproduced",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. No refill submitted or new start confirmed.",
+    "latest_validated_engineering_evidence": "At dba894090 the attribution scanner returned one finding on 70665c13: GPT partition GUID in message line 4. Previous offline packagecheck: 38 passed, 6 skipped. No engineering commit this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -488,7 +488,7 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch, durable checkpoint integration and restart reconciliation remain open. No overnight activation or refill verified.",
+      "Shared live dispatch, durable checkpoint and restart reconciliation remain open. No eligible overnight refill verified.",
       "Graphics RC5 attribution and runtime closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; launch unverified."
     ],
