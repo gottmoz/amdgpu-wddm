@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains partial; three isolated dispatch tests passed",
-  "last_poll_utc": "2026-12-02T21:29:19.738668+00:00",
+  "result": "SUP-022 partial; isolated checks pass and live dispatch remains open",
+  "last_poll_utc": "2026-12-02T21:44:21.512373+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T21:29:19.738668+00:00",
+    "last_poll_utc": "2026-12-02T21:44:21.512373+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains partial; three isolated dispatch tests passed",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; running logs {}; NIGHT02 {'quarantined': 9, 'done': 21}; nagi: 0 pending, 0 retry, 0 running, 0 pending review; running logs {}; NIGHT02 {'done': 25, 'quarantined': 5}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved; previous 213/16/5.",
-    "latest_validated_engineering_evidence": "Three unittest dispatch tests passed at a198ab2b9. Latest saved graphics gate receipt: commit presence passed; source publication and attribution failed. No engineering publication this poll.",
+    "result": "SUP-022 partial; isolated checks pass and live dispatch remains open",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-ps5-context-control done, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-nagi-context-control done, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll 218/16/0. No new refill or new start confirmed.",
+    "latest_validated_engineering_evidence": "Three isolated dispatch tests passed at a198ab2b9. Dispatch ledger has no references in either live worker tools tree. Saved RC5 gates show publication and attribution failures.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -488,9 +488,9 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch, durable checkpoint integration and restart reconciliation remain open. No new refill or worker output accepted this poll.",
-      "Graphics RC5 INF/runtime closure and source publication remain open. Full RC5 requires pinned TheRock and original history inputs.",
-      "TaskScheduler Operational log disabled; dispatch unverified."
+      "Shared live dispatch and durable checkpoint integration remain open; refill deferred pending the shared gate and concrete preflighted work.",
+      "RC5 graphics attribution and source publication failed in the saved gate receipt; full RC5 still needs pinned inputs.",
+      "TaskScheduler Operational log disabled; launch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
