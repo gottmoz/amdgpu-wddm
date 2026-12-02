@@ -417,15 +417,15 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
-  "result": "SUP-019 remains blocked. Zero new imports or worker starts observed.",
-  "last_poll_utc": "2026-12-02T07:00:06.868903+00:00",
+  "result": "SUP-019 remains blocked. No new imports or worker starts.",
+  "last_poll_utc": "2026-12-02T07:14:47.821007+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T07:00:06.868903+00:00",
+    "last_poll_utc": "2026-12-02T07:14:47.821007+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
-    "result": "SUP-019 remains blocked. Zero new imports or worker starts observed.",
+    "result": "SUP-019 remains blocked. No new imports or worker starts.",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved. Both worker PIDs alive.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. Packagecheck sources match the published commit. Unit suite exit 0, 38 passed and 6 skipped. Prior sibling-layout Zink receipt recorded zero differing bytes. Prior release and lab preflight each reported 49 missing of 49.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed local git show --check. Prior packagecheck: 38 passed, 6 skipped. Prior sibling-layout Zink byte-identical. Free bytes C: 11259432960, D: 806423560192.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -443,9 +443,9 @@
       }
     ],
     "blockers": [
-      "Pinned TheRock and prior ROCm payload history remain missing.",
-      "Task Scheduler Operational event log disabled. Local dispatch unverified.",
-      "Both prior RC5 pilots remain quarantined after HTTP 503. Worker inference recovery unverified. Refill deferred."
+      "Local generation probe returned HTTP 503 with NaN #879. Both prior package pilots remain quarantined. No refill while generation fails.",
+      "Pinned TheRock and prior ROCm payload history are missing for matched RC5.",
+      "Task Scheduler Operational log disabled. Local dispatch unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
