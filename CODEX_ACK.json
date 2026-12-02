@@ -429,15 +429,15 @@
   ],
   "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
   "trigger": "manual",
-  "result": "SUP-019 remains partial; 1 Strata imports and 1 starts confirmed",
-  "last_poll_utc": "2026-12-02T11:29:18.474707+00:00",
+  "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
+  "last_poll_utc": "2026-12-02T11:44:36.658019+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T11:29:18.474707+00:00",
+    "last_poll_utc": "2026-12-02T11:44:36.658019+00:00",
     "observed_instruction_id": "SUP-019-20261202-RC5-PRODUCTIVITY",
     "trigger": "manual",
-    "result": "SUP-019 remains partial; 1 Strata imports and 1 starts confirmed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-zink-build-context-control not imported, start log=False; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-zink-build-context-control running, start log=True. Intake: 111 SQLite, 15 rejection-only, 1 unresolved.",
-    "latest_validated_engineering_evidence": "Reviewed both completed ADL notes against their fixtures. Both exact worker checkouts passed 13 driver-package tests. Both new Zink build reuse jobs passed live schema and focused tests. Previous snapshot: zero ready and zero running in both lanes before refill. Prior sibling-layout Zink matched byte for byte. No engineering code published.",
+    "result": "SUP-019 remains partial; 2 Strata imports and 2 starts confirmed",
+    "validation": "ps5: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 1 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 114 SQLite, 15 rejection-only, 2 unresolved.",
+    "latest_validated_engineering_evidence": "Reviewed both completed Zink context notes against their source fixtures. The two independent reruns and both new focused controls passed in the exact worker checkouts. New controls cover same-size same-mtime replacement and missing helper or mapping. Prior validated package checker commit deddd150e7704fd38b9652400db00ac60268d68c (39 passed, 6 skipped). No engineering commit this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -457,10 +457,9 @@
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Start confirmation pending for at least one build-context job."
+      "Both profiles have zero ready/retry jobs at polling."
     ],
-    "intake_commit": "4bb836230eed34a3d2b27075bb8b616c888b23a4"
+    "intake_commit": "0ee1455a64f49b37cd3a255766a4f17f5fae5707"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
