@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts observed; queues unchanged",
-  "last_poll_utc": "2026-12-02T03:59:23.533152+00:00",
+  "result": "SUP-017 unchanged; focused RC5 validation passed; no new imports or starts observed",
+  "last_poll_utc": "2026-12-02T04:14:43.9495700+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T03:59:23.533152+00:00",
+    "last_poll_utc": "2026-12-02T04:14:43.9495700+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts observed; queues unchanged",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Authenticated RC5 branch tip 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb passed git show --check. TEMP/TMP and Strata databases/logs on D:. Free bytes C: 11268694016, D: 806503649280.",
+    "result": "SUP-017 unchanged; focused RC5 validation passed; no new imports or starts observed",
+    "validation": "PS5 and Nagi both 0 ready/retry and 0 running, unchanged. PS5 has two published review records; Nagi has none. Both 503 pilots still quarantined. GitHub task inbox contains 101 tasks; local rejection records PS5 6, Nagi 9.",
+    "latest_validated_engineering_evidence": "Published RC5 6bcdc1663d3c3d8882239b6da6838c9d2b9bc0eb: git show --check passed; four PE identity regression tests passed from exact revision. TEMP/TMP and Strata state on D:. C: 11269898240 free bytes; D: 806497550336 free bytes.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
