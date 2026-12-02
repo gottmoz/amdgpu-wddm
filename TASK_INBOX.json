@@ -2156,6 +2156,19 @@
       "allowed_writes": [
         "docs/research/strata/in-sup020-nagi-targets.md"
       ]
+    },
+    {
+      "id": "IN-SUP020-nagi-pin-regression",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_check_package_v3.py"
+      ],
+      "objective": "For SUP-020, run only the existing test_a_workspace_input_that_lost_its_pin_fails test. Cite the assertion and record the exit status in the allowed note. Do not edit the implementation or test.",
+      "allow_public_fetch": true,
+      "allowed_writes": [
+        "docs/research/strata/in-sup020-nagi-pin-regression.md"
+      ]
     }
   ]
 }
