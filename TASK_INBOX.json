@@ -1918,6 +1918,30 @@
       "allowed_writes": [
         "docs/research/strata/in-dec02-rc5-nagi-adl-staging-control.md"
       ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-zink-build-context-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 package reuse, read only test_host_update_revision_invalidates_reuse_and_unreadable_identity_refuses_it. Record the two asserted outcomes for a changed versus unreadable Windows host revision. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-zink-build-context-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-zink-build-context-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink build reuse, read only test_helper_edit_invalidates_but_documentation_and_test_edits_do_not. Record which edits invalidate the reuse identity and which edits preserve it. Cite lines in a note under five sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-zink-build-context-control.md"
+      ]
     }
   ]
 }
