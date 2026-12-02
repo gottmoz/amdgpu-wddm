@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains partial; isolated ledger tests passed",
-  "last_poll_utc": "2026-12-02T21:14:29.911728+00:00",
+  "result": "SUP-022 remains partial; three isolated dispatch tests passed",
+  "last_poll_utc": "2026-12-02T21:29:19.738668+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T21:14:29.911728+00:00",
+    "last_poll_utc": "2026-12-02T21:29:19.738668+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains partial; isolated ledger tests passed",
-    "validation": "ps5: 0 pending, 0 retry, 1 running, 0 pending reviews; running IDs and log presence {'IN-CHATGPT-NIGHT02-60': True}; NIGHT02 {'quarantined': 8, 'done': 21, 'running': 1}; nagi: 0 pending, 0 retry, 1 running, 0 pending reviews; running IDs and log presence {'IN-CHATGPT-NIGHT02-25': True}; NIGHT02 {'done': 19, 'quarantined': 5, 'running': 1}. Intake: 213 SQLite, 16 rejection-only, 5 unresolved; previous 197/16/21.",
-    "latest_validated_engineering_evidence": "Three focused ledger tests passed at a198ab2b9, exit 0. Saved graphics gate receipt reports commit presence PASS, publication FAIL for ten source pins and attribution FAIL on the disk-partition use of GPT in 70665c13. Prior offline packagecheck at dba894090: 38 passed, 6 skipped. No new engineering commit or accepted worker output.",
+    "result": "SUP-022 remains partial; three isolated dispatch tests passed",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; running logs {}; NIGHT02 {'quarantined': 9, 'done': 21}; nagi: 0 pending, 0 retry, 0 running, 0 pending review; running logs {}; NIGHT02 {'done': 25, 'quarantined': 5}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved; previous 213/16/5.",
+    "latest_validated_engineering_evidence": "Three unittest dispatch tests passed at a198ab2b9. Latest saved graphics gate receipt: commit presence passed; source publication and attribution failed. No engineering publication this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -488,7 +488,7 @@
       }
     ],
     "blockers": [
-      "Overnight gating inactive. Live shared ledger and checkpoint integration and restart reconciliation remain open. No new refill submitted.",
+      "Shared live dispatch, durable checkpoint integration and restart reconciliation remain open. No new refill or worker output accepted this poll.",
       "Graphics RC5 INF/runtime closure and source publication remain open. Full RC5 requires pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; dispatch unverified."
     ],
