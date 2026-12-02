@@ -462,7 +462,7 @@
       "area": "PS5",
       "task_type": "PS5",
       "branch": "research/ps5-firmware",
-      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields\u2014not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
+      "objective": "Strengthen the synthetic cache invalidation regression: seed an old parser-version cache entry with deliberately stale ELF fields, call cached_detect, then assert refreshed PT_LOAD validity/entry fields—not just parser_version. Use the existing fixture and modify only test_binary_audit.py. Do not read firmware binaries.",
       "sources": [
         "tools/firmware/binary_audit.py",
         "tools/tests/test_binary_audit.py"
@@ -1967,6 +1967,30 @@
       "objective": "Check the same payload history gate for schema 1 with no restore_amd_sha256 array. Identify the positive assertion needed to ensure a valid single approved AMD hash survives packaging. Cite the exact manifest field and guard. Limit reads to the history block and its test. Four sentences maximum.",
       "allowed_writes": [
         "docs/research/strata/in-rc5-dec02-restore-ps5.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-ps5-zink-input-control",
+      "area": "RE03",
+      "branch": "research/ps5-firmware",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink reuse, identify why the same-size same-mtime replacement fixture detects stale content reuse. Cite the fingerprint assertion in four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-ps5-zink-input-control.md"
+      ]
+    },
+    {
+      "id": "IN-DEC02-RC5-nagi-zink-input-control",
+      "area": "NAGI",
+      "branch": "agent/strata-nagi",
+      "sources": [
+        "tools/release/test_build_context.py"
+      ],
+      "objective": "For RC5 Zink reuse, identify which missing helper or mapping prevents reuse in the absent-explicit-mapping fixture. Cite the completeness assertions in four sentences.",
+      "allowed_writes": [
+        "docs/research/strata/in-dec02-rc5-nagi-zink-input-control.md"
       ]
     }
   ]
