@@ -405,15 +405,15 @@
   ],
   "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
   "trigger": "manual",
-  "result": "SUP-017 unchanged; zero new imports or starts; both queues unchanged",
-  "last_poll_utc": "2026-12-02T01:59:06.295948+00:00",
+  "result": "SUP-017 unchanged; zero new Strata imports or starts; queue counts unchanged",
+  "last_poll_utc": "2026-12-02T02:14:12.038308+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T01:59:06.295948+00:00",
+    "last_poll_utc": "2026-12-02T02:14:12.038308+00:00",
     "observed_instruction_id": "SUP-017-20261201-DISK-PREFLIGHT",
     "trigger": "manual",
-    "result": "SUP-017 unchanged; zero new imports or starts; both queues unchanged",
+    "result": "SUP-017 unchanged; zero new Strata imports or starts; queue counts unchanged",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 86 SQLite, 15 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed git show --check. Fresh packagecheck from the saved RC5 archive: 38 passed, 6 skipped. Both worker PIDs alive. Free bytes C: 11280392192, D: 806555144192.",
+    "latest_validated_engineering_evidence": "RC5 6bcdc1663 passed git show --check this poll. Previous exact-commit packagecheck: 38 passed, 6 skipped. Free bytes C: 11272740864, D: 806547787776.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -434,7 +434,7 @@
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling.",
-      "Both previous RC5 pilots remain quarantined after HTTP 503 recorded in prior polls. Worker inference recovery remains unverified; refill deferred."
+      "Both previous RC5 pilots remain quarantined after HTTP 503 recorded in prior polls. Refill deferred while worker inference recovery is unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
   },
