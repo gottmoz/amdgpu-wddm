@@ -440,15 +440,15 @@
   ],
   "observed_instruction_id": "SUP-020",
   "trigger": "manual",
-  "result": "SUP-020 blocked; four previously unmapped INF entries resolved in both local archives",
-  "last_poll_utc": "2026-12-02T15:59:53.529800+00:00",
+  "result": "SUP-020 blocked; Nagi INF result reviewed and DXVK pairing regression passed",
+  "last_poll_utc": "2026-12-02T16:14:34.276569+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T15:59:53.529800+00:00",
+    "last_poll_utc": "2026-12-02T16:14:34.276569+00:00",
     "observed_instruction_id": "SUP-020",
     "trigger": "manual",
-    "result": "SUP-020 blocked; four previously unmapped INF entries resolved in both local archives",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-inf-source-base': 'running', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 131 SQLite, 15 rejection-only, 0 unresolved. New Nagi pilot: imported; start evidence: True.",
-    "latest_validated_engineering_evidence": "Resolved and read all four previously unmapped D3D11 config and Vulkan ICD entries per archive relative to each embedded bc250kmd.inf, including the renamed WOW64 files (8/8). Nagi exact worktree driver_package tests: 13 passed, exit 0. No new engineering commit. Before refill both profiles had zero pending, running and pending review.",
+    "result": "SUP-020 blocked; Nagi INF result reviewed and DXVK pairing regression passed",
+    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 1 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'running', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 132 SQLite, 15 rejection-only, 0 unresolved. Compared to prior poll, Nagi INF task went from running to done and both profiles had zero pending, running, and pending review before refill. New Nagi job SQLite state: running; start log: True.",
+    "latest_validated_engineering_evidence": "Verified the completed Nagi note against render_inf: SourceDisksFiles derives its directory from the staged member parent. All 13 driver_package tests passed in the exact Nagi worktree, including the unmeasured DXVK pair rejection before payload moves. No engineering commit published.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -466,11 +466,11 @@
       }
     ],
     "blockers": [
-      "Local archives still fail publication and attribution gates; runtime dependency closure remains open. Full RC5 requires pinned TheRock and original history inputs.",
-      "PS5 dependency family held after two input-budget quarantines.",
-      "TaskScheduler Operational log disabled; dispatch unverified."
+      "Graphics-only RC5 still needs provenance and runtime dependency closure. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "PS5 dependency work held after two input-budget quarantines.",
+      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
-    "intake_commit": "e9fe26603907d430dcda6940ca55d2f292be79d0"
+    "intake_commit": "8f320c6a88267acee60aa675a39d79c2d2cf395c"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
