@@ -462,19 +462,21 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 open. Both Strata profiles idle; 27 RC5 tests passed.",
-  "last_poll_utc": "2026-12-03T11:59:39.3192280+00:00",
+  "result": "SUP-022 blocked; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-03T12:14:15.111478+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T11:59:39.3192280+00:00",
+    "last_poll_utc": "2026-12-03T12:14:15.111478+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 open. Both Strata profiles idle; 27 RC5 tests passed.",
-    "validation": "Nagi and PS5 each have zero pending, retry, running and pending review. All 234 intake IDs reconciled: 218 SQLite, 16 rejection-only, zero unresolved. Counts unchanged; no new imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and all 27 focused test_check_package_v3 unit tests in the pinned worktree.",
+    "result": "SUP-022 blocked; zero new imports or starts observed",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check and focused offline package tests: OK (Ran 27 tests in 0.452s).",
     "blockers": [
-      "Shared live dispatch and durable completion gating remain unverified. Overnight activation window expired.",
-      "Pinned TheRock and original payload history remain required for matched RC5. Previous package gate pilots are quarantined.",
-      "Task Scheduler Operational log disabled. Local scheduler launch unverified."
+      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
+      "Local TaskScheduler Operational log disabled; dispatch unverified.",
+      "Both profiles have zero ready/retry jobs at polling.",
+      "Shared live dispatch and durable completion gating remain unverified. The authorized overnight window expired.",
+      "Prior RC5 package gate jobs are quarantined. No eligible refill verified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
