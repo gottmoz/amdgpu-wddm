@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T03:59:28+00:00",
+  "last_poll_utc": "2026-12-03T04:14:23Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T03:59:28+00:00",
+    "last_poll_utc": "2026-12-03T04:14:23Z",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). Both worker PIDs present. No refill or start this poll.",
-    "latest_validated_engineering_evidence": "27 offline package validation tests passed with unittest at dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0. No new engineering commit or package.",
+    "validation": "PS5 and Nagi both live. Zero ready, retry or running jobs on either profile. Intake unchanged at 218 imported, 16 rejection-only and zero unresolved. No refill or new start.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Prior dev/build-ci dba894090 offline package validation: 27 passed.",
     "blockers": [
       "Shared dispatch ledger and durable completion checkpoint integration remain unverified in live workers. SUP-022 refill and activation remain blocked.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
