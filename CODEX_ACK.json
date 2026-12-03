@@ -463,16 +463,16 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked on live dispatch integration; zero new imports or starts verified",
-  "last_poll_utc": "2026-12-03T04:44:05.683397+00:00",
+  "last_poll_utc": "2026-12-03T04:59:24.242564+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T04:44:05.683397+00:00",
+    "last_poll_utc": "2026-12-03T04:59:24.242564+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked on live dispatch integration; zero new imports or starts verified",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved (previous 218/16/0). Both V3 worker processes present.",
-    "latest_validated_engineering_evidence": "dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0: 25 offline INF gate tests passed. RC5 3e38781b9 passed git show --check.",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0). Both worker processes present.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check and offline packagecheck unit tests (39 passed, 6 skipped). No new package.",
     "blockers": [
-      "Shared dispatch ledger and durable completion checkpoint are not wired into the live profiles; no batch activation or refill.",
+      "Shared dispatch ledger and durable completion checkpoint are absent from live checkout c18316dd5. No batch activation or refill.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; scheduler trigger unverified."
     ]
