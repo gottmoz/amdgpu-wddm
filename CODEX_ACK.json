@@ -463,16 +463,16 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T03:44:27+00:00",
+  "last_poll_utc": "2026-12-03T03:59:28+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T03:44:27+00:00",
+    "last_poll_utc": "2026-12-03T03:59:28+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running pending reviews=0; nagi: 0 pending, 0 retry, 0 running pending reviews=0. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). Zero new imports or starts observed; both worker processes present.",
-    "latest_validated_engineering_evidence": "Recomputed SHA-256 for existing RC5 graphics release and lab partial archives (69553ec10d77 and bdad1216d5d9). Saved graphics gate receipt fails publication and attribution. No new package or engineering commit.",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). Both worker PIDs present. No refill or start this poll.",
+    "latest_validated_engineering_evidence": "27 offline package validation tests passed with unittest at dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0. No new engineering commit or package.",
     "blockers": [
-      "Live launcher at c18316dd5 lacks shared dispatch ledger and durable checkpoint integration; no SUP-022 refill or activation.",
+      "Shared dispatch ledger and durable completion checkpoint integration remain unverified in live workers. SUP-022 refill and activation remain blocked.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; scheduler trigger unverified."
     ]
