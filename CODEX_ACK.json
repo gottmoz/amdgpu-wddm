@@ -462,17 +462,17 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked; both workers live, zero new imports or starts observed",
-  "last_poll_utc": "2026-12-03T05:59:04.563013+00:00",
+  "result": "SUP-022 blocked. Both workers are online and idle.",
+  "last_poll_utc": "2026-12-03T06:14:30.7573223+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T05:59:04.563013+00:00",
+    "last_poll_utc": "2026-12-03T06:14:30.7573223+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked; both workers live, zero new imports or starts observed",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Prior offline packagecheck: 39 passed and 6 skipped.",
+    "result": "SUP-022 blocked. Both workers are online and idle.",
+    "validation": "PS5 and Nagi: 0 eligible, 0 running, 0 pending reviews each. GitHub candidates: 218 imported, 16 rejected only, 0 unresolved. No new import or start.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check this poll. Previous offline packagecheck: 39 passed and 6 skipped.",
     "blockers": [
-      "Shared dispatch reservation and durable completion gating remain unverified in live V3 c18316dd5. No gated refill or activation this poll.",
+      "Shared dispatch reservation and durable completion gating remain unverified in live V3. Overnight activation window has expired.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; scheduler launch unverified."
     ]
