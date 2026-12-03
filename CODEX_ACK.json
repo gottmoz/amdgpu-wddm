@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T07:44:04.582306+00:00",
+  "last_poll_utc": "2026-12-03T07:59:06.157724+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T07:44:04.582306+00:00",
+    "last_poll_utc": "2026-12-03T07:59:06.157724+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0). Zero new imports or starts confirmed. Both worker processes present.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline packagecheck: 39 passed, 6 skipped.",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior counts 218/16/0.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Prior offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Shared live dispatch and durable completion gating remain unverified. The authorized overnight activation window expired.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
