@@ -462,17 +462,17 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T04:14:23Z",
+  "result": "SUP-022 remains blocked on live dispatch integration",
+  "last_poll_utc": "2026-12-03T04:29:18.200638+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T04:14:23Z",
+    "last_poll_utc": "2026-12-03T04:29:18.200638+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "PS5 and Nagi both live. Zero ready, retry or running jobs on either profile. Intake unchanged at 218 imported, 16 rejection-only and zero unresolved. No refill or new start.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Prior dev/build-ci dba894090 offline package validation: 27 passed.",
+    "result": "SUP-022 remains blocked on live dispatch integration",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Both worker PID records resolved to running Python processes. No new import or start verified.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Isolated dispatch ledger unittest: 3 passed. Free bytes C: 7765131264, D: 800424615936.",
     "blockers": [
-      "Shared dispatch ledger and durable completion checkpoint integration remain unverified in live workers. SUP-022 refill and activation remain blocked.",
+      "Shared dispatch ledger and completion checkpoint integration remain unverified in live workers.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; scheduler trigger unverified."
     ]
