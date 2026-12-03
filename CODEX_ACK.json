@@ -462,22 +462,22 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked; both queues checked against prior intake counts",
-  "last_poll_utc": "2026-12-03T13:44:09.378402+00:00",
+  "result": "SUP-022 remains blocked; intake totals unchanged, no fresh imports or starts observed",
+  "last_poll_utc": "2026-12-03T13:59:16.567013+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T13:44:09.378402+00:00",
+    "last_poll_utc": "2026-12-03T13:59:16.567013+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked; both queues checked against prior intake counts",
+    "result": "SUP-022 remains blocked; intake totals unchanged, no fresh imports or starts observed",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 commit 3e38781b9 passed git show --check this poll. Previous offline packagecheck recorded 39 passes and 6 skips.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check and fresh offline package checker tests: Ran 27 tests in 0.458s  OK",
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
       "Both profiles have zero ready/retry jobs at polling.",
-      "Overnight activation window expired; live shared dispatch and durable completion gating remain unverified. Prior package pilots remain quarantined."
+      "Overnight activation window expired; live shared dispatch and durable completion gating remain unverified. Prior package pilots remain quarantined. No eligible refill verified."
     ],
-    "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd"
+    "intake_commit": "d3a5cd3db5a7abddd4b82735628928568539b51c"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
