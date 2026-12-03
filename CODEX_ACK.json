@@ -462,18 +462,18 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T03:29:08+00:00",
+  "result": "SUP-022 blocked on live dispatch integration",
+  "last_poll_utc": "2026-12-03T03:44:27+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T03:29:08+00:00",
+    "last_poll_utc": "2026-12-03T03:44:27+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; nagi: 0 pending, 0 retry, 0 running, 0 pending review. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). Zero new imports or starts confirmed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Prior dev/build-ci dba894090 package validation: 27 passed.",
+    "result": "SUP-022 blocked on live dispatch integration",
+    "validation": "ps5: 0 pending, 0 retry, 0 running pending reviews=0; nagi: 0 pending, 0 retry, 0 running pending reviews=0. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). Zero new imports or starts observed; both worker processes present.",
+    "latest_validated_engineering_evidence": "Recomputed SHA-256 for existing RC5 graphics release and lab partial archives (69553ec10d77 and bdad1216d5d9). Saved graphics gate receipt fails publication and attribution. No new package or engineering commit.",
     "blockers": [
-      "Shared live start ledger and durable completion checkpoint remain unverified in the running profiles. SUP-022 refill and activation remain blocked.",
-      "Matched RC5 package needs verified pinned TheRock and original payload history.",
+      "Live launcher at c18316dd5 lacks shared dispatch ledger and durable checkpoint integration; no SUP-022 refill or activation.",
+      "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; scheduler trigger unverified."
     ]
   },
