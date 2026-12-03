@@ -462,18 +462,18 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked. Both Strata profiles idle; zero new imports or starts observed.",
-  "last_poll_utc": "2026-12-03T11:14:13.634774+00:00",
+  "result": "SUP-022 blocked; both profiles idle and no new intake IDs observed",
+  "last_poll_utc": "2026-12-03T11:29:22.211056+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T11:14:13.634774+00:00",
+    "last_poll_utc": "2026-12-03T11:29:22.211056+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked. Both Strata profiles idle; zero new imports or starts observed.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Offline packagecheck exit 0:  OK (skipped=6)",
+    "result": "SUP-022 blocked; both profiles idle and no new intake IDs observed",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved; both profiles idle. No new imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Offline packagecheck exit 0: ---------------------------------------------------------------------- Ran 45 tests in 0.245s  OK (skipped=6)",
     "blockers": [
       "Matched RC5 requires verified pinned TheRock and original payload history.",
-      "Task Scheduler Operational log disabled; launch unverified.",
+      "TaskScheduler Operational log disabled; local scheduler launch unverified.",
       "Shared live dispatch and durable completion gating unverified. Authorized activation window expired; prior package-gate jobs remain quarantined. No eligible refill verified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
