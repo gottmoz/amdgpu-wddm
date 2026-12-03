@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration; 17 offline build-context scope tests passed",
-  "last_poll_utc": "2026-12-03T01:44:20.779800+00:00",
+  "result": "SUP-022 remains blocked on live dispatch integration; 39 offline packagecheck tests passed",
+  "last_poll_utc": "2026-12-03T01:59:13.154450+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T01:44:20.779800+00:00",
+    "last_poll_utc": "2026-12-03T01:59:13.154450+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration; 17 offline build-context scope tests passed",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0).",
-    "latest_validated_engineering_evidence": "dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0: test_build_context_scope.py, 17 passed, exit 0. No new engineering commit or matched package.",
+    "result": "SUP-022 remains blocked on live dispatch integration; 39 offline packagecheck tests passed",
+    "validation": "ps5: worker PID 48336 alive=True, 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: worker PID 43624 alive=True, 0 pending, 0 retry, 0 running, 0 pending reviews. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). No refill submitted or new start confirmed.",
+    "latest_validated_engineering_evidence": "Clean RC5 checkout 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check; offline packagecheck unit suite ran 45 tests (39 passed, 6 skipped), exit 0.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,7 +492,7 @@
       }
     ],
     "blockers": [
-      "Shared live start limit and durable completion checkpoint remain unverified. No refill submitted or new start confirmed.",
+      "Shared live start limit and durable completion checkpoint remain unverified.",
       "Matched RC5 package needs verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; scheduler trigger unverified."
     ],
