@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 remains blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-02T23:43:58.862343+00:00",
+  "last_poll_utc": "2026-12-02T23:59:18.444232+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-02T23:43:58.862343+00:00",
+    "last_poll_utc": "2026-12-02T23:59:18.444232+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 remains blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. Latest NIGHT02 logs were empty. No refill or new start.",
-    "latest_validated_engineering_evidence": "27 offline packagecheck tests passed on dev/build-ci dba894090. No new engineering commit or package.",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; latest NIGHT02 log IN-CHATGPT-NIGHT02-60: 0 bytes; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews; latest NIGHT02 log IN-CHATGPT-NIGHT02-30: 0 bytes. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0). No refill or start initiated this poll.",
+    "latest_validated_engineering_evidence": "27 offline test_check_package_v3.py tests passed (exit 0) on dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
