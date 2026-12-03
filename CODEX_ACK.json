@@ -463,17 +463,17 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked; no new imports or starts observed",
-  "last_poll_utc": "2026-12-03T13:14:43.578821+00:00",
+  "last_poll_utc": "2026-12-03T13:29:23.210329+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T13:14:43.578821+00:00",
+    "last_poll_utc": "2026-12-03T13:29:23.210329+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked; no new imports or starts observed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; pilot quarantined; nagi: 0 ready/retry, 0 running, 0 pending reviews; pilot quarantined. Intake: 218 SQLite, 16 rejection-only, 0 unresolved (prior 218/16/0). Both Python worker processes present.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh offline packagecheck (39 passed, 6 skipped, exit 0).",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved; prior 218/16/0. Both worker processes present.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline packagecheck recorded 39 passes and 6 skips.",
     "blockers": [
-      "Shared live dispatch and durable completion gating remain unverified. Authorized overnight activation window expired.",
-      "Prior RC5 pilots remain quarantined. No eligible refill verified.",
+      "Live shared dispatch and durable completion gating remain unverified; activation window expired.",
+      "Both prior RC5 pilots are quarantined; no eligible refill verified.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; launch unverified."
     ],
