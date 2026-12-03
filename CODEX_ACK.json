@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked; both Strata queues checked",
-  "last_poll_utc": "2026-12-03T09:29:19.485334+00:00",
+  "result": "SUP-022 remains blocked on live dispatch integration",
+  "last_poll_utc": "2026-12-03T09:44:46.635103+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T09:29:19.485334+00:00",
+    "last_poll_utc": "2026-12-03T09:44:46.635103+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked; both Strata queues checked",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. No fresh imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 git show --check exit 0. Offline packagecheck exit 0. Ran 45 tests in 0.236s OK (skipped=6)",
+    "result": "SUP-022 remains blocked on live dispatch integration",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake imported/rejection-only/unresolved: (218, 16, 0); prior (218, 16, 0). No refill or fresh start confirmed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
-      "Shared dispatch and durable completion gating unverified in live worker entry point; overnight activation window expired.",
-      "Matched RC5 requires pinned TheRock and original payload history.",
-      "Task Scheduler Operational log disabled; launch unverified."
+      "Shared dispatch and durable completion gating remain unverified in live worker checkout c18316dd5. The overnight activation window expired.",
+      "Matched RC5 requires verified pinned TheRock and original payload history.",
+      "Task Scheduler Operational log disabled; scheduler launch unverified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
