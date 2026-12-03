@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration; six RC5 attribution tests passed",
-  "last_poll_utc": "2026-12-03T01:29:53.823040+00:00",
+  "result": "SUP-022 blocked on live dispatch integration; 17 offline build-context scope tests passed",
+  "last_poll_utc": "2026-12-03T01:44:20.779800+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T01:29:53.823040+00:00",
+    "last_poll_utc": "2026-12-03T01:44:20.779800+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration; six RC5 attribution tests passed",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; nagi: 0 pending, 0 retry, 0 running, 0 pending review. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0).",
-    "latest_validated_engineering_evidence": "At dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0, six release-set attribution tests passed (exit 0). Both worker PIDs alive and point to the existing Strata V3 launcher. No engineering commit or matched package published.",
+    "result": "SUP-022 blocked on live dispatch integration; 17 offline build-context scope tests passed",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0).",
+    "latest_validated_engineering_evidence": "dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0: test_build_context_scope.py, 17 passed, exit 0. No new engineering commit or matched package.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,8 +492,8 @@
       }
     ],
     "blockers": [
-      "Shared live start limit and durable completion checkpoint remain unverified. No refill submitted under SUP-022 activation conditions; no new start confirmed.",
-      "Matched RC5 package still requires verified pinned TheRock and original history inputs.",
+      "Shared live start limit and durable completion checkpoint remain unverified. No refill submitted or new start confirmed.",
+      "Matched RC5 package needs verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; scheduler trigger unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc",
