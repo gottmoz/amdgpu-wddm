@@ -462,17 +462,17 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration; zero new imports or starts verified",
-  "last_poll_utc": "2026-12-03T04:59:24.242564+00:00",
+  "result": "SUP-022 remains blocked; NIGHT02 terminal records reconciled and RC5 checks rerun",
+  "last_poll_utc": "2026-12-03T05:14:44.197161+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T04:59:24.242564+00:00",
+    "last_poll_utc": "2026-12-03T05:14:44.197161+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration; zero new imports or starts verified",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0). Both worker processes present.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check and offline packagecheck unit tests (39 passed, 6 skipped). No new package.",
+    "result": "SUP-022 remains blocked; NIGHT02 terminal records reconciled and RC5 checks rerun",
+    "validation": "Both V3 processes present. Each profile has 0 eligible ready, 0 running and 0 pending reviews, unchanged. Intake unchanged: 218 imported, 16 rejection-only, 0 unresolved; 0 new imports or starts observed. NIGHT02: PS5 21 done and 9 quarantined, Nagi 25 done and 5 quarantined; 30 distinct task logs per profile. Task logs do not establish attempt counts or hourly cap compliance.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9: git show --check passed; packagecheck ran 45 tests (39 passed, 6 skipped). Package remains pending.",
     "blockers": [
-      "Shared dispatch ledger and durable completion checkpoint are absent from live checkout c18316dd5. No batch activation or refill.",
+      "Shared rolling start ledger and durable completion gating remain unverified in live V3 c18316dd5. Batch activation and refill were withheld under the requested dispatch gates.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
       "Task Scheduler Operational log disabled; scheduler trigger unverified."
     ]
