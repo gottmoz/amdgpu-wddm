@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T05:29:43.697324+00:00",
+  "result": "SUP-022 blocked; both workers live with zero eligible or running jobs; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-03T05:44:14.438090+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T05:29:43.697324+00:00",
+    "last_poll_utc": "2026-12-03T05:44:14.438090+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9 git show --check passed; offline packagecheck 39 passed and 6 skipped. Isolated dispatch ledger a198ab2b9: 3 tests passed. No new package.",
+    "result": "SUP-022 blocked; both workers live with zero eligible or running jobs; zero new imports or starts observed",
+    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; 0 retry; nagi: 0 pending, 0 running, 0 pending reviews; 0 retry. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check this poll. Prior offline packagecheck: 39 passed and 6 skipped. No new engineering commit or package.",
     "blockers": [
-      "Live V3 c18316dd5 lacks the isolated shared ledger module. Verify reservation and durable completion integration before batch refill.",
+      "Shared dispatch reservation and durable completion integration remain unverified in live workers. No batch refill or activation.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
-      "Task Scheduler Operational log disabled; scheduler trigger unverified."
+      "Task Scheduler Operational log disabled; scheduler launch unverified."
     ]
   },
   "engineering_review": {
