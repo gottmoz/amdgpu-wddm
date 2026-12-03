@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked on live shared dispatch and checkpoint enforcement",
-  "last_poll_utc": "2026-12-03T01:14:32.368009+00:00",
+  "result": "SUP-022 blocked on live dispatch integration; six RC5 attribution tests passed",
+  "last_poll_utc": "2026-12-03T01:29:53.823040+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T01:14:32.368009+00:00",
+    "last_poll_utc": "2026-12-03T01:29:53.823040+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked on live shared dispatch and checkpoint enforcement",
-    "validation": "ps5: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-PS5-RECOVERY': 'quarantined', 'IN-SUP020-ps5-dependency': 'quarantined'}; nagi: 0 pending, 0 running, 0 pending reviews; {'IN-SUP020-NAGI-RECOVERY': 'done', 'IN-SUP020-nagi-dependency': 'done', 'IN-SUP020-nagi-dxvk-pair-gate': 'done', 'IN-SUP020-nagi-dxvk-pin-fields': 'quarantined', 'IN-SUP020-nagi-inf-source-base': 'done', 'IN-SUP020-nagi-pin-regression': 'done', 'IN-SUP020-nagi-targets': 'done'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Previous intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Most recent validated offline release-set suite at dba894090820782b079995a4c4eaefe57d9332b0: 66 passed; isolated dispatch ledger at a198ab2b9: 3 passed. No new engineering commit or package published.",
+    "result": "SUP-022 blocked on live dispatch integration; six RC5 attribution tests passed",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending review; nagi: 0 pending, 0 retry, 0 running, 0 pending review. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0).",
+    "latest_validated_engineering_evidence": "At dev/build-ci dba894090820782b079995a4c4eaefe57d9332b0, six release-set attribution tests passed (exit 0). Both worker PIDs alive and point to the existing Strata V3 launcher. No engineering commit or matched package published.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,8 +492,8 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch and durable checkpoint enforcement remain unverified. Overnight refill was not submitted; no new import or start confirmed.",
-      "RC5 matched package requires verified pinned TheRock and original history inputs.",
+      "Shared live start limit and durable completion checkpoint remain unverified. No refill submitted under SUP-022 activation conditions; no new start confirmed.",
+      "Matched RC5 package still requires verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; scheduler trigger unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc",
