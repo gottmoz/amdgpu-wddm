@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 partial; dispatch tests passed and RC5 attribution failure reproduced",
-  "last_poll_utc": "2026-12-03T00:29:48.761826+00:00",
+  "result": "SUP-022 partial; dispatch ledger controls passed, worker integration unverified",
+  "last_poll_utc": "2026-12-03T00:44:14.766054+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T00:29:48.761826+00:00",
+    "last_poll_utc": "2026-12-03T00:44:14.766054+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 partial; dispatch tests passed and RC5 attribution failure reproduced",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Both worker PIDs live. Zero new imports or starts observed.",
-    "latest_validated_engineering_evidence": "Three isolated dispatch tests passed at a198ab2b9. Reproduced the RC5 attribution hit by scanning 70665c13^..70665c13: the GPT match is in a disk partition GUID description. No new engineering commit or accepted worker output.",
+    "result": "SUP-022 partial; dispatch ledger controls passed, worker integration unverified",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; {}; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews; {}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Local commit a198ab2b9: 3 isolated dispatch tests passed. Git grep found no production import at that commit or in the local supervisor checkout. Existing RC5 graphics gate log checked 65 fix commits and 235 row commits.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,11 +492,12 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch, durable checkpoint integration and restart reconciliation remain open. Overnight activation and refill were not performed.",
-      "Graphics RC5 attribution and source publication remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
-      "TaskScheduler Operational log disabled; scheduler trigger unverified."
+      "Shared dispatch ledger lacks verified production integration and checkpoint enforcement; overnight activation and refill were not attempted.",
+      "Matched RC5 package pending.",
+      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
-    "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
+    "intake_commit": "db55f5e527ca703bcee8784026500207461530bc",
+    "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
