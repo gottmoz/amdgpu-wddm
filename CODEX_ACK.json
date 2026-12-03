@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked; both Strata workers idle; zero new imports or starts observed",
-  "last_poll_utc": "2026-12-03T08:29:14.730791+00:00",
+  "result": "SUP-022 blocked; no new imports or starts observed and no batch activated",
+  "last_poll_utc": "2026-12-03T08:44:16.043411+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T08:29:14.730791+00:00",
+    "last_poll_utc": "2026-12-03T08:44:16.043411+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked; both Strata workers idle; zero new imports or starts observed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior intake totals 218/16/0. Both worker PIDs resolved to running Python processes.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh offline packagecheck (39 passed, 6 skipped).",
+    "result": "SUP-022 blocked; no new imports or starts observed and no batch activated",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; worker 48336 present=True; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews; worker 43624 present=True. Intake: 218 imported, 16 rejection-only, 0 unresolved; previous 218/16/0.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Fresh offline packagecheck: ---------------------------------------------------------------------- Ran 45 tests in 0.226s  OK (skipped=6). No package built.",
     "blockers": [
-      "Shared rolling dispatch ledger and durable completion gating remain unverified in live V3 c18316dd5. The authorized overnight activation window expired.",
+      "Shared rolling dispatch ledger and durable completion gating remain unverified in live V3. Overnight activation window expired.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
-      "Task Scheduler Operational log disabled; scheduler launch unverified."
+      "Local Task Scheduler Operational log disabled; launch unverified."
     ],
     "intake_commit": "e18118a621b079507f1b7d843468f0425f5bd869"
   },
