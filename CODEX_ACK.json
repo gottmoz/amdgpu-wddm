@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration; three isolated ledger tests passed",
-  "last_poll_utc": "2026-12-03T00:14:25.710365+00:00",
+  "result": "SUP-022 partial; dispatch tests passed and RC5 attribution failure reproduced",
+  "last_poll_utc": "2026-12-03T00:29:48.761826+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T00:14:25.710365+00:00",
+    "last_poll_utc": "2026-12-03T00:29:48.761826+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration; three isolated ledger tests passed",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "On a198ab2b9, three isolated dispatch-ledger tests passed (exit 0): shared rolling cap including retries, concurrent reservation, and checkpoint failure/idempotence. git show --check passed. Both worker PIDs are live; their launcher source has no strata_dispatch import. No refill or new start initiated. Free bytes: C 9587056640, D 800521682944.",
+    "result": "SUP-022 partial; dispatch tests passed and RC5 attribution failure reproduced",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Both worker PIDs live. Zero new imports or starts observed.",
+    "latest_validated_engineering_evidence": "Three isolated dispatch tests passed at a198ab2b9. Reproduced the RC5 attribution hit by scanning 70665c13^..70665c13: the GPT match is in a disk partition GUID description. No new engineering commit or accepted worker output.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,9 +492,9 @@
       }
     ],
     "blockers": [
-      "Shared live dispatch and durable checkpoint integration remain open; overnight batch refill and activation are blocked.",
-      "Full RC5 requires verified pinned TheRock and original history inputs.",
-      "Task Scheduler Operational log disabled; scheduler trigger unverified."
+      "Shared live dispatch, durable checkpoint integration and restart reconciliation remain open. Overnight activation and refill were not performed.",
+      "Graphics RC5 attribution and source publication remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
+      "TaskScheduler Operational log disabled; scheduler trigger unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc"
   },
