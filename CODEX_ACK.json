@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked; no eligible refill or fresh start verified",
-  "last_poll_utc": "2026-12-03T16:43:54.005072+00:00",
+  "result": "SUP-022 blocked; no new imports or worker starts verified",
+  "last_poll_utc": "2026-12-03T16:59:11.498734+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T16:43:54.005072+00:00",
+    "last_poll_utc": "2026-12-03T16:59:11.498734+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked; no eligible refill or fresh start verified",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake imported/rejection-only/unresolved: (218, 16, 0); prior (218, 16, 0). Intake job logs modified since prior poll: {'ps5': 0, 'nagi': 0}.",
-    "latest_validated_engineering_evidence": "RC5 source commit 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Prior focused package checker verification: 27 tests passed.",
+    "result": "SUP-022 blocked; no new imports or worker starts verified",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved; previous 218/16/0.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Offline packagecheck suite against identical checker files: 39 passed and 6 skipped.",
     "blockers": [
-      "Authorized overnight window expired; live shared dispatch and durable completion gating remain unverified.",
-      "Both previous RC5 pilots quarantined. Matched RC5 requires pinned TheRock and original payload history.",
-      "Task Scheduler Operational log disabled; local scheduler launch unverified."
+      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
+      "Local TaskScheduler Operational log disabled; dispatch unverified.",
+      "Both profiles have zero ready/retry jobs; prior pilots remain quarantined. No eligible refill verified. Overnight activation window expired; live shared dispatch and durable completion gating remain unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
