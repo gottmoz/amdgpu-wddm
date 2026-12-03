@@ -463,13 +463,13 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 remains blocked; both Strata workers idle.",
-  "last_poll_utc": "2026-12-03T06:29:18.206817+00:00",
+  "last_poll_utc": "2026-12-03T06:43:58.254799+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T06:29:18.206817+00:00",
+    "last_poll_utc": "2026-12-03T06:43:58.254799+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 remains blocked; both Strata workers idle.",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. No refill submitted or new start confirmed.",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. Both worker processes present. No refill or new start confirmed.",
     "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Prior offline packagecheck: 39 passed and 6 skipped.",
     "blockers": [
       "Shared live dispatch and durable completion gating unverified. Overnight activation window expired.",
