@@ -462,15 +462,15 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 partial; dispatch ledger controls passed, worker integration unverified",
-  "last_poll_utc": "2026-12-03T00:44:14.766054+00:00",
+  "result": "SUP-022 remains blocked; RC5 attribution false positive reproduced",
+  "last_poll_utc": "2026-12-03T01:00:34.613835+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T00:44:14.766054+00:00",
+    "last_poll_utc": "2026-12-03T01:00:34.613835+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 partial; dispatch ledger controls passed, worker integration unverified",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; {}; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews; {}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Local commit a198ab2b9: 3 isolated dispatch tests passed. Git grep found no production import at that commit or in the local supervisor checkout. Existing RC5 graphics gate log checked 65 fix commits and 235 row commits.",
+    "result": "SUP-022 remains blocked; RC5 attribution false positive reproduced",
+    "validation": "ps5: 0 ready, 0 retry, 0 running, 0 pending reviews; nagi: 0 ready, 0 retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Three isolated dispatch tests passed at a198ab2b9. With the dev/build-ci scanner at dba894090, the one-commit scan of 70665c13 reports a single GPT hit in the disk partition GUID description. Saved RC5 gates show missing published source pins. No engineering commit, worker import or start this poll.",
     "engineering_commits": [
       {
         "commit": "087790346103fa34c582ead543b573c3c93e5c66",
@@ -492,8 +492,8 @@
       }
     ],
     "blockers": [
-      "Shared dispatch ledger lacks verified production integration and checkpoint enforcement; overnight activation and refill were not attempted.",
-      "Matched RC5 package pending.",
+      "Shared dispatch and durable checkpoint enforcement remain unverified in live workers. No unresolved GitHub intake IDs. Refill and overnight activation remain pending.",
+      "Graphics RC5 attribution, source publication and matched package remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_commit": "db55f5e527ca703bcee8784026500207461530bc",
