@@ -462,20 +462,21 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked on live dispatch integration",
-  "last_poll_utc": "2026-12-03T07:59:06.157724+00:00",
+  "result": "SUP-022 blocked on live dispatch integration; zero new imports or starts observed",
+  "last_poll_utc": "2026-12-03T08:14:16.476198+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T07:59:06.157724+00:00",
+    "last_poll_utc": "2026-12-03T08:14:16.476198+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked on live dispatch integration",
-    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior counts 218/16/0.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Prior offline packagecheck: 39 passed, 6 skipped.",
+    "result": "SUP-022 blocked on live dispatch integration; zero new imports or starts observed",
+    "validation": "ps5: 0 pending, 0 retry, 0 running, 0 pending reviews; nagi: 0 pending, 0 retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0. Both worker processes present.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
-      "Shared live dispatch and durable completion gating remain unverified. The authorized overnight activation window expired.",
+      "Shared dispatch and durable completion gating remain unverified in live V3 c18316dd5. The authorized overnight activation window expired.",
       "Matched RC5 requires verified pinned TheRock and original payload history.",
-      "Task Scheduler Operational log disabled. Scheduler launch unverified."
-    ]
+      "Task Scheduler Operational log disabled; scheduler launch unverified."
+    ],
+    "intake_commit": "e18118a621b079507f1b7d843468f0425f5bd869"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
