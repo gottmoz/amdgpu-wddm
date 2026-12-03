@@ -462,20 +462,18 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked; no new imports or worker starts observed",
-  "last_poll_utc": "2026-12-03T20:44:15.427634+00:00",
+  "result": "SUP-022 blocked; no eligible refill or launch verified",
+  "last_poll_utc": "2026-12-03T22:58:52.265244+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-03T20:44:15.427634+00:00",
+    "last_poll_utc": "2026-12-03T22:58:52.265244+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked; no new imports or worker starts observed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake imported/rejection-only/unresolved: (218, 16, 0); prior: 218/16/0.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Fresh offline packagecheck against matching source: 39 passed, 6 skipped.",
+    "result": "SUP-022 blocked; no eligible refill or launch verified",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Last recorded offline packagecheck: 39 passed and 6 skipped.",
     "blockers": [
-      "Both prior package pilots remain quarantined. No eligible refill verified.",
-      "Matched RC5 requires pinned TheRock and original ROCm payload history.",
-      "Overnight activation window expired; live shared cap and durable completion gating unverified.",
-      "Task Scheduler Operational log disabled; scheduler launch unverified."
+      "Prior RC5 pilots quarantined. Matched RC5 requires pinned TheRock and original ROCm payload history. Overnight authorization expired; live shared cap and durable completion gating remain unverified.",
+      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_commit": "d3a5cd3db5a7abddd4b82735628928568539b51c"
