@@ -462,20 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked for live dispatch. No eligible refill or new worker start verified.",
-  "last_poll_utc": "2026-12-04T05:13:49.344155+00:00",
+  "result": "SUP-022 remains blocked for live dispatch. No new import or start verified.",
+  "last_poll_utc": "2026-12-04T05:29:15.376776+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T05:13:49.344155+00:00",
+    "last_poll_utc": "2026-12-04T05:29:15.376776+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked for live dispatch. No eligible refill or new worker start verified.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior intake: 218 imported, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior offline packagecheck: 39 passed and 6 skipped. Prior dispatch ledger a198ab2b9: 3 synthetic tests passed.",
+    "result": "SUP-022 remains blocked for live dispatch. No new import or start verified.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior intake 218 imported, 16 rejection-only, 0 unresolved. Both watchdog PIDs live.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9: git show --check passed. Fresh offline packagecheck unit suite: 39 passed and 6 skipped, exit 0.",
     "blockers": [
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
-      "Task Scheduler Operational log disabled; launch unverified.",
-      "Overnight authorization expired; live dispatch cap and durable completion gating unverified.",
-      "Both profiles have zero ready/retry jobs after intake."
+      "Task Scheduler Operational log disabled and no matching scheduled task observed; launch unverified.",
+      "Overnight authorization expired; live dispatch cap and durable completion gating unverified. Both profiles have no eligible ready work at poll."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
