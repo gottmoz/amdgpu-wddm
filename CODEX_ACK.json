@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked: approved dispatch window expired. Zero submissions this poll.",
-  "last_poll_utc": "2026-12-04T23:32:56.872309+00:00",
+  "result": "SUP-022 blocked: dispatch window expired. Zero submissions or new starts; all four recorded worker/watchdog PIDs absent.",
+  "last_poll_utc": "2026-12-04T23:47:59.854644+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T23:32:56.872309+00:00",
+    "last_poll_utc": "2026-12-04T23:47:59.854644+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked: approved dispatch window expired. Zero submissions this poll.",
-    "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}, recorded live processes []; nagi: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}, recorded live processes []. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
+    "result": "SUP-022 blocked: dispatch window expired. Zero submissions or new starts; all four recorded worker/watchdog PIDs absent.",
+    "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: both queues empty, 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed a fresh git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Authorized dispatch window expired. Live shared start cap and durable completion gating remain unverified.",
       "Full RC5 requires pinned TheRock and original ROCm payload history.",
-      "Task Scheduler Operational log disabled; scheduler launch unverified."
+      "Task Scheduler Operational log disabled; launch unverified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
