@@ -462,18 +462,18 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked after authorized dispatch window expired",
-  "last_poll_utc": "2026-12-04T18:48:02.835513+00:00",
+  "result": "Live dispatch blocked: authorized overnight window expired",
+  "last_poll_utc": "2026-12-04T19:03:24.428791+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T18:48:02.835513+00:00",
+    "last_poll_utc": "2026-12-04T19:03:24.428791+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked after authorized dispatch window expired",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218/16/0 and empty queues. No jobs submitted.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh offline packagecheck (39 passed, 6 skipped).",
+    "result": "Live dispatch blocked: authorized overnight window expired",
+    "validation": "Both V3 profiles: 0 ready/retry, 0 running, 0 pending reviews; worker PIDs absent and both pilots quarantined. Intake unchanged at 218 imported, 16 rejection-only, 0 unresolved; zero new imports or starts.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and clean worktree offline packagecheck (39 passed, 6 skipped).",
     "blockers": [
-      "Authorized dispatch window expired. Live shared start cap and durable completion gating remain unverified.",
-      "Full RC5 requires verified pinned TheRock and original ROCm payload history.",
+      "Authorized dispatch window expired; live shared cap and completion gating unverified.",
+      "Full RC5 requires pinned TheRock Windows gfx101X and original ROCm payload history.",
       "Windows Task Scheduler Operational log disabled; launch unverified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
