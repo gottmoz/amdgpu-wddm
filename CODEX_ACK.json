@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 live dispatch blocked; no refill or fresh start confirmed",
-  "last_poll_utc": "2026-12-04T15:29:10.563667+00:00",
+  "result": "SUP-022 blocked for live dispatch. No eligible refill or fresh start confirmed.",
+  "last_poll_utc": "2026-12-04T16:18:20.363156+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T15:29:10.563667+00:00",
+    "last_poll_utc": "2026-12-04T16:18:20.363156+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 live dispatch blocked; no refill or fresh start confirmed",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, 0 recent logs; nagi: 0 ready/retry, 0 running, 0 pending reviews, 0 recent logs. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0).",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh exact-source offline packagecheck (39 passed, 6 skipped).",
+    "result": "SUP-022 blocked for live dispatch. No eligible refill or fresh start confirmed.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, historical start log=True, 0 logs updated since prior poll; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, historical start log=True, 0 logs updated since prior poll. Intake imported/rejection-only/unresolved: 218/16/0 (prior 218/16/0).",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior exact-source offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Authorized overnight window expired. Live shared start cap and durable completion gating remain unverified.",
       "Full RC5 requires verified pinned TheRock and original ROCm payload history.",
-      "Task Scheduler Operational log disabled; launch unverified."
+      "Task Scheduler Operational log disabled. Scheduler launch unverified."
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
