@@ -463,13 +463,13 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: approved dispatch window expired. No new jobs submitted.",
-  "last_poll_utc": "2026-12-04T20:48:22.027974+00:00",
+  "last_poll_utc": "2026-12-04T20:48:35.669454+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T20:48:22.027974+00:00",
+    "last_poll_utc": "2026-12-04T20:48:35.669454+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: approved dispatch window expired. No new jobs submitted.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-ps5-package-gate not imported, historical start log=False; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-nagi-package-gate not imported, historical start log=False. Intake: 218 SQLite, 16 rejection-only, 0 unresolved (prior 218/16/0). Recorded worker/watchdog PIDs absent.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, historical start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, historical start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved (prior 218/16/0). Recorded worker/watchdog PIDs absent. This corrects the pilot IDs in the preceding heartbeat.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Authorized dispatch window expired; live rolling cap and completion gating unverified.",
