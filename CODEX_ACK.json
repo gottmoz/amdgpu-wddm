@@ -469,7 +469,7 @@
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked for live dispatch",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-ps5-package-gate not imported, start log=False; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC01-RC5-nagi-package-gate not imported, start log=False. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior counts 218/16/0. No new imports or starts verified.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior counts 218/16/0. No new imports or starts verified.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 fresh offline packagecheck: 39 passed and 6 skipped. Local dispatch a198ab2b95acfd3011026004e4a5048685a3269e: 3 synthetic tests passed.",
     "blockers": [
       "Authorized overnight activation window expired. Live shared dispatch and durable completion gating remain unverified.",
