@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 live dispatch blocked; no new import or start verified",
-  "last_poll_utc": "2026-12-04T10:14:06.395172+00:00",
+  "result": "SUP-022 live dispatch blocked; no eligible refill or fresh start verified",
+  "last_poll_utc": "2026-12-04T10:29:04.268419+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T10:14:06.395172+00:00",
+    "last_poll_utc": "2026-12-04T10:29:04.268419+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 live dispatch blocked; no new import or start verified",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, historical start log=True, 0 fresh log writes; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, historical start log=True, 0 fresh log writes. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior exact-source offline packagecheck: 39 passed, 6 skipped.",
+    "result": "SUP-022 live dispatch blocked; no eligible refill or fresh start verified",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh job logs; nagi: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh job logs. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0).",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior exact-source offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Authorized overnight window expired. Live shared start cap and durable completion gating remain unverified.",
-      "Both RC5 pilots are quarantined. Matched RC5 requires pinned TheRock and original ROCm payload history.",
-      "Task Scheduler Operational log disabled; local scheduler launch unverified."
+      "Both RC5 pilots are quarantined. Matched RC5 requires verified pinned TheRock and original ROCm payload history.",
+      "Local Task Scheduler Operational log disabled; scheduler launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
