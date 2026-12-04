@@ -462,20 +462,20 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 live dispatch blocked; both profiles checked.",
-  "last_poll_utc": "2026-12-04T11:29:08.507691+00:00",
+  "result": "SUP-022 live dispatch blocked; RC5 offline checker rerun passed.",
+  "last_poll_utc": "2026-12-04T11:44:40.325594+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T11:29:08.507691+00:00",
+    "last_poll_utc": "2026-12-04T11:44:40.325594+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 live dispatch blocked; both profiles checked.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh log writes; nagi: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh log writes. Intake imported/rejection-only/unresolved: 218/16/0; previous 218/16/0.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior offline packagecheck: 39 passed, 6 skipped.",
+    "result": "SUP-022 live dispatch blocked; RC5 offline checker rerun passed.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh logs; nagi: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh logs. Intake imported/rejection-only/unresolved: 218/16/0.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed; offline packagecheck unittest exited 0 with 39 passed and 6 skipped.",
     "blockers": [
       "Authorized overnight window expired. Live shared start cap and durable completion gating remain unverified.",
       "Full RC5 requires verified pinned TheRock and original ROCm payload history.",
       "No unresolved intake candidates.",
-      "Task Scheduler Operational log disabled; local scheduler launch unverified."
+      "Task Scheduler Operational log disabled; launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
