@@ -462,22 +462,23 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked; live queues reconciled and offline RC5 gates rerun",
-  "last_poll_utc": "2026-12-04T12:15:49.765676+00:00",
+  "result": "SUP-022 blocked for live dispatch; no eligible refill or fresh start",
+  "last_poll_utc": "2026-12-04T12:29:27.788489+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T12:15:49.765676+00:00",
+    "last_poll_utc": "2026-12-04T12:29:27.788489+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked; live queues reconciled and offline RC5 gates rerun",
-    "validation": "ps5: 0 pending/retry, 0 running, 0 pending reviews; nagi: 0 pending/retry, 0 running, 0 pending reviews. Intake imported/rejection-only/unresolved: 218/16/0 (previous 218/16/0). Worker PIDs resolved to running Python processes.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check exit 0. Offline package and checkpoint suites exit 0.  OK",
+    "result": "SUP-022 blocked for live dispatch; no eligible refill or fresh start",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Local checkout dba894090 packagecheck exited 0 with 38 passes and 6 skips.",
     "blockers": [
-      "Authorized overnight window expired; live shared cap and durable completion gating remain unverified. No refill or fresh start confirmed.",
-      "Matched RC5 package requires verified pinned TheRock and original ROCm payload history.",
-      "Task Scheduler Operational log disabled; launch unverified."
+      "Authorized overnight window expired; live shared cap and durable completion gating remain unverified.",
+      "Full RC5 requires verified pinned TheRock and original ROCm payload history.",
+      "Task Scheduler Operational log disabled; scheduler launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
-    "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
+    "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
+    "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
