@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 remains blocked for live dispatch",
-  "last_poll_utc": "2026-12-04T14:59:09.946382+00:00",
+  "last_poll_utc": "2026-12-04T15:14:30.301682+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T14:59:09.946382+00:00",
+    "last_poll_utc": "2026-12-04T15:14:30.301682+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 remains blocked for live dispatch",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior counts 218/16/0. No refill or fresh start confirmed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Fresh commit-matched offline packagecheck exited 0 with 39 passes and 6 skips.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, 0 fresh intake logs, pilot quarantined; nagi: 0 ready/retry, 0 running, 0 pending reviews, 0 fresh intake logs, pilot quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior 218/16/0; no refill or fresh start.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh offline packagecheck (39 passed, 6 skipped).",
     "blockers": [
       "Authorized overnight window expired. Live shared start cap and durable completion gating remain unverified.",
       "Full RC5 requires pinned TheRock and original ROCm payload history.",
