@@ -470,11 +470,11 @@
     "trigger": "manual",
     "result": "SUP-022-20261202-BATCH remains blocked for live dispatch",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior: 218/16/0.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 git show --check exit 128. Prior exact-source offline packagecheck: 39 passed and 6 skipped. Prior dispatch ledger a198ab2b9: 3 synthetic tests passed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 git show --check exit 0 from amdgpu-wddm after retry from the repository directory. Prior exact-source offline packagecheck: 39 passed and 6 skipped. Prior dispatch ledger a198ab2b9: 3 synthetic tests passed.",
     "blockers": [
       "Authorized overnight activation window expired. Live shared dispatch cap and durable completion gating remain unverified.",
       "Matched RC5 requires verified pinned TheRock and original ROCm payload history.",
-      "No verified local scheduler launch.",
+      "Task Scheduler Operational log disabled. No verified local scheduler launch.",
       "Both profiles have zero ready/retry jobs."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
