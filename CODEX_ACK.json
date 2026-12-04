@@ -463,9 +463,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 live dispatch blocked; no new imports or starts verified",
-  "last_poll_utc": "2026-12-04T13:29:04.093484+00:00",
+  "last_poll_utc": "2026-12-04T13:44:13.970211+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T13:29:04.093484+00:00",
+    "last_poll_utc": "2026-12-04T13:44:13.970211+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 live dispatch blocked; no new imports or starts verified",
