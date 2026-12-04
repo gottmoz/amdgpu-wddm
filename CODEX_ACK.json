@@ -462,25 +462,23 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked for live dispatch; no eligible refill or fresh start verified",
-  "last_poll_utc": "2026-12-04T08:44:18.483072+00:00",
+  "result": "Live dispatch remains blocked; no eligible refill or new worker start.",
+  "last_poll_utc": "2026-12-04T08:59:18.546771+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T08:44:18.483072+00:00",
+    "last_poll_utc": "2026-12-04T08:59:18.546771+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked for live dispatch; no eligible refill or fresh start verified",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Prior offline packagecheck: 39 passed and 6 skipped.",
+    "result": "Live dispatch remains blocked; no eligible refill or new worker start.",
+    "validation": "PS5 and Nagi each: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh worker logs. Intake unchanged: 218 imported, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Fresh git show --check passed at RC5 3e38781b944fad073bc25e7afb7b296415d17662. Prior offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
-      "Authorized overnight window expired. Live shared dispatch cap and durable completion gating remain unverified.",
+      "Overnight authorization expired; live shared cap and completion gating remain unverified.",
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
-      "No unresolved intake candidates. Both previous RC5 pilots remain quarantined.",
-      "Local Task Scheduler Operational log disabled; launch unverified.",
-      "Both profiles have zero ready/retry jobs at polling."
+      "Task Scheduler Operational log disabled; local scheduler launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
-    "intake_commit": "d3a5cd3db5a7abddd4b82735628928568539b51c"
+    "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
