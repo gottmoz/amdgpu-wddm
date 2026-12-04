@@ -462,20 +462,18 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked for live dispatch. No eligible refill or new worker start verified.",
-  "last_poll_utc": "2026-12-04T09:13:55.532091+00:00",
+  "result": "SUP-022 remains blocked for live dispatch. No eligible refill or new worker start verified",
+  "last_poll_utc": "2026-12-04T09:29:05.096018+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T09:13:55.532091+00:00",
+    "last_poll_utc": "2026-12-04T09:29:05.096018+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked for live dispatch. No eligible refill or new worker start verified.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Fresh git show --check passed for RC5 3e38781b944fad073bc25e7afb7b296415d17662. Prior offline packagecheck: 39 passed and 6 skipped.",
+    "result": "SUP-022 remains blocked for live dispatch. No eligible refill or new worker start verified",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-adl-staging-control': 'done', 'IN-DEC02-RC5-ps5-package-gate': 'quarantined', 'IN-DEC02-RC5-ps5-recovery-control': 'done', 'IN-DEC02-RC5-ps5-source-pin-control': 'done', 'IN-DEC02-RC5-ps5-workspace-mode-control': 'done', 'IN-DEC02-RC5-ps5-workspace-pin-control': 'done', 'IN-DEC02-RC5-ps5-zink-build-context-control': 'done', 'IN-DEC02-RC5-ps5-zink-input-control': 'done'}; nagi: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-adl-staging-control': 'done', 'IN-DEC02-RC5-nagi-package-gate': 'quarantined', 'IN-DEC02-RC5-nagi-recovery-control': 'done', 'IN-DEC02-RC5-nagi-source-pin-control': 'done', 'IN-DEC02-RC5-nagi-workspace-mode-control': 'done', 'IN-DEC02-RC5-nagi-workspace-pin-control': 'done', 'IN-DEC02-RC5-nagi-zink-build-context-control': 'done', 'IN-DEC02-RC5-nagi-zink-input-control': 'done'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "Fresh git show --check passed for RC5 3e38781b944fad073bc25e7afb7b296415d17662. Prior offline packagecheck recorded 39 passed and 6 skipped.",
     "blockers": [
-      "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
-      "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Authorized window expired. Live shared cap and durable completion gating remain unverified."
+      "Matched RC5 requires pinned TheRock and original ROCm payload history. Both pilot jobs are quarantined. Overnight authorization expired; live shared cap and durable completion gating remain unverified.",
+      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
