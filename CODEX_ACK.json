@@ -462,24 +462,24 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked for live dispatch",
-  "last_poll_utc": "2026-12-04T04:14:02.308561+00:00",
+  "result": "SUP-022 blocked for live dispatch. No new imports or worker starts verified.",
+  "last_poll_utc": "2026-12-04T04:29:14.964375+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T04:14:02.308561+00:00",
+    "last_poll_utc": "2026-12-04T04:29:14.964375+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked for live dispatch",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior counts 218/16/0. No new imports or starts verified.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 fresh offline packagecheck: 39 passed and 6 skipped. Local dispatch a198ab2b95acfd3011026004e4a5048685a3269e: 3 synthetic tests passed.",
+    "result": "SUP-022 blocked for live dispatch. No new imports or worker starts verified.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior counts: 218/16/0.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 offline packagecheck exited 0 with 39 passed and 6 skipped. Dispatch a198ab2b95acfd3011026004e4a5048685a3269e passed 3 synthetic tests.",
     "blockers": [
       "Authorized overnight activation window expired. Live shared dispatch and durable completion gating remain unverified.",
-      "Both previous RC5 pilots are quarantined. No unresolved eligible candidate in current intake.",
+      "Both previous RC5 pilots remain quarantined. No unresolved eligible candidate in current intake.",
       "Matched RC5 requires verified pinned TheRock and original ROCm payload history.",
       "Local Task Scheduler Operational log disabled. Scheduler launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
-    "intake_commit": null
+    "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
