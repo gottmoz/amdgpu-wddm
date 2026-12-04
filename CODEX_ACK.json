@@ -462,18 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked by expired dispatch window. Zero submissions; no fresh starts verified",
-  "last_poll_utc": "2026-12-04T22:47:57.969782+00:00",
+  "result": "SUP-022 dispatch window expired. Zero submissions this poll.",
+  "last_poll_utc": "2026-12-04T23:03:00.672785+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T22:47:57.969782+00:00",
+    "last_poll_utc": "2026-12-04T23:03:00.672785+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked by expired dispatch window. Zero submissions; no fresh starts verified",
-    "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Fresh git show --check passed for RC5 3e38781b944fad073bc25e7afb7b296415d17662. Last recorded offline checker suite: 39 passed, 6 skipped.",
+    "result": "SUP-022 dispatch window expired. Zero submissions this poll.",
+    "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh task logs; nagi: 0 pending/ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh task logs. Intake: 218 imported, 16 rejection-only, 0 unresolved (previous 218/16/0, both queues empty). Recorded live processes: none.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline checker suite: 39 passed, 6 skipped.",
     "blockers": [
-      "Dispatch window expired; live shared cap and durable completion gating unverified. Full RC5 requires verified pinned TheRock and original ROCm payload history.",
-      "TaskScheduler Operational log disabled; scheduler dispatch unverified."
+      "Authorized dispatch window expired. Live shared start cap and durable completion gating remain unverified.",
+      "Full RC5 requires verified pinned TheRock and original ROCm payload history.",
+      "Windows TaskScheduler Operational log disabled; scheduler launch unverified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
   },
