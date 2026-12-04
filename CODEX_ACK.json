@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked; no new imports or worker starts verified",
-  "last_poll_utc": "2026-12-04T00:59:01.517665+00:00",
+  "last_poll_utc": "2026-12-04T01:14:48.861707+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T00:59:01.517665+00:00",
+    "last_poll_utc": "2026-12-04T01:14:48.861707+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked; no new imports or worker starts verified",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}, worker logs updated since prior poll=0; nagi: 0 ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}, worker logs updated since prior poll=0. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh offline package checker suite (39 passed, 6 skipped, exit 0).",
+    "validation": "ps5: {'done': 139, 'quarantined': 46}, reviews {'published': 2}; nagi: {'done': 176, 'quarantined': 49}, reviews {}. Intake imported/rejection-only/unresolved (218, 16, 0); prior (218, 16, 0).",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior poll recorded 39 offline packagecheck passes and 6 skips.",
     "blockers": [
       "Both prior RC5 pilots remain quarantined. No unresolved GitHub intake items or eligible refill verified.",
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
