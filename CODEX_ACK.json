@@ -463,18 +463,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 remains blocked for live dispatch. No refill or fresh worker start verified.",
-  "last_poll_utc": "2026-12-04T06:29:10.010072+00:00",
+  "last_poll_utc": "2026-12-04T06:44:07.923477+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T06:29:10.010072+00:00",
+    "last_poll_utc": "2026-12-04T06:44:07.923477+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 remains blocked for live dispatch. No refill or fresh worker start verified.",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 job logs updated since prior poll; nagi: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 job logs updated since prior poll. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0).",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior offline packagecheck at 5c2c05559f94c86032eb866c5b297478fcdabc94: 38 passed, 6 skipped. Prior isolated dispatch a198ab2b9: 3 tests passed.",
     "blockers": [
-      "Both package pilots quarantined and no unresolved intake candidates.",
-      "Matched RC5 requires verified pinned TheRock and original ROCm payload history.",
-      "Overnight activation window expired; live shared cap and durable completion gating unverified.",
+      "Both previous package pilots quarantined. No eligible refill verified.",
+      "Matched RC5 requires pinned TheRock and original ROCm payload history.",
+      "Authorized overnight window expired. Live shared cap and durable completion gating unverified.",
       "Local Task Scheduler Operational log disabled; launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
