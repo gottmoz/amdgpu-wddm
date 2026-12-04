@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked for live dispatch. No eligible refill or fresh worker start verified.",
-  "last_poll_utc": "2026-12-04T07:44:30.269753+00:00",
+  "last_poll_utc": "2026-12-04T07:58:51.686450+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T07:44:30.269753+00:00",
+    "last_poll_utc": "2026-12-04T07:58:51.686450+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked for live dispatch. No eligible refill or fresh worker start verified.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 job logs updated since prior poll; nagi: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 job logs updated since prior poll. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and fresh offline packagecheck (39 passed, 6 skipped, exit 0).",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, historical start log=True, 0 job logs updated since prior poll; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, historical start log=True, 0 job logs updated since prior poll. Intake: 218 imported, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed a fresh git show --check. Prior offline packagecheck exited 0 with 39 passed and 6 skipped.",
     "blockers": [
       "Authorized overnight window expired. Live shared dispatch cap and durable completion gating remain unverified.",
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
