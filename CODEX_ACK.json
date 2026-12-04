@@ -463,22 +463,22 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 live dispatch blocked; both profiles checked.",
-  "last_poll_utc": "2026-12-04T11:14:02.283275+00:00",
+  "last_poll_utc": "2026-12-04T11:29:08.507691+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-04T11:14:02.283275+00:00",
+    "last_poll_utc": "2026-12-04T11:29:08.507691+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 live dispatch blocked; both profiles checked.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake imported/rejection-only/unresolved: 218/16/0; previous 218/16/0. Intake logs written since previous poll: {'ps5': 0, 'nagi': 0}.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh log writes; nagi: 0 ready/retry, 0 running, 0 pending reviews, pilot quarantined, 0 fresh log writes. Intake imported/rejection-only/unresolved: 218/16/0; previous 218/16/0.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Authorized overnight window expired. Live shared start cap and durable completion gating remain unverified.",
       "Full RC5 requires verified pinned TheRock and original ROCm payload history.",
+      "No unresolved intake candidates.",
       "Task Scheduler Operational log disabled; local scheduler launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
-    "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
-    "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8"
+    "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
