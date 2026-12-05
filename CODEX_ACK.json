@@ -462,20 +462,20 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 dispatch window expired. Zero new imports or worker starts observed.",
-  "last_poll_utc": "2026-12-05T15:03:18.369697+00:00",
+  "result": "SUP-022 remains blocked by expired batch window. Zero new imports or starts observed.",
+  "last_poll_utc": "2026-12-05T15:18:38.542898+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T15:03:18.369697+00:00",
+    "last_poll_utc": "2026-12-05T15:18:38.542898+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 dispatch window expired. Zero new imports or worker starts observed.",
-    "validation": "ps5: 0 queued, 0 running, 0 pending reviews; nagi: 0 queued, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior offline packagecheck recorded 39 passes and 6 skips.",
+    "result": "SUP-022 remains blocked by expired batch window. Zero new imports or starts observed.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: both queues empty, 218 imported and 16 rejection-only.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed and 6 skipped.",
     "blockers": [
-      "Authorized window ended Dec 3 at 08:00 Europe/Stockholm. Live rolling cap and durable checkpoint gating remain unverified.",
-      "Both Strata worker processes absent.",
+      "SUP-022 dispatch window ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and durable completion gating remain unverified.",
+      "No Strata worker processes observed.",
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
-      "Windows TaskScheduler Operational log disabled. Launch provenance unverified."
+      "Windows TaskScheduler Operational log disabled. Local scheduler launch unverified."
     ],
     "intake_commit": "d3a5cd3db5a7abddd4b82735628928568539b51c",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
