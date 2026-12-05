@@ -462,20 +462,20 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked: dispatch window expired. No new imports or worker starts observed.",
-  "last_poll_utc": "2026-12-05T18:18:21.792153+00:00",
+  "result": "SUP-022 blocked by expired dispatch window. No new imports or worker starts observed.",
+  "last_poll_utc": "2026-12-05T18:33:44.068363+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T18:18:21.792153+00:00",
+    "last_poll_utc": "2026-12-05T18:33:44.068363+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked: dispatch window expired. No new imports or worker starts observed.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, both queues empty.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline suite on that revision: 39 passed and 6 skipped.",
+    "result": "SUP-022 blocked by expired dispatch window. No new imports or worker starts observed.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: both queues empty, 218 imported, 16 rejection-only.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline suite on that revision recorded 39 passes and 6 skips.",
     "blockers": [
-      "Authorized dispatch window ended December 3 at 08:00 Europe/Stockholm; live rolling cap and durable completion gating unverified.",
+      "Authorized dispatch window ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
       "No live Strata worker observed.",
-      "Matched RC5 package needs verified pinned TheRock and original ROCm payload history.",
-      "Windows TaskScheduler Operational log disabled; launch provenance unverified."
+      "Matched RC5 package requires pinned TheRock and original ROCm payload history.",
+      "Windows TaskScheduler Operational log disabled. Launch provenance unverified."
     ],
     "intake_commit": "d3a5cd3db5a7abddd4b82735628928568539b51c",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
