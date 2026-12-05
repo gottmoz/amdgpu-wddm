@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 remains blocked. Both Strata profiles are offline.",
-  "last_poll_utc": "2026-12-05T00:48:19.350230+00:00",
+  "last_poll_utc": "2026-12-05T01:03:19.066297+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T00:48:19.350230+00:00",
+    "last_poll_utc": "2026-12-05T01:03:19.066297+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 remains blocked. Both Strata profiles are offline.",
-    "validation": "PS5 and Nagi: zero eligible ready, running or pending review jobs. Both worker and watchdog PID files stale. Intake: 218 in SQLite, 16 rejection-only, 0 unresolved (previous 218/16/0). Zero new imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9: git show --check exit 0, offline packagecheck unittest exit 0 (39 passed, 6 skipped).",
+    "validation": "PS5 and Nagi each: 0 ready/retry, 0 running, 0 pending reviews. Recorded worker and watchdog PIDs absent. No task logs changed since the preceding poll. Authenticated task inbox blob unchanged at b209d3cc4654913fb002f0e65ed1aeea0c764f5f. Intake unchanged: 218 in SQLite, 16 rejection-only, 0 unresolved. No new imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed and 6 skipped.",
     "blockers": [
       "Both approved V3 workers and watchdogs absent from process inventory. Neither queue refilled.",
       "SUP-022 dispatch window expired. Live shared start cap and durable completion gating remain unverified.",
