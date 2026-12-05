@@ -463,14 +463,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked by expired dispatch window; zero submissions",
-  "last_poll_utc": "2026-12-05T09:32:53.291116+00:00",
+  "last_poll_utc": "2026-12-05T09:48:14.124059+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T09:32:53.291116+00:00",
+    "last_poll_utc": "2026-12-05T09:48:14.124059+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked by expired dispatch window; zero submissions",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Previous poll: both queues empty, 218 imported, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline suite: 39 passed and 6 skipped.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Previous poll: 218/16/0, both queues empty.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Offline packagecheck on the clean tracked packagecheck files of local HEAD 7994aedcde0b04f449859332ae329b03acbfe872: 44 tests, 38 passed, 6 skipped.",
     "blockers": [
       "Authorized batch dispatch ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
