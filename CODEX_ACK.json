@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked by expired dispatch window",
-  "last_poll_utc": "2026-12-05T05:03:12.326742+00:00",
+  "result": "SUP-022 blocked: authorized dispatch window expired",
+  "last_poll_utc": "2026-12-05T05:18:04.667230+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T05:03:12.326742+00:00",
+    "last_poll_utc": "2026-12-05T05:18:04.667230+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked by expired dispatch window",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: 218/16/0, both queues empty. Zero new imports or starts.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
+    "result": "SUP-022 blocked: authorized dispatch window expired",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll 218/16/0, both queues empty. No refill submitted.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check and fresh offline packagecheck (45 total, 39 passed and 6 skipped, exit 0).",
     "blockers": [
-      "Authorized dispatch expired December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
+      "Authorized batch dispatch ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
       "Matched RC5 requires pinned TheRock and original ROCm payload history.",
-      "Windows Task Scheduler Operational log disabled. Launch unverified."
+      "Windows Task Scheduler Operational log disabled; dispatch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
