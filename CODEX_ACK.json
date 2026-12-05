@@ -462,21 +462,21 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked by expired dispatch window. Zero submissions and no new starts evidenced.",
-  "last_poll_utc": "2026-12-05T03:03:11.892164+00:00",
+  "result": "SUP-022 blocked by expired authorized dispatch window. Zero jobs submitted this poll.",
+  "last_poll_utc": "2026-12-05T03:18:00.140813+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T03:03:11.892164+00:00",
+    "last_poll_utc": "2026-12-05T03:18:00.140813+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked by expired dispatch window. Zero submissions and no new starts evidenced.",
-    "validation": "PS5 and Nagi each have 0 eligible jobs, 0 running, and 0 pending reviews. No updated task logs or live recorded worker/watchdog PIDs. Intake unchanged: 218 imported, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
+    "result": "SUP-022 blocked by expired authorized dispatch window. Zero jobs submitted this poll.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, historical start log=True, live recorded PIDs=[], fresh task logs=0; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, historical start log=True, live recorded PIDs=[], fresh task logs=0. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218/16/0, both queues empty.",
+    "latest_validated_engineering_evidence": "Fresh git show --check passed for RC5 3e38781b944fad073bc25e7afb7b296415d17662. Last verified offline packagecheck: 39 passed and 6 skipped.",
     "blockers": [
-      "Authorized dispatch window ended December 3 at 08:00 Europe/Stockholm. Live shared cap and completion gating remain unverified.",
-      "Matched RC5 package needs pinned TheRock and original ROCm payload history.",
+      "Authorized overnight dispatch window expired. Live shared start cap and completion gating remain unverified.",
+      "Matched RC5 requires pinned TheRock and original ROCm payload history.",
       "Windows Task Scheduler Operational log disabled. Scheduler launch unverified."
     ],
-    "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8",
+    "intake_commit": "d3a5cd3db5a7abddd4b82735628928568539b51c",
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
   "engineering_review": {
