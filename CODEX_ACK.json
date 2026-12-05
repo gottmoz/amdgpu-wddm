@@ -463,13 +463,13 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 remains blocked. Zero new imports or starts observed.",
-  "last_poll_utc": "2026-12-05T12:48:32.4921307Z",
+  "last_poll_utc": "2026-12-05T13:03:28.574023+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T12:48:32.4921307Z",
+    "last_poll_utc": "2026-12-05T13:03:28.574023+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 remains blocked. Zero new imports or starts observed.",
-    "validation": "Nagi and PS5 each 0 ready/retry, 0 running, 0 pending reviews. Two PS5 review records already published. Inbox 234 IDs: 218 imported, 16 rejection-only, 0 unresolved; counts unchanged.",
+    "validation": "Both profile databases contain only terminal tasks. GitHub inbox reconciliation: 218 imported, 16 rejection-only, 0 unresolved. RC5 git show --check passed on 3e38781b9.",
     "latest_validated_engineering_evidence": "Exact RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and offline packagecheck (39 passed, 6 skipped).",
     "blockers": [
       "Both workers absent; no eligible unimported GitHub task.",
