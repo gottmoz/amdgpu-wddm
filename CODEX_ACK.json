@@ -462,19 +462,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked. Zero new imports or starts observed.",
-  "last_poll_utc": "2026-12-05T13:18:22.463358+00:00",
+  "result": "SUP-022 blocked: dispatch window expired. Zero refills or starts observed.",
+  "last_poll_utc": "2026-12-05T13:33:21.351424+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T13:18:22.463358+00:00",
+    "last_poll_utc": "2026-12-05T13:33:21.351424+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked. Zero new imports or starts observed.",
-    "validation": "ps5: {'done': 139, 'quarantined': 46}, 0 pending reviews; nagi: {'done': 176, 'quarantined': 49}, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed. Packagecheck exit 0. Ran 45 tests in 0.262s  OK (skipped=6)",
+    "result": "SUP-022 blocked: dispatch window expired. Zero refills or starts observed.",
+    "validation": "ps5: {'done': 139, 'quarantined': 46}, 0 pending reviews; nagi: {'done': 176, 'quarantined': 49}, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check this poll. Previous exact-source offline packagecheck recorded 39 passes and 6 skips.",
     "blockers": [
-      "Both workers absent in local process snapshot. Authorized dispatch window expired Dec 3 at 08:00 Europe/Stockholm. Live rate cap and checkpoint gating unverified.",
-      "Matched RC5 package needs verified pinned TheRock and original ROCm payload history.",
-      "Windows Task Scheduler Operational log disabled. Dispatch provenance unverified."
+      "Authorized batch window ended Dec 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
+      "Matched RC5 needs verified pinned TheRock and original ROCm payload history.",
+      "Windows Task Scheduler Operational log disabled; local scheduler launch provenance unverified."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
