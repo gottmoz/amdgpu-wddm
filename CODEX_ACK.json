@@ -462,17 +462,17 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked. Zero new imports or starts observed.",
-  "last_poll_utc": "2026-12-05T12:33:20.088218+00:00",
+  "result": "SUP-022 remains blocked. Zero new imports or starts observed.",
+  "last_poll_utc": "2026-12-05T12:48:32.4921307Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T12:33:20.088218+00:00",
+    "last_poll_utc": "2026-12-05T12:48:32.4921307Z",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked. Zero new imports or starts observed.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: both empty, 218 imported, 16 rejection-only.",
+    "result": "SUP-022 remains blocked. Zero new imports or starts observed.",
+    "validation": "Nagi and PS5 each 0 ready/retry, 0 running, 0 pending reviews. Two PS5 review records already published. Inbox 234 IDs: 218 imported, 16 rejection-only, 0 unresolved; counts unchanged.",
     "latest_validated_engineering_evidence": "Exact RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and offline packagecheck (39 passed, 6 skipped).",
     "blockers": [
-      "Both workers absent; last daemon errors were GitHub connection timeouts. Authenticated inbox read succeeded this poll.",
+      "Both workers absent; no eligible unimported GitHub task.",
       "SUP-022 dispatch window expired Dec 3 at 08:00 Europe/Stockholm; live rate cap and checkpoint gating unverified.",
       "Matched RC5 package needs verified pinned TheRock and original ROCm payload history.",
       "Windows Task Scheduler Operational log disabled; launch provenance unverified."
