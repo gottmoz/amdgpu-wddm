@@ -463,17 +463,17 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked by expired dispatch window. Zero submissions this poll.",
-  "last_poll_utc": "2026-12-05T06:32:58.262538+00:00",
+  "last_poll_utc": "2026-12-05T06:48:10.980423+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T06:32:58.262538+00:00",
+    "last_poll_utc": "2026-12-05T06:48:10.980423+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked by expired dispatch window. Zero submissions this poll.",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll: both queues empty, 218 imported, 16 rejection-only, 0 unresolved. No recorded worker or watchdog PID active.",
+    "validation": "ps5: {'quarantined': 46, 'done': 139} and 0 pending reviews; nagi: {'quarantined': 49, 'done': 176} and 0 pending reviews. Intake: 218 SQLite, 16 rejection-only, 0 unresolved. Prior poll also reported empty queues.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
-      "Authorized overnight dispatch ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
-      "Matched RC5 requires pinned TheRock and original ROCm payload history.",
+      "SUP-022 authorized dispatch window ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating remain unverified.",
+      "Matched RC5 package awaits pinned TheRock and original ROCm payload history.",
       "Windows Task Scheduler Operational log disabled. Scheduler launch unverified."
     ],
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
