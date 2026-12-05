@@ -462,20 +462,20 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked by expired batch window. Zero fresh submissions or observed starts.",
-  "last_poll_utc": "2026-12-05T16:33:54.293668+00:00",
+  "result": "SUP-022 remains blocked. No submissions or starts observed.",
+  "last_poll_utc": "2026-12-05T16:48:45.614558+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-05T16:33:54.293668+00:00",
+    "last_poll_utc": "2026-12-05T16:48:45.614558+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked by expired batch window. Zero fresh submissions or observed starts.",
-    "validation": "Previous poll: both queues empty, 218 imported, 16 rejection-only, zero unresolved. Current: ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior offline packagecheck on the revision recorded 39 passes and 6 skips.",
+    "result": "SUP-022 remains blocked. No submissions or starts observed.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: both empty, 218 imported, 16 rejection-only.",
+    "latest_validated_engineering_evidence": "Fresh git show --check passed on 3e38781b944fad073bc25e7afb7b296415d17662. Local published checkout HEAD 5c2c05559f94c86032eb866c5b297478fcdabc94 failed git show --check on trailing whitespace at test_compare_pe_identity.py:62 and has a pre-existing edit in that file.",
     "blockers": [
-      "Authorized batch window ended Dec 3 at 08:00 Europe/Stockholm. Live rolling cap and durable completion gating remain unverified.",
-      "Both Strata workers absent.",
-      "Matched RC5 package needs verified pinned TheRock and original ROCm payload history.",
-      "Windows Task Scheduler Operational log disabled. Launch provenance unverified."
+      "Authorized batch window expired; live rolling cap and durable completion gating unverified.",
+      "Both workers absent; latest local daemon errors record GitHub connection timeouts. Authenticated intake read succeeded this poll.",
+      "Matched RC5 package still needs verified pinned TheRock and original ROCm payload history.",
+      "Windows Task Scheduler Operational log disabled; launch provenance unverified."
     ],
     "intake_commit": "e00b91240516d52dd6f440ca4737f147317adecd",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
