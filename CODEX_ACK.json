@@ -475,20 +475,20 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked: dispatch window expired. No active workers or net new imports observed.",
-  "last_poll_utc": "2026-12-06T02:33:16.606551+00:00",
+  "result": "SUP-022 blocked: authorized dispatch window expired. Queue and intake totals unchanged; no active workers observed.",
+  "last_poll_utc": "2026-12-06T02:47:45.137164+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T02:33:16.606551+00:00",
+    "last_poll_utc": "2026-12-06T02:47:45.137164+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked: dispatch window expired. No active workers or net new imports observed.",
+    "result": "SUP-022 blocked: authorized dispatch window expired. Queue and intake totals unchanged; no active workers observed.",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Fresh offline packagecheck via unittest: 39 passed, 6 skipped, exit 0.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Fresh offline packagecheck: 39 passed, 6 skipped, exit 0.",
     "blockers": [
       "Matched RC5 package pending. Pinned TheRock and history inputs remain missing for the release and lab ROCm rows.",
       "Local TaskScheduler Operational log disabled; dispatch unverified.",
-      "Both profiles have zero ready/retry jobs at polling.",
-      "Authorized dispatch ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion checkpoint remain unverified."
+      "Authorized dispatch ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion checkpoint remain unverified.",
+      "Both profiles have zero ready/retry jobs at polling."
     ],
     "intake_commit": "a19a61af699917ea78a526245477cee9d6e4cea8",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
