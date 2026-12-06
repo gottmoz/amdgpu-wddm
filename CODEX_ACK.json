@@ -475,17 +475,17 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked: dispatch window expired. Worker processes observed: 0. Previous poll: 218 imports, 16 rejection-only, no unresolved or ready jobs.",
-  "last_poll_utc": "2026-12-06T10:03:38.368543+00:00",
+  "result": "SUP-022 blocked: dispatch window expired. Zero live workers observed",
+  "last_poll_utc": "2026-12-06T10:18:30.461815+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T10:03:38.368543+00:00",
+    "last_poll_utc": "2026-12-06T10:18:30.461815+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked: dispatch window expired. Worker processes observed: 0. Previous poll: 218 imports, 16 rejection-only, no unresolved or ready jobs.",
+    "result": "SUP-022 blocked: dispatch window expired. Zero live workers observed",
     "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
-    "latest_validated_engineering_evidence": "Prior RC5 validation at 3e38781b9: 27 package checker and 8 build-set checkpoint tests passed.",
+    "latest_validated_engineering_evidence": "Prior RC5 validation at 3e38781b9: 27 package checker and 8 build-set checkpoint tests passed. Previous intake: 218 imports, 16 rejection-only, 0 unresolved; both queues empty.",
     "blockers": [
-      "Authorized batch window ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and durable completion gating remain unverified.",
+      "Authorized dispatch ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and durable completion gating unverified.",
       "Graphics-only RC5 build and dependency closure remain open. Full RC5 requires verified pinned TheRock and original history inputs.",
       "TaskScheduler Operational log disabled; scheduler dispatch unverified."
     ],
