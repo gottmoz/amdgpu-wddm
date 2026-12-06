@@ -476,19 +476,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T11:18:06.458394+00:00",
+  "last_poll_utc": "2026-12-06T11:33:22.196755+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T11:18:06.458394+00:00",
+    "last_poll_utc": "2026-12-06T11:33:22.196755+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Previous offline packagecheck: 39 passed and 6 skipped. Previous build-set checkpoint suite: 8 passed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: 27 offline package checker unit tests passed this poll.",
     "blockers": [
-      "Authorized dispatch window expired",
-      "Both profiles have no eligible ready jobs",
+      "SUP-022 dispatch window expired",
       "Task Scheduler Operational log disabled; launch provenance unverified",
-      "Graphics-only build and pinned TheRock/history inputs remain open"
+      "Graphics-only RC5 dependency closure and pinned TheRock/original payload history remain open"
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
