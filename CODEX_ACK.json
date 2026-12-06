@@ -476,18 +476,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T16:03:46.486935+00:00",
+  "last_poll_utc": "2026-12-06T16:18:17.981749+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T16:03:46.486935+00:00",
+    "last_poll_utc": "2026-12-06T16:18:17.981749+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "SQLite: PS5 139 done, 46 quarantined and 2 published reviews; Nagi 176 done, 49 quarantined and 0 reviews. Both 0 ready/running and no live workers. TASK_INBOX blob unchanged. Zero imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b9: git show --check passed; packagecheck 39 passed and 6 skipped.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. Zero new imports or starts. Watchdog logs last updated 2026-12-01; no local proof tying this poll to a scheduler launch.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped (exit 0); git show --check passed.",
     "blockers": [
-      "SUP-022 dispatch window expired. Both V3 profiles have no eligible jobs or live workers.",
-      "Recorded worker PIDs are absent and Task Scheduler Operational log is disabled. Scheduler launch unverified; poll classified manual.",
-      "Matched graphics-only RC5 package, pinned TheRock and original history payload remain open."
+      "SUP-022 dispatch window expired",
+      "Scheduler provenance unverified; both watchdog logs last updated 2026-12-01",
+      "Matched graphics-only package and pinned TheRock/history inputs remain open"
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
