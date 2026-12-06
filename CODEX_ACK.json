@@ -475,13 +475,13 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked: authorized dispatch window expired. Queue and intake totals unchanged; no live Strata worker observed.",
-  "last_poll_utc": "2026-12-06T05:17:50.315448+00:00",
+  "result": "SUP-022 blocked: dispatch window expired. Queue and intake totals unchanged; no live Strata worker observed.",
+  "last_poll_utc": "2026-12-06T05:33:18.271829+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T05:17:50.315448+00:00",
+    "last_poll_utc": "2026-12-06T05:33:18.271829+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked: authorized dispatch window expired. Queue and intake totals unchanged; no live Strata worker observed.",
+    "result": "SUP-022 blocked: dispatch window expired. Queue and intake totals unchanged; no live Strata worker observed.",
     "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and all 27 offline test_check_package_v3 tests (exit 0).",
     "blockers": [
