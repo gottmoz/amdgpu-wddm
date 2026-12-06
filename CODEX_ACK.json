@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T15:18:46.511603+00:00",
+  "last_poll_utc": "2026-12-06T15:33:27.035160+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T15:18:46.511603+00:00",
+    "last_poll_utc": "2026-12-06T15:33:27.035160+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -486,7 +486,7 @@
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped. git show --check passed.",
     "blockers": [
       "SUP-022 dispatch window expired. Both local Strata V3 profiles have no eligible work and no live worker.",
-      "Windows Task Scheduler Operational log disabled and no matching scheduled task observed. Poll recorded as manual.",
+      "No matching scheduled task observed. Local worker PID records are stale. Poll recorded as manual.",
       "Matched graphics-only RC5 package, pinned TheRock and original history payload remain open."
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
