@@ -483,7 +483,7 @@
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. No queue growth or new worker start confirmed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped. Fresh build-set checkpoint suite: 8 passed.",
     "blockers": [
       "SUP-022 dispatch window expired",
       "Task Scheduler Operational log disabled; launch provenance unverified",
