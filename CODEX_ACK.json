@@ -476,18 +476,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T12:19:24.260278+00:00",
+  "last_poll_utc": "2026-12-06T12:32:54.861852+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T12:19:24.260278+00:00",
+    "last_poll_utc": "2026-12-06T12:32:54.861852+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. No new import or start verified.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed. Fresh offline validation: 27 package checker tests and 8 build-set checkpoint tests passed (exit 0).",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline suites: 27 package checker and 8 build-set checkpoint tests passed.",
     "blockers": [
-      "SUP-022 dispatch window expired",
-      "Task Scheduler Operational log disabled; launch provenance unverified",
-      "Graphics-only RC5 dependency closure and pinned TheRock/original payload history remain open"
+      "Authorized dispatch window ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating are unverified.",
+      "Graphics-only RC5 dependency closure and pinned TheRock/history inputs remain open.",
+      "Local TaskScheduler Operational log disabled; launch provenance unverified."
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
