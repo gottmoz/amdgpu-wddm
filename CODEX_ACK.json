@@ -476,17 +476,17 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T15:33:27.035160+00:00",
+  "last_poll_utc": "2026-12-06T15:49:19.958316+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T15:33:27.035160+00:00",
+    "last_poll_utc": "2026-12-06T15:49:19.958316+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. Zero new imports or starts.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped. git show --check passed.",
+    "latest_validated_engineering_evidence": "RC5 worktree 5c2c05559f94c86032eb866c5b297478fcdabc94: packagecheck and build-set checkpoint unittest suites passed 35/35, exit 0. git show --check passed for 3e38781b9; tested release files match that commit.",
     "blockers": [
-      "SUP-022 dispatch window expired. Both local Strata V3 profiles have no eligible work and no live worker.",
-      "No matching scheduled task observed. Local worker PID records are stale. Poll recorded as manual.",
+      "SUP-022 dispatch window expired. Both V3 profiles have no eligible jobs or live workers.",
+      "Recorded worker PIDs are absent and Task Scheduler Operational log is disabled. Scheduler launch unverified; poll classified manual.",
       "Matched graphics-only RC5 package, pinned TheRock and original history payload remain open."
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
