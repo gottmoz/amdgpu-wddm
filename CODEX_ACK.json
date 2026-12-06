@@ -461,7 +461,7 @@
     },
     {
       "instruction_id": "SUP-022",
-      "utc": "2026-12-05T19:33:17.904877+00:00",
+      "utc": "2026-12-05T20:33:17.904877+01:00",
       "disposition": "blocked",
       "evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed and 6 skipped.",
       "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-ps5-package-gate': 'quarantined'}; nagi: 0 pending/ready/retry, 0 running, 0 pending reviews; {'IN-DEC02-RC5-nagi-package-gate': 'quarantined'}. Intake: 218 SQLite, 16 rejection-only, 0 unresolved.",
@@ -476,14 +476,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T14:33:40.163442+00:00",
+  "last_poll_utc": "2026-12-06T14:50:08.5011550+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T14:33:40.163442+00:00",
+    "last_poll_utc": "2026-12-06T14:50:08.5011550+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved, unchanged from prior poll. No live worker, new import, or start observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Offline RC5 snapshot packagecheck: 39 passed, 6 skipped, exit 0.",
+    "validation": "Both profiles: 0 eligible, 0 running, 0 pending reviews, unchanged. GitHub intake: 218 imported, 16 rejection-only, 0 unresolved. No new import or start.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior offline packagecheck: 39 passed, 6 skipped.",
     "blockers": [
       "Dispatch window expired Dec 3 at 08:00 Europe/Stockholm; both profiles have zero ready jobs and the package gates remain quarantined. No new import or start verified. Live shared start cap and checkpoint enforcement remain unverified.",
       "Task Scheduler Operational log disabled; local scheduler provenance unverified.",
