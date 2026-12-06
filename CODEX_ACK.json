@@ -475,18 +475,18 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 remains blocked; authorized dispatch window closed and both workers absent",
-  "last_poll_utc": "2026-12-06T06:48:02.932723+00:00",
+  "result": "SUP-022 blocked: dispatch window expired; both workers absent",
+  "last_poll_utc": "2026-12-06T07:03:26.586810+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T06:48:02.932723+00:00",
+    "last_poll_utc": "2026-12-06T07:03:26.586810+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 remains blocked; authorized dispatch window closed and both workers absent",
-    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; nagi: 0 ready/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, both queues empty. No new imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check. Fresh offline packagecheck: 39 passed, 6 skipped, exit 0.",
+    "result": "SUP-022 blocked: dispatch window expired; both workers absent",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, both queues empty. No net new imports or worker starts verified.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and 31 fresh offline package checker and PE identity tests.",
     "blockers": [
       "Authorized batch window expired Dec 3 at 08:00 Europe/Stockholm. Live rolling cap and completion checkpoint remain unverified.",
-      "Task Scheduler Operational log disabled; local scheduler dispatch unverified.",
+      "Task Scheduler Operational log disabled; launch provenance unverified.",
       "Matched RC5 package pending verification of pinned TheRock and original payload history."
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
