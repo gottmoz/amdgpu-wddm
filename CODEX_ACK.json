@@ -476,14 +476,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T11:48:28.853143+00:00",
+  "last_poll_utc": "2026-12-06T12:02:50.180817+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T11:48:28.853143+00:00",
+    "last_poll_utc": "2026-12-06T12:02:50.180817+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. No queue growth or new worker start confirmed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped. Fresh build-set checkpoint suite: 8 passed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. No new import or start verified.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Previous poll: 39 packagecheck tests passed, 6 skipped, and 8 build-set checkpoint tests passed.",
     "blockers": [
       "SUP-022 dispatch window expired",
       "Task Scheduler Operational log disabled; launch provenance unverified",
