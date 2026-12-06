@@ -475,19 +475,19 @@
   ],
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
-  "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T12:32:54.861852+00:00",
+  "result": "SUP-022 open: overnight dispatch window expired; no live Strata workers",
+  "last_poll_utc": "2026-12-06T12:48:26.768851+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T12:32:54.861852+00:00",
+    "last_poll_utc": "2026-12-06T12:48:26.768851+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
-    "result": "SUP-022 blocked: dispatch authorization expired",
+    "result": "SUP-022 open: overnight dispatch window expired; no live Strata workers",
     "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline suites: 27 package checker and 8 build-set checkpoint tests passed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped; git show --check passed.",
     "blockers": [
-      "Authorized dispatch window ended December 3 at 08:00 Europe/Stockholm. Live rolling cap and completion gating are unverified.",
-      "Graphics-only RC5 dependency closure and pinned TheRock/history inputs remain open.",
-      "Local TaskScheduler Operational log disabled; launch provenance unverified."
+      "Both recorded worker PIDs are absent. Last daemon receipts show GitHub intake timeouts; authenticated poll read succeeded. No refill or starts observed.",
+      "Scheduler dispatch unverified; TaskScheduler Operational log disabled.",
+      "Matched RC5 package inputs and SUP-022 shared dispatch verification remain open."
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
