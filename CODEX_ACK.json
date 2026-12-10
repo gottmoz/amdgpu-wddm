@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T12:03:07.480245+00:00",
+  "last_poll_utc": "2026-12-10T12:17:57.883225+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T12:03:07.480245+00:00",
+    "last_poll_utc": "2026-12-10T12:17:57.883225+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
