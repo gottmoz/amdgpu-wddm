@@ -476,18 +476,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T09:03:55.9182606+00:00",
+  "last_poll_utc": "2026-12-10T09:18:13.356033+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T09:03:55.9182606+00:00",
+    "last_poll_utc": "2026-12-10T09:18:13.356033+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "PS5 and Nagi: 0 eligible or running jobs, no live V3 worker, both package gates quarantined. Intake unchanged: 218 imported, 16 rejection-only, 0 unresolved. No new imports or starts observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check and offline packagecheck (39 passed, 6 skipped).",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No V3 worker observed. Zero new imports or starts observed. Watchdog logs last updated December 1 and Task Scheduler Operational log is disabled.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Previous poll: offline packagecheck 39 passed and 6 skipped, build-set checkpoint 8 passed.",
     "blockers": [
-      "SUP-022 dispatch window expired.",
-      "Scheduler provenance unverified: TaskScheduler Operational log disabled and V3 watchdog logs last updated December 1.",
-      "Graphics-only RC5 build and pinned TheRock/original history inputs remain open."
+      "SUP-022 dispatch window expired",
+      "Local scheduler provenance unverified",
+      "Graphics-only build and pinned TheRock/history inputs remain open"
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
