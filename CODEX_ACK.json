@@ -476,16 +476,16 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T08:33:23.8209817+00:00",
+  "last_poll_utc": "2026-12-10T08:48:09.551127+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T08:33:23.8209817+00:00",
+    "last_poll_utc": "2026-12-10T08:48:09.551127+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "PS5 and Nagi: 0 eligible, 0 running, 0 pending reviews, unchanged from prior poll. Intake blob unchanged; last reconciliation 218 imported, 16 rejection-only, 0 unresolved. No live worker, new import or start observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline packagecheck: 39 passed, 6 skipped; checkpoint suite: 8 passed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No V3 worker observed; PS5 PID absent and Nagi PID belongs to svchost. Zero new imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Previous offline packagecheck: 39 passed, 6 skipped; checkpoint suite: 8 passed.",
     "blockers": [
-      "SUP-022 overnight dispatch window expired; both queues empty and package gates quarantined.",
+      "SUP-022 dispatch window expired; both package gates quarantined.",
       "Scheduler provenance unverified: TaskScheduler Operational log disabled and V3 watchdog logs last updated December 1.",
       "Graphics-only build and pinned TheRock/history inputs remain open."
     ],
