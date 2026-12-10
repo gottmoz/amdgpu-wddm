@@ -476,17 +476,17 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-06T16:33:18.620795+00:00",
+  "last_poll_utc": "2026-12-10T07:48:37.780700+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-06T16:33:18.620795+00:00",
+    "last_poll_utc": "2026-12-10T07:48:37.780700+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No process matched either V3 worker; recorded PS5 PID absent. Watchdog logs last updated December 1. Zero imports and starts verified.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped.",
     "blockers": [
       "SUP-022 dispatch window closed 2026-12-03 07:00 UTC",
-      "Scheduler provenance unverified: Operational log disabled and watchdog logs stale since December 1",
+      "Scheduler provenance unverified: Task Scheduler Operational log disabled and worker watchdog logs stale since December 1",
       "Graphics-only package and pinned TheRock/history inputs remain open"
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
