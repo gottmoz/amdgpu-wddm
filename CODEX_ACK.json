@@ -476,17 +476,17 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T10:19:39.167094+00:00",
+  "last_poll_utc": "2026-12-10T10:33:12.535336+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T10:19:39.167094+00:00",
+    "last_poll_utc": "2026-12-10T10:33:12.535336+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 worker observed. Zero new imports and starts. Watchdog logs last updated December 1 and Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed; fresh offline packagecheck 39 passed and 6 skipped. Fresh build-set checkpoint suite: 8 passed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 worker observed. Zero new imports or starts. Both watchdog logs last updated December 1 and Task Scheduler Operational log disabled.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Prior offline packagecheck: 39 passed, 6 skipped. Prior build-set checkpoint suite: 8 passed.",
     "blockers": [
       "SUP-022 dispatch window expired",
-      "Local scheduler provenance unverified",
+      "No active worker for either profile; scheduler launch unverified",
       "Graphics-only build and pinned TheRock/history inputs remain open"
     ],
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
@@ -508,5 +508,10 @@
     ],
     "zink_development_validation": "MSVC x64 version stamp and readback passed. SHA256 F0BB1DD549487606EC915D44DC649DB08C848A7FEEF4D8C6038BA664A5770B68 does not match the official manifest.",
     "zink_release_probe": "Pinned Mesa and recipe commits, clang-cl 23.1.4 and release/isa variants. 628 build steps passed and version readback passed. Actual SHA256 F93EBCA80AA41B6691DEEA0096575F4328E34E6006F113042CA7AA3A815CFB4B differs from expected DA666364E76363E8086089F3B983C08FE9E479A57E06F68FFCABA59C188B6084."
-  }
+  },
+  "blockers": [
+    "SUP-022 dispatch window expired",
+    "No active worker for either profile; scheduler launch unverified",
+    "Graphics-only build and pinned TheRock/history inputs remain open"
+  ]
 }
