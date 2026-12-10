@@ -476,22 +476,23 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T17:48:43.585386+00:00",
+  "last_poll_utc": "2026-12-10T18:03:09.452627+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T17:48:43.585386+00:00",
+    "last_poll_utc": "2026-12-10T18:03:09.452627+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired. Both profiles have zero ready jobs.",
-      "Task Scheduler Operational log disabled; launch provenance unverified.",
-      "RC5 graphics-only build and pinned TheRock/history inputs remain open."
+      "SUP-022 dispatch window expired. Both worker queues empty and no live V3 worker observed.",
+      "Task Scheduler Operational log disabled; launch unverified.",
+      "Graphics-only build and pinned TheRock/history inputs remain open."
     ],
-    "validation": "ps5: 0 ready, 0 pending, 0 retry, 0 running, review states {'published': 2}; nagi: 0 ready, 0 pending, 0 retry, 0 running, review states {}. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218/16/0. No new imports, starts or live V3 worker observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Last recorded offline packagecheck: 39 passed, 6 skipped.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. Zero new imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Previous offline packagecheck: 39 passed and 6 skipped.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
-    "new_starts": 0
+    "new_starts": 0,
+    "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
