@@ -476,14 +476,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T10:03:18.591592+00:00",
+  "last_poll_utc": "2026-12-10T10:19:39.167094+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T10:03:18.591592+00:00",
+    "last_poll_utc": "2026-12-10T10:19:39.167094+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 worker observed. Zero new imports or starts observed. PS5 recorded PID absent, Nagi recorded PID belongs to svchost. Watchdog logs last updated December 1 and Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Prior offline packagecheck 39 passed and 6 skipped. Prior build-set checkpoint suite 8 passed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 worker observed. Zero new imports and starts. Watchdog logs last updated December 1 and Task Scheduler Operational log disabled.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed; fresh offline packagecheck 39 passed and 6 skipped. Fresh build-set checkpoint suite: 8 passed.",
     "blockers": [
       "SUP-022 dispatch window expired",
       "Local scheduler provenance unverified",
