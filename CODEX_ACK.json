@@ -476,14 +476,14 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-10T15:03:15.489407+00:00",
+  "last_poll_utc": "2026-12-10T15:18:47.5702364+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-10T15:03:15.489407+00:00",
+    "last_poll_utc": "2026-12-10T15:18:47.5702364+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No Strata V3 worker observed. Zero new imports or starts observed. Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh git show --check passed. Prior offline packagecheck: 39 passed, 6 skipped. Prior checkpoint suite: 8 passed.",
+    "validation": "PS5 and Nagi both have 0 eligible jobs and 0 live workers. No new imports or starts. Intake unchanged: 218 imports, 16 rejection-only entries, 0 unresolved. Task Scheduler Operational log disabled and both watchdog logs last updated December 1.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior offline packagecheck: 39 passed, 6 skipped. Prior checkpoint suite: 8 passed.",
     "blockers": [
       "Authorized dispatch window ended December 3",
       "Graphics-only build and pinned TheRock/history inputs remain open",
