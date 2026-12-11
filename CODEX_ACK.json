@@ -476,24 +476,23 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-11T23:02:23.700454+00:00",
+  "last_poll_utc": "2026-12-11T23:17:46.4657549+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-11T23:02:23.700454+00:00",
+    "last_poll_utc": "2026-12-11T23:17:46.4657549+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "Expired SUP-022 dispatch window",
-      "RC5 package jobs quarantined per prior poll; zero eligible jobs this poll",
+      "SUP-022 dispatch window expired",
+      "No live Strata workers or eligible jobs in either approved profile",
       "Task Scheduler Operational log disabled; local trigger unverified",
       "Graphics-only build and pinned TheRock/history inputs open"
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews. Intake: 218 imported, 16 rejection-only, 0 unresolved (prior 218/16/0). Recorded worker PIDs absent. No new starts verified.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll.",
+    "validation": "PS5 and Nagi: 0 eligible, 0 running, 0 pending reviews. Both approved worktree branches verified and recorded worker PIDs absent. GitHub intake unchanged: 218 imports, 16 rejection-only, 0 unresolved. No new imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
-    "new_starts": 0,
-    "intake_blob": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f"
+    "new_starts": 0
   },
   "engineering_review": {
     "utc": "2026-12-01T11:20:31.566424Z",
@@ -511,8 +510,8 @@
   },
   "blockers": [
     "SUP-022 dispatch window expired",
-    "No approved live Strata worker; both RC5 package gates quarantined",
-    "Scheduler provenance unverified",
-    "Graphics-only build and pinned TheRock/history inputs outstanding"
+    "No live Strata workers or eligible jobs in either approved profile",
+    "Task Scheduler Operational log disabled; local trigger unverified",
+    "Graphics-only build and pinned TheRock/history inputs open"
   ]
 }
