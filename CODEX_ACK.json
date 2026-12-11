@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-11T11:01:56.719160+00:00",
+  "last_poll_utc": "2026-12-11T11:16:58.460401+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-11T11:01:56.719160+00:00",
+    "last_poll_utc": "2026-12-11T11:16:58.460401+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -488,7 +488,7 @@
       "Task Scheduler Operational log disabled; launch provenance unverified",
       "Graphics-only build and pinned TheRock/history inputs remain open"
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No Strata V3 worker observed. Zero new imports or starts. Task Scheduler Operational log disabled.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 supervisor observed. Zero new imports or starts. Task Scheduler Operational log disabled.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Previous offline packagecheck recorded 39 passes and 6 skips.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
