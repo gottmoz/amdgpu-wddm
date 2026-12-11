@@ -476,20 +476,19 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-11T13:47:23.167003+00:00",
+  "last_poll_utc": "2026-12-11T14:02:20.885383+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-11T13:47:23.167003+00:00",
+    "last_poll_utc": "2026-12-11T14:02:20.885383+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired",
-      "No eligible queued jobs or live workers in approved profiles",
-      "Graphics-only build and pinned TheRock/history inputs remain open",
-      "Local scheduler launch unverified"
+      "SUP-022 dispatch window expired. Both profiles have zero ready jobs and quarantined package gates.",
+      "Graphics-only build and pinned TheRock/history inputs remain open.",
+      "Task Scheduler Operational log disabled; launch provenance unverified."
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata Python worker observed. Both state stores last updated December 2; no new imports or starts observed. Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped.",
+    "validation": "ps5: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-ps5-package-gate quarantined, start log=True; nagi: 0 ready/retry, 0 running, 0 pending reviews; IN-DEC02-RC5-nagi-package-gate quarantined, start log=True. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata Python worker observed; zero new imports or starts.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed fresh git show --check. Prior poll: offline packagecheck 39 passed and 6 skipped; build-set checkpoint suite 8 passed.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
