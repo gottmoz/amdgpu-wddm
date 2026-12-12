@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T04:16:41.438273+00:00",
+  "last_poll_utc": "2026-12-12T04:32:59.9582854+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T04:16:41.438273+00:00",
+    "last_poll_utc": "2026-12-12T04:32:59.9582854+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -487,8 +487,8 @@
       "Graphics-only build and pinned TheRock/history inputs remain open",
       "Scheduler launch unverified"
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 worker observed. Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Prior offline packagecheck: 39 passed and 6 skipped.",
+    "validation": "PS5 and Nagi each: 0 eligible, 0 running, 0 pending reviews in local SQLite; recorded worker PIDs absent. Worktree branches verified. GitHub intake unchanged: 218 imported, 16 rejection-only, 0 unresolved. Task Scheduler Operational log disabled.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous offline packagecheck: 39 passed and 6 skipped.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
@@ -510,9 +510,7 @@
   },
   "blockers": [
     "SUP-022 dispatch window expired",
-    "Both RC5 worker gates quarantined",
-    "Task Scheduler Operational log disabled",
-    "Graphics-only build and pinned TheRock/history inputs outstanding",
-    "C: reports zero free bytes"
+    "Graphics-only build and pinned TheRock/history inputs remain open",
+    "Scheduler launch unverified"
   ]
 }
