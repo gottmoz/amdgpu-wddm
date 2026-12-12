@@ -476,18 +476,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T05:01:39.103946+00:00",
+  "last_poll_utc": "2026-12-12T05:16:38.211584+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T05:01:39.103946+00:00",
+    "last_poll_utc": "2026-12-12T05:16:38.211584+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired; renewed authorization required to refill.",
-      "Task Scheduler Operational log disabled; launch unverified.",
-      "Graphics-only build and pinned TheRock/history inputs remain open."
+      "SUP-022 dispatch window expired",
+      "Scheduler launch unverified",
+      "Graphics-only build and pinned TheRock/history inputs remain open"
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No approved live Strata worker, new import or start observed. Task Scheduler Operational log disabled.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No approved V3 worker, new import or start observed. Task Scheduler Operational log disabled.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Prior offline packagecheck: 39 passed and 6 skipped.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
