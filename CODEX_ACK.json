@@ -476,19 +476,20 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T01:02:05.560995+00:00",
+  "last_poll_utc": "2026-12-12T01:17:17.867870+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T01:02:05.560995+00:00",
+    "last_poll_utc": "2026-12-12T01:17:17.867870+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired",
-      "Scheduler launch provenance unverified",
-      "Graphics-only build and pinned TheRock/history inputs open"
+      "SUP-022 dispatch window expired. Both approved profiles have zero ready jobs and the RC5 package gates are quarantined.",
+      "Windows Task Scheduler Operational log disabled; local scheduler launch unverified.",
+      "Graphics-only RC5 build and pinned TheRock/history inputs remain open.",
+      "C: has zero free bytes."
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. Recorded worker PIDs absent. Zero new imports or starts observed. Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: previous offline packagecheck 39 passed and 6 skipped. Fresh git show --check passed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker, new import or start observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed on this poll.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
