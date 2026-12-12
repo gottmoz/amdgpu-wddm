@@ -476,19 +476,19 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T08:33:37.385306+00:00",
+  "last_poll_utc": "2026-12-12T08:46:47.519350+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T08:33:37.385306+00:00",
+    "last_poll_utc": "2026-12-12T08:46:47.519350+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired",
-      "Graphics-only build and pinned TheRock/history inputs outstanding",
-      "Scheduler launch unverified"
+      "SUP-022 dispatch window expired on Dec 3 at 08:00 Europe/Stockholm. Both RC5 package jobs remain quarantined.",
+      "Task Scheduler Operational log disabled; launch provenance unverified.",
+      "Graphics-only RC5 build and pinned TheRock/history inputs remain open."
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. Recorded worker PIDs absent. No approved live V3 worker, new import or start observed. Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed. Build-set checkpoint suite at dba894090: 8 passed, exit 0.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker, new import or start observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Previous poll reported 8 passing build-set checkpoint tests.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
