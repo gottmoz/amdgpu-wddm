@@ -476,17 +476,17 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T01:32:35.953597+00:00",
+  "last_poll_utc": "2026-12-12T01:46:31.415661+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T01:32:35.953597+00:00",
+    "last_poll_utc": "2026-12-12T01:46:31.415661+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired. Both approved profiles have zero ready jobs and the RC5 package gates are quarantined.",
-      "Windows Task Scheduler Operational log disabled; local scheduler launch unverified.",
-      "Graphics-only RC5 build and pinned TheRock/history inputs remain open.",
-      "C: has zero free bytes."
+      "SUP-022 dispatch window expired",
+      "Both RC5 worker gates quarantined",
+      "Task Scheduler Operational log disabled",
+      "Graphics-only build and pinned TheRock/history inputs outstanding"
     ],
     "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll.",
