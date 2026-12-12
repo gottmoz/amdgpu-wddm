@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T11:46:43.319810+00:00",
+  "last_poll_utc": "2026-12-12T12:02:04.859970+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T11:46:43.319810+00:00",
+    "last_poll_utc": "2026-12-12T12:02:04.859970+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -486,7 +486,7 @@
       "SUP-022 launch window expired",
       "Scheduler launch provenance unverified",
       "Graphics-only build and pinned TheRock/history inputs open",
-      "C: reported zero free bytes"
+      "C: low free space (225640448 bytes at preflight)"
     ],
     "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed. Task Scheduler Operational log disabled.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll. Prior offline packagecheck recorded 39 passed and 6 skipped.",
