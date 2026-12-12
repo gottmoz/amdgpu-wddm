@@ -476,18 +476,18 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-12T10:16:42.196376+00:00",
+  "last_poll_utc": "2026-12-12T10:31:55.358734+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-12T10:16:42.196376+00:00",
+    "last_poll_utc": "2026-12-12T10:31:55.358734+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired. Both profiles have no eligible work and no live worker was observed.",
-      "Task Scheduler Operational log disabled; scheduler provenance unverified.",
-      "RC5 graphics-only build and pinned TheRock/history inputs remain open."
+      "SUP-022 launch window ended December 3 at 08:00 Europe/Stockholm.",
+      "Task Scheduler Operational log disabled; scheduled trigger unverified.",
+      "Graphics-only build and pinned TheRock/history inputs remain open."
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata worker observed.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. Recorded worker PIDs absent. No approved live worker, new import or start observed.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior offline packagecheck recorded 39 passed and 6 skipped.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
@@ -509,8 +509,8 @@
     "zink_release_probe": "Pinned Mesa and recipe commits, clang-cl 23.1.4 and release/isa variants. 628 build steps passed and version readback passed. Actual SHA256 F93EBCA80AA41B6691DEEA0096575F4328E34E6006F113042CA7AA3A815CFB4B differs from expected DA666364E76363E8086089F3B983C08FE9E479A57E06F68FFCABA59C188B6084."
   },
   "blockers": [
-    "SUP-022 dispatch window expired",
-    "Graphics-only build and pinned TheRock/history inputs remain open",
-    "Scheduler launch unverified"
+    "SUP-022 launch window ended December 3 at 08:00 Europe/Stockholm.",
+    "Task Scheduler Operational log disabled; scheduled trigger unverified.",
+    "Graphics-only build and pinned TheRock/history inputs remain open."
   ]
 }
