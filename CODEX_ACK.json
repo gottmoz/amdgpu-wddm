@@ -476,19 +476,19 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-13T09:17:01.052086+00:00",
+  "last_poll_utc": "2026-12-13T09:31:39.483666+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-13T09:17:01.052086+00:00",
+    "last_poll_utc": "2026-12-13T09:31:39.483666+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
     "blockers": [
-      "SUP-022 dispatch window expired",
-      "Task Scheduler Operational log disabled",
-      "Graphics-only RC5 build and pinned TheRock/history inputs open"
+      "SUP-022 dispatch window expired. Queue refill blocked within current authorization.",
+      "Graphics-only RC5 build and pinned TheRock/history inputs remain open.",
+      "Scheduler provenance unverified."
     ],
-    "validation": "ps5: 0 ready, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready, 0 running, 0 pending reviews, package gate quarantined. Intake unchanged: 234 candidates, 218 imported, 16 rejection-only, 0 unresolved. Matching local worker processes: 0.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed. Previous poll reported 48 isolated ROCm venv checks passed.",
+    "validation": "ps5: 0 pending/ready/retry, 0 running, 0 pending reviews, package gate quarantined. nagi: 0 pending/ready/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 234 candidates, 218 imported, 16 rejection-only, 0 unresolved.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. Prior offline packagecheck recorded 39 passes and 6 skips.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
