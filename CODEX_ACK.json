@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-13T04:32:45.044206+00:00",
+  "last_poll_utc": "2026-12-13T04:47:44.6554010Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-13T04:32:45.044206+00:00",
+    "last_poll_utc": "2026-12-13T04:47:44.6554010Z",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -487,8 +487,8 @@
       "Task Scheduler Operational log disabled; scheduler provenance unverified.",
       "Graphics-only RC5 build and pinned TheRock/history inputs remain open."
     ],
-    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. Zero eligible queued jobs, new imports or starts observed. No live Strata V3 worker observed.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: fresh offline packagecheck 39 passed and 6 skipped.",
+    "validation": "PS5 and Nagi: 0 ready, 0 running, 0 pending reviews. 218 imported, 16 rejected-only. No new starts or imports observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b9 passed git show --check. Prior poll: 39 offline package checks passed, 6 skipped, 8 checkpoint tests passed.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
