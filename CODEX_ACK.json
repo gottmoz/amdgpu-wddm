@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-14T08:10:32.4699312+00:00",
+  "last_poll_utc": "2026-12-14T08:24:30.140678+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-14T08:10:32.4699312+00:00",
+    "last_poll_utc": "2026-12-14T08:24:30.140678+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -487,8 +487,8 @@
       "Scheduler launch provenance unverified",
       "Graphics-only build and pinned TheRock/history inputs remain open"
     ],
-    "validation": "SQLite: ps5 139 done, 46 quarantined, 2 published reviews; nagi 176 done, 49 quarantined. Both: 0 ready/retry, running or pending reviews. GitHub intake unchanged: 218 imported, 16 rejection-only, 0 unresolved. No worker process, new imports or starts observed. Task Scheduler Operational log disabled.",
-    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662 passed git show --check this poll. No fresh package or graphics build.",
+    "validation": "ps5: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined; nagi: 0 ready/pending/retry, 0 running, 0 pending reviews, package gate quarantined. Intake: 218 imported, 16 rejection-only, 0 unresolved. Prior poll: 218 imported, 16 rejection-only, 0 unresolved. No live Strata V3 process observed. Task Scheduler Operational log disabled. Zero new local imports or starts observed.",
+    "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed this poll.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
     "new_starts": 0,
