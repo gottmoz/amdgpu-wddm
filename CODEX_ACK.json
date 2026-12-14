@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-14T05:39:30.688317+00:00",
+  "last_poll_utc": "2026-12-14T05:54:52.733191+00:00",
   "heartbeat": {
-    "last_poll_utc": "2026-12-14T05:39:30.688317+00:00",
+    "last_poll_utc": "2026-12-14T05:54:52.733191+00:00",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -511,8 +511,7 @@
   },
   "blockers": [
     "SUP-022 dispatch window expired",
-    "Both original RC5 package gates quarantined",
-    "Scheduler provenance unverified",
-    "Graphics-only build and verified pinned TheRock/history inputs remain open"
+    "Graphics-only build and pinned TheRock/history inputs remain open",
+    "Task Scheduler Operational log disabled and scheduler provenance unverified"
   ]
 }
