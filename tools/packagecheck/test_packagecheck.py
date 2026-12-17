@@ -472,6 +472,13 @@ class BuildInfoTests(TempCaseMixin, unittest.TestCase):
         self.assertFalse(report.failed, [f.text for f in report.findings if f.level == pc.ERROR])
         self.assertIn("BLD013", codes(report, pc.OK))
 
+    def test_malformed_sidecar_hash_list_fails(self):
+        fixture = PackageFixture(self.tmp / "bld-hash-list")
+        self.sidecar(fixture.dir, commit="83ce7bf", files=["bc250kmd.sys"])
+        report = fixture.check(model="full", expect_commit="83ce7bf")
+        self.assertTrue(report.failed)
+        self.assertIn("BLD014", codes(report, pc.ERROR))
+
     def test_sidecar_hash_mismatch(self):
         fixture = PackageFixture(self.tmp / "bld-stale")
         self.sidecar(fixture.dir, commit="83ce7bf", version="0.7.4", files={"bc250kmd.sys": "00" * 32})
