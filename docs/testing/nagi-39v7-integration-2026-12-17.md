@@ -22,11 +22,25 @@ signed package, physical graphics run, firmware or boot changes are claimed.
 The official archive hash checked was
 adc2fb7597333f2bd23ff1f685cfa1f155933977d1290a8b0d6d5b97651ed2c9.
 
+## Pinned Mesa source check
+
+The exact release pins are staged on D:. Comparing
+src/vulkan/util/vk_wddm2_dispatch_table_gen.py at each exact revision confirms
+that the generated not-supported fallback is already declared
+static NTSTATUS APIENTRY in all three trees:
+
+- Hosted x86 and x64: 46464220f6110228b3e81b2a16d3031d1a21d1e6
+- Standalone WoW64 x86: 22ca648dc0fd9e667be26d6506ad061bd249d733
+- Standalone x64: 735969fe5b3e786038c6635252e1036dd63d68e7
+
+The older E33 experiment lacks the qualifier in this release tree, but E33
+is not the active source lane. RC5 b6022c919 should not be reapplied to the
+released Mesa paths. This is a pinned-source conclusion; no binary ABI
+or byte-for-byte rebuild claim is made.
+
 ## Next bounded work
 
-1. Compare the RC5 x86 WDDM2 Mesa change against the active 39v7 recipe and
-   its pinned source. A difference in the old E33 experiment alone does not
-   prove a release regression.
+1. Compile the exact hosted and standalone x86 lanes; use the x64 lanes as controls.
 2. Select the smallest reproducible graphics-only build/host-test lane.
    Capture the exact tools, dependencies and outputs. Do not mix in RC5
    TheRock payload history, TPM or EFI changes.
