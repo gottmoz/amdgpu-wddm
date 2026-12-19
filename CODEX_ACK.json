@@ -476,9 +476,9 @@
   "observed_instruction_id": "SUP-022-20261202-BATCH",
   "trigger": "manual",
   "result": "SUP-022 blocked: dispatch authorization expired",
-  "last_poll_utc": "2026-12-19T03:16:13.1130886+00:00",
+  "last_poll_utc": "2026-12-19T03:31:16.2218646Z",
   "heartbeat": {
-    "last_poll_utc": "2026-12-19T03:16:13.1130886+00:00",
+    "last_poll_utc": "2026-12-19T03:31:16.2218646Z",
     "observed_instruction_id": "SUP-022-20261202-BATCH",
     "trigger": "manual",
     "result": "SUP-022 blocked: dispatch authorization expired",
@@ -487,7 +487,7 @@
       "Task Scheduler Operational log disabled; launch unverified.",
       "Graphics-only build and pinned TheRock/history inputs remain open."
     ],
-    "validation": "ps5 and nagi: zero eligible ready/running; inbox counts 93/125, rejection counts 6/10; intake blob unchanged. No live Strata daemon observed. Scheduler Operational log disabled. No new imports or starts verified.",
+    "validation": "PS5 queue done 1, inbox done 71/quarantined 22; Nagi queue done 1/quarantined 2, inbox done 117/quarantined 8. Zero eligible or running. Rejections 6/10; intake blob unchanged. No live Strata worker observed; scheduler log disabled. Zero new imports or starts.",
     "latest_validated_engineering_evidence": "RC5 3e38781b944fad073bc25e7afb7b296415d17662: git show --check passed.",
     "intake_blob_sha": "b209d3cc4654913fb002f0e65ed1aeea0c764f5f",
     "new_imports": 0,
